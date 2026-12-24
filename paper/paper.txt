@@ -1,0 +1,1538 @@
+Rulebooks as Theorems, Archives as Tests
+
+Verification and Validation of Twenty-Seven Game Rulebooks in Lean 4
+
+David Noever
+
+PeopleTec, Inc.
+
+Huntsville, AL, USA
+
+david.noever@peopletec.com
+
+Abstract
+
+A knowledge graph constrains what a language model may assert about facts. A proof assistant can constrain what it infers from rules, once the rules are written in its language and shown to be the rules in force. We set up a process that supplies both for the rulebook of a game. To our knowledge it is the first to take a published rulebook through proof and through the record of real play on one model. We write the rule text in the Lean 4 proof assistant as a relation from a case to a ruling, one clause at a time, so that a case can have two rulings or none. We state what the text should guarantee as eight properties and eight tests on its clauses, and Lean settles each by a proof or by a case that breaks it. We compile the same definitions into a program that replays a public archive, and we assign every disagreement to the model, the test harness, the record or the rule. We apply the process to twenty-seven games, from chess and cricket to football, boxing and tag, against sixteen archives. Proof finds faults of wording. Read clause by clause, cricket puts a batter out twice on one ball, and a clause of the same rulebook removes the fault. Proof also gives bounds, such as 19,478 half-moves for a game of chess. Replay finds what proof cannot. The printed check of a baseball box score has failed in each of 1,360 extra-inning games since 2020, and an archive replayed under each edition of a rule dates its amendments. A practical extension moves from what is legal to what to choose. We encode a play caller's card for football, prove that its two sides stop answering each other by the third snap from nine of twelve plays, and test 24 of its claims on 632,882 recorded snaps. The record supports nine and contradicts three. One play can refute a rule, and advice holds only on average. Lean checks 419 theorems in all. A catalog names 143 more games for others to take up.
+
+1. Introduction
+
+A language model can recite the rules of a game and still rule wrongly on a play. Studies of such models report that they often make statements that their premises do not support [1], and that they perform poorly when the premises are real rules, such as tax regulations or the transaction rules of a basketball league [2]. One remedy ties the model to a structure outside itself. For facts that structure is a knowledge graph. It stores entities and the typed relations between them, and a system that answers from the graph can trace each assertion to a stored fact [3, 4, 5]. For inference the structure is a symbolic solver. The model translates a problem into a formal language and the solver derives the answer, so each step follows from the stated premises [6, 7]. LeanReasoner uses the Lean proof assistant as that solver and has Lean check every step of the proof [1]. Lean then does for reasoning what a knowledge graph does for facts.
+
+Both structures need content, and both raise the question of whether the content is right. A knowledge graph is curated against its sources. A solver needs the rules of a domain in its own language, and the benchmarks that test such solvers supply them as short premises written for each problem. Real rule texts are long and dense with exceptions, and committees amend them every year. Statutes are now being written in proof assistants, including parts of the United States tax code and a tax form in Lean [8, 9] and tax law in the purpose-built language Catala [10]. A statute comes with few recorded cases to run. The rulebook of a game is a statute in miniature. It defines terms and lists cases with exceptions, and many clauses answer a past dispute. It also comes with something law seldom has, which is a complete public record of how the rules were applied, play by play, for millions of rulings. That record lets us ask of a formal rulebook what a curator asks of a knowledge graph. Software engineering separates two checks on a formal model. Verification proves properties of it, such as the absence of contradictions. Validation runs it on recorded cases and compares the answers. Work on legal texts relies on the first and has few cases to run. Game programming relies on the second and proves nothing. The open question is what each check catches when both run on the same model, and whether either can replace the other.
+
+We answer with a process that applies to any rulebook and with twenty-seven games that exercise it. For each game we write the rules as a Lean 4 model, prove what we can about every case, compile the same definitions into a replay program, and compare its output with a public archive or with an independent program. Table 1 sets the parts of the result beside the parts of a knowledge graph. We state eight properties of a rulebook once, as Lean definitions over rules written as relations, and ask them of every game where they apply. We turn the first two into tests on the clauses of a text and run them, with six more tests, on fifteen rule texts. A recent check of United States federal law in Lean reports conflicting rules, impossible rules, circular definitions and gaps [11], and we look for each of them in a rulebook. We sort each disagreement between model and record into one of four classes, and we damage the inputs on purpose to see whether the comparison notices. We then weigh each disagreement by what it changes, and we replay three archives under an older or an alternative rule to price the difference. Comparative law asks how two legal systems rule on the same facts [12]. Two editions of a rulebook, or two codes of one sport, pose that question in a form that a machine can check, so we set rulebooks side by side and replay two archives under every edition of a rule. Last, a practical extension moves from the rulebook to the playbook. A rulebook says what is legal and a playbook says what to choose. We encode a play caller's card for football with the same tools and test its claims on the same record. The paper closes with a catalog of 143 games that are open for others to take up, and with the smallest game, rock paper scissors, taken through the same steps. We do not put a language model in the loop. The study builds and tests the structure that such a model would be tied to.
+
+We find that the two checks catch different errors and that neither replaces the other. Proof settles questions no archive can, such as whether a game must end. Replay exposes what no proof can, which is a model that is faithfully proved and out of date. The clearest case is baseball. Our theorem about the scorer's proof of a box score is correct, and the archive shows that it stopped describing the game in 2020. The test of rule logic adds a third finding. A rulebook read one clause at a time has the faults of a statute. Cricket puts a batter out twice on one ball and a short text of the darts rules leaves a player who can never finish. Each conflict we found is closed in the same rulebook, by a precedence clause, by the order of the clauses or by a named official. Comparison adds a fourth. The edition of a rule decides properties that no single rulebook shows, such as whether a fight has a last round, and an archive replayed under the wrong edition shows the mistake within one season. The playbook adds a fifth. One recorded play can refute a rule, and a line of a playbook is a claim about an average. Lean proves that the two sides of the card stop answering each other by the third snap from nine of its twelve plays. Of 24 claims on the card that the record can see, the record supports nine and contradicts three.
+
+2. Background
+
+Lean 4 is a programming language and a proof assistant in one system [13]. A definition in Lean can be compiled and run. A theorem about that definition is accepted only when a small trusted program, the kernel, has checked every step. The tactic `decide` asks the kernel to evaluate a finite question outright, which suits rule tables and small boards. A proof that is left unfinished must be marked with the keyword `sorry`, so its absence is easy to audit. A theorem holds for the model as written. Whether the model matches the rulebook is a separate question, and a proof assistant does not answer it.
+
+Table 1 sets a knowledge graph beside a rulebook in Lean, part by part. The left column follows a survey of knowledge graphs [3]. The two differ in one respect that matters here. A graph stores facts and leaves inference to a reasoner that works on them from outside. A Lean model states the rule itself, so it rules on a case that nobody listed, and a property of every case can be proved.
+
+Table 1. A knowledge graph and a rulebook in Lean, part by part, with what this study supplies for each part.
+
+| Part | Knowledge graph | Rulebook in Lean | In this study
+
+| Content | Facts, as entities and typed relations | Rules, as relations from a case to a ruling | 27 rulebooks and one playbook in 7,481 lines
+
+| Schema | An ontology or shapes that say which facts are well formed | Types that say which cases and which rulings exist | A structure of facts and a list of rulings for each rule text
+
+| Query | A graph query returns stored facts | Evaluation returns the ruling on any case, listed or not | A replay program compiled from the same definitions
+
+| Integrity | Constraints flag facts that break the schema | Theorems hold for every case, and the kernel checks each one | 419 theorems, none left unfinished
+
+| Missing content | A fact that the graph lacks | A gap, which is a case with no ruling | The gap test of Section 5
+
+| Conflicting content | Two facts that cannot both hold | A conflict, which is a case with two rulings | The conflict test of Section 5
+
+| Check against the world | Curation against sources | Replay against a public record of play | 16 archives, and reference programs where no archive exists
+
+| Use with a language model | Retrieval grounds what the model asserts | Proof checking constrains what the model infers | Not tested here
+
+We use four terms throughout. An archive is a public record of real play, such as a play-by-play file or a collection of game scores. A reference is an independent program that implements the same rules. A replay feeds recorded inputs through a program compiled from the Lean model and compares the output with what the archive or the reference says. A classified difference is a disagreement that we have traced to its source. The pattern follows the tax work cited above, which computes the tax of 5,000 sample households in Lean and compares the results with three independent tax programs [8]. The ideas behind our eight properties are older. Legal theory treats gaps and contradictions as formal defects of a normative system [14], and requirements engineering checks specification tables for missing and overlapping cases [15]. Two more terms serve the comparison of rulebooks. An edition is the text of one rule in one period, such as the kickoff rule of 2016. A code is the rulebook of one body for a game that other bodies also govern, such as the college code of football.
+
+3. Method
+
+3.1 Rules as relations and eight properties
+
+A program that computes a ruling cannot express a rule that gives two answers or none. We therefore write a rulebook as a relation. The structure `Rules` holds a relation `yields` between a state, an input and an outcome, together with a predicate `ok` that marks well-formed states. Clauses of the rule text become constructors of an inductive relation, one clause each, so that two clauses can fire on the same play. Table 2 lists the eight properties we define over this structure. The file `Rulebook/Goals.lean` states them in 73 lines. Section 5 turns the first two properties into tests that run on the clauses of a rule text.
+
+Table 2. The eight properties of a rulebook, each a Lean definition over rules written as a relation.
+
+| Property | What it says of a rulebook
+
+| `Complete` | Every well-formed situation and input has at least one ruling.
+
+| `Consistent` | No situation and input has two different rulings.
+
+| `DecidedBy` | The rulings are exactly the values of a given function.
+
+| `Safe` | A legal step leads from a well-formed state to a well-formed state.
+
+| `Terminating` | Some whole-number clock falls with every legal step, so play ends.
+
+| `Symmetric` | Exchanging the two sides exchanges the outcomes and nothing else.
+
+| `NoProfitableFoul` | Whatever an illegal input yields, some legal input yields at least as much.
+
+| `AgreesOn` | An amended rulebook gives the old rulings on every input marked untouched.
+
+Listing 1 gives the definitions as they stand in the repository. A rulebook is a pair. The relation `yields` holds the clauses, and the predicate `ok` marks the situations that make sense. Every other notion in this paper is a statement about such a pair.
+
+Listing 1. The type of a rulebook and six of the eight properties, as Lean 4 source. Symmetric and NoProfitableFoul follow the same pattern.
+
+| structure Rules (State Input Outcome : Type) where
+|   yields : State → Input → Outcome → Prop
+|   ok : State → Prop
+| def Complete (r : Rules S I O) : Prop :=
+|   ∀ s i, r.ok s → ∃ o, r.yields s i o
+| def Consistent (r : Rules S I O) : Prop :=
+|   ∀ s i o₁ o₂, r.ok s → r.yields s i o₁ → r.yields s i o₂ → o₁ = o₂
+| def DecidedBy (r : Rules S I O) (f : S → I → O) : Prop :=
+|   ∀ s i o, r.ok s → (r.yields s i o ↔ o = f s i)
+| def Safe (r : Rules S I S) : Prop :=
+|   ∀ s i s', r.ok s → r.yields s i s' → r.ok s'
+| def Terminating (r : Rules S I S) : Prop :=
+|   ∃ clock : S → Nat, ∀ s i s', r.ok s → r.yields s i s' → clock s' < clock s
+| def AgreesOn (old new : Rules S I O) (untouched : S → I → Prop) : Prop :=
+|   ∀ s i o, untouched s i → (old.yields s i o ↔ new.yields s i o)
+
+The first three properties concern single rulings. A rulebook that is complete and consistent is decided by some function, and we prove that implication once. The next two concern play over time. The last three concern fairness and change. A property can fail, and a proof of failure is itself a result.
+
+3.2 The logical representation of a game
+
+A model has three layers, and each is ordinary Lean. Types say what a situation is. Definitions say what a clause does to a situation. Theorems say what follows for every situation at once. We print four games here, because each one uses a different device.
+
+**Clauses as an inductive relation.** Football awards a touchdown when a gain reaches the goal line and a new series when it reaches the line to gain. Listing 2 writes each clause as one constructor of a relation between a situation, a gain and a ruling. Nothing in the first relation says which clause wins when both apply. It gives two rulings on a gain that passes both lines, and Lean proves that it is not consistent. The second relation adds one condition to one clause. Lean then proves that the function `rule` decides it, and that the two relations agree on every gain short of the goal line. Figure 1 draws the same clauses as a tree.
+
+Listing 2. The series of downs in football as two relations and a deciding function. Proofs are omitted, and two constructors that repeat are abridged.
+
+| structure Situation where
+|   down : Nat      -- 1 to 4
+|   toGo : Int      -- yards to the line to gain
+|   toGoal : Int    -- yards to the opponent's goal line
+| inductive Literal : Situation → Int → Ruling → Prop where
+|   | touchdown {s g} : s.toGoal ≤ g → Literal s g .touchdown
+|   | newSeries {s g} : s.toGo ≤ g → Literal s g .newSeries
+|   | nextDown {s g} : g < s.toGo → s.down < 4 → Literal s g .nextDown
+|   | turnover {s g} : g < s.toGo → 4 ≤ s.down → Literal s g .turnoverOnDowns
+| inductive Prioritized : Situation → Int → Ruling → Prop where
+|   | touchdown {s g} : s.toGoal ≤ g → Prioritized s g .touchdown
+|   | newSeries {s g} : g < s.toGoal → s.toGo ≤ g → Prioritized s g .newSeries
+|   -- nextDown and turnover as in Literal
+| def rule (s : Situation) (g : Int) : Ruling :=
+|   if s.toGoal ≤ g then .touchdown
+|   else if s.toGo ≤ g then .newSeries
+|   else if s.down < 4 then .nextDown
+|   else .turnoverOnDowns
+| theorem literal_not_consistent : ¬ Consistent literal
+| theorem prioritized_decidedBy : DecidedBy prioritized rule
+| theorem prioritized_agreesOn : AgreesOn literal prioritized (fun s g => g < s.toGoal)
+
+Figure 1. The football model as two decision trees. Panel (a) gives the ruling after a run or pass that the offense keeps, and panel (b) gives the ruling after a five-yard foul before the snap. The prioritized reading asks about the goal line first, and Lean proves that this reading gives exactly one ruling on every well-formed situation.
+
+**A whole game as a state machine.** A snooker break is small enough to print in full. Listing 3 has a table with a count of reds and a phase, a function `pot` that returns the next table or nothing, and a function `run` that scores a list of pots. Figure 2 draws the phases. The function `bound` gives the most that can still be scored from a table, and one lemma shows that every legal pot lowers the bound by at least its own value. The maximum break follows by induction on the list of pots. The proof enumerates no breaks, and the theorem covers all of them.
+
+Listing 3. The snooker break in full. The value of a pot is 1 for a red and 2 to 7 for the colors. Proofs are omitted.
+
+| inductive Phase where
+|   | free | red | colour
+|   | clearing (k : Nat)      -- the colors are being cleared and k of them remain
+| structure Table where
+|   reds : Nat
+|   phase : Phase
+| def pot (t : Table) (v : Nat) : Option Table :=
+|   match t.phase with
+|   | .free => if v = 1 ∧ 0 < t.reds then some ⟨t.reds, .colour⟩ else none
+|   | .red => if v = 1 ∧ 0 < t.reds then some ⟨t.reds - 1, .colour⟩ else none
+|   | .colour =>
+|     if 2 ≤ v ∧ v ≤ 7 then some ⟨t.reds, if t.reds = 0 then .clearing 6 else .red⟩ else none
+|   | .clearing 0 => none
+|   | .clearing (k + 1) => if v = 7 - k then some ⟨t.reds, .clearing k⟩ else none
+| def run : Table → List Nat → Option Nat
+|   | _, [] => some 0
+|   | t, v :: vs =>
+|     match pot t v with
+|     | some t' => (run t' vs).map (· + v)
+|     | none => none
+| def bound (t : Table) : Nat :=
+|   match t.phase with
+|   | .free => 8 + 8 * t.reds + 27
+|   | .red => 8 * t.reds + 27
+|   | .colour => 7 + 8 * t.reds + 27
+|   | .clearing k => left k      -- the value of the last k colors
+| theorem pot_bound (h : pot t v = some t') : bound t' + v ≤ bound t
+| theorem maximum_break (vs : List Nat) (s : Nat) (h : run fullTable vs = some s) : s ≤ 147
+| theorem maximum_with_free_ball (vs : List Nat) (s : Nat)
+|     (h : run ⟨15, .free⟩ vs = some s) : s ≤ 155
+
+Figure 2. The phases of a snooker break in the model. Each arrow is a legal pot with its value, and every pot lowers the bound printed at the top right by at least that value.
+
+**A conservation law as an invariant.** Baseball scoring is bookkeeping, and its rule is a balance. Listing 4 keeps seven counts for a team. The predicate `Balanced` says that every batter and every placed runner is accounted for as a run, a runner left on base, a putout or a runner still on base. One lemma shows that no play breaks the balance. The scorer's check is the balance at the end of the game, when no runner is still on base. The last theorem says that the check printed in Rule 9.03(c), which has no placed runner, holds exactly when none was placed.
+
+Listing 4. The baseball box score as a state with an invariant. Proofs are omitted.
+
+| structure Team where
+|   on : List Nat      -- bases now held by runners
+|   outs : Nat         -- outs in the current half-inning
+|   runs : Nat
+|   pa : Nat           -- batters who have completed a turn at bat
+|   lob : Nat          -- runners left on base in completed half-innings
+|   po : Nat           -- outs made in the whole game, the other side's putouts
+|   placed : Nat       -- runners placed on base without batting
+| def Balanced (t : Team) : Prop := t.pa + t.placed = t.runs + t.lob + t.po + t.on.length
+| theorem everyone_somewhere (fs : List Fate) :
+|     outsIn fs + homeIn fs + (basesIn fs).length = fs.length
+| theorem step_balanced (t : Team) (p : Play) (hf : p.fits t) (hb : Balanced t) :
+|     Balanced (step t p)
+| theorem box_score_proves {t : Team} (h : Reaches t) :
+|     (finish t).pa + (finish t).placed = (finish t).runs + (finish t).lob + (finish t).po
+| theorem written_rule_iff {t : Team} (h : Reaches t) :
+|     (finish t).pa = (finish t).runs + (finish t).lob + (finish t).po ↔ t.placed = 0
+
+**A board game with a clock.** Chess needs a board, a move generator and a ruling. Listing 5 shows the part that carries the termination proof. A state is a position and a count of half-moves since the last capture or pawn move, where a half-move is one move by one player. Play continues only while the ruling says the game is open. The quantity `measure` weighs every piece as one and every pawn as one more than the ranks it has still to cross. It multiplies the total by 151 and adds the half-moves left before the 75-move draw. A capture, a pawn move or a promotion lowers the weight, and any other move lowers the remainder. So the measure falls with every legal move, which is the property `Terminating`. Its value at the initial position is 19,478, and that number bounds the length of a game.
+
+Listing 5. The part of the chess model that carries the termination proof. The move generator and the proofs are omitted.
+
+| structure State where
+|   pos : Position
+|   clock : Nat        -- half-moves since the last capture or pawn move
+| def legalMoves (p : Position) : List Move :=
+|   (basicMoves p.board p.turn p.ep ++ castleMoves p).filter fun m => !exposed (step p m)
+| def mated (p : Position) : Bool := inCheck p && (legalMoves p).isEmpty
+| def stalemated (p : Position) : Bool := !inCheck p && (legalMoves p).isEmpty
+| def result (s : State) : Result :=     -- checkmate is asked first, as Article 9.6.2 requires
+|   if mated s.pos then .win s.pos.turn.other
+|   else if stalemated s.pos then .draw
+|   else if 150 ≤ s.clock then .draw
+|   else .open
+| def play (ruling : State → Result) : Rules State Move State where
+|   yields s m s' := ruling s = .open ∧ m ∈ legalMoves s.pos ∧ s' = s.step m
+|   ok s := s.pos.board.size = 64 ∧ exposed s.pos = false
+| def measure (s : State) : Nat := 151 * material s.pos.board + (150 - s.clock)
+| theorem step_measure (s : State) (hsize : s.pos.board.size = 64) (hopen : result s = .open)
+|     (m : Move) (hm : m ∈ legalMoves s.pos) : measure (s.step m) < measure s
+| theorem play_terminating : Terminating (play result)
+| theorem game_length {t : State} {n : Nat} (h : Plays start n t) : n ≤ 19478
+| theorem play2009_not_terminating : ¬ Terminating (play result2009)
+
+The other sixteen models use the same devices. Tennis is a state machine with a cycle. Figure 3 shows a game of tennis as the model has it, and the cycle through deuce is the whole proof that a game need not end. Bridge and mahjong are functions on small finite domains, and the kernel checks their theorems by evaluating every case. Go, Othello, checkers, shogi and xiangqi are boards with move generators, as chess is.
+
+Figure 3. One game of tennis in the model. No whole-number clock can fall along both arrows of the thick cycle, so Lean proves that the game is not Terminating.
+
+3.3 The models
+
+Three games are modeled in depth and asked all eight properties. They are American football under the 2026 rulebook of the National Football League [16], golf under the Rules of Golf [17] with the cut rule of the PGA Tour [18], and chess under the Laws of Chess of the International Chess Federation, known as FIDE [19]. Seventeen further games have one file each, and eight rule texts have a second file of clause tests for Section 5. Table 3 gives the size of each model and what it is compared with. The models avoid the mathematical library Mathlib and use only structural recursion, so the kernel can evaluate any definition on a concrete position. Every theorem rests on Lean's standard axioms or on none.
+
+Table 3. The twenty-seven models, with the scoring by judges that boxing and mixed martial arts share. Lines count the Lean files that hold rules and proofs. A shared 85-line file for grid boards, the 73-line file of properties and the 226-line file of clause tests are not shown, and neither is the 616-line playbook of Section 9 with its 45 theorems.
+
+| Game | Rules modeled | Lines | Theorems | Compared with
+
+| American football | Scoring, downs and distance, pre-snap fouls, kickoff editions, plays in a half, overtime by code, the first touch of a pass | 987 | 64 | Archive
+
+| Golf | Hole scores, match play, cut line, Stableford points | 469 | 30 | Archive
+
+| Chess | All moves, checkmate, stalemate, 75-move draw, the pieces before the reform, check by a pinned piece | 1,172 | 66 | Archive and reference
+
+| Tennis | Game, set, tie-break and match | 152 | 4 | Archive
+
+| Baseball | Outs, runs, runners left on base, the scorer's check, extra innings, the third strike | 242 | 12 | Archive
+
+| Basketball | Scoring values, periods and overtime | 75 | 5 | Archive
+
+| Soccer | Kicks from the penalty mark, league points | 131 | 10 | Archive
+
+| Cricket | Deliveries, the over, the innings, the result, the eight dismissals and their precedence | 263 | 14 | Archive
+
+| Bridge | Duplicate scoring table | 168 | 9 | Reference
+
+| Darts | Finishes of a 501 leg, two texts of the bust rule | 314 | 21 | Reference
+
+| Snooker | Order of pots, free ball | 126 | 7 | Reference
+
+| Riichi mahjong | Points from the two counts of a hand, han and fu | 64 | 4 | Reference
+
+| Connect Four | Drops and four in a row | 134 | 8 | Archive
+
+| Othello | Flips and passes | 226 | 10 | Archive
+
+| Hex | Placement and the winning chain | 84 | 3 | Reference
+
+| Go | Capture, suicide, area score | 104 | 4 | Archive and reference
+
+| Checkers | Moves, compulsory capture, crowning | 160 | 4 | Archive
+
+| Poker | Hand ranking, side pots and antes | 152 | 5 | Archive
+
+| Shogi | Moves, drops, promotion | 284 | 4 | Archive and reference
+
+| Xiangqi | Moves and the facing generals | 220 | 5 | Reference
+
+| Boxing | Rounds under three editions | 79 | 7 | Theorems only
+
+| Mixed martial arts | Minutes under two editions, time formats | 71 | 6 | Archive
+
+| Scoring by three judges | The ten point must system, the decision and its six results, shared by boxing and mixed martial arts | 204 | 12 | Archive
+
+| Formula 1 | Lap count, time limit, six scales of points | 163 | 12 | Archive
+
+| Drone racing | A heat of three laps | 31 | 4 | Theorems only
+
+| Tag | Tag, elimination tag and freeze tag | 78 | 5 | Theorems only
+
+| Dodgeball | Hits and the catch rule | 80 | 3 | Theorems only
+
+| Game of Life | Birth and survival on a torus, the four sentences | 116 | 10 | Theorems only
+
+Seven further games serve the comparison of rulebooks in Section 7. Boxing has three editions, mixed martial arts two, and Formula 1 six scales of points. Tag, dodgeball and Life are the shortest rulebooks we could find, and drone racing is a second code of racing. Football gains three files for the kickoff, the half and the codes, and chess gains one for the pieces before the reform of the fifteenth century.
+
+A model covers part of its rulebook. Football has downs, distances, scoring and pre-snap fouls, and it has no game clock. Chess has every move of Article 3 and the automatic draws, and it has no chess clock or draws by claim. Bridge and riichi mahjong cover the scoring tables and no play. Section 11 lists what each model leaves out.
+
+3.4 Replay and classification
+
+Figure 4 shows the method. A runner written in Lean reads requests on standard input and answers them with the model's own functions, so the code that the theorems describe is the code that replays the record. A harness in Python reads the archive, sends requests, and compares the answers with the record. For a game of moves the comparison is strict. At every position the set of legal moves must equal the set a reference library produces, the next position must match, and the final ruling must match. For a game of scores the harness compares each recorded score or total with the model's value.
+
+Figure 4. One Lean model per game serves the proofs and the replay. Differences between the replay and the record are traced to the model, the harness, the record or the rule, and a difference traced to the rule can return as a new theorem.
+
+We treat every difference as unexplained until it is traced. A difference belongs to the model when the Lean code misstates the rule. It belongs to the harness when the Python code misreads the archive. It belongs to the record when the archive is wrong or incomplete on its own terms. It belongs to the rule when the model states the rule correctly and the game has since changed. We fix differences of the first two classes wherever the archive gives us the means, and we report the rest.
+
+3.5 Fault injection
+
+Agreement on every item can mean that a comparison is sound or that it compares nothing. To tell these apart we rerun fifteen replays with damaged requests. The harness removes one move from the middle of each game of moves, removes one point from each tennis match, adds one at bat to each baseball line, adds one trick to each bridge result, and makes similar single changes elsewhere. A working comparison must flag nearly all of them.
+
+3.6 Provenance
+
+All runs took place on 23 and 24 December 2026 on a cloud machine with two cores of an Intel Xeon processor at 2.10 GHz. We used Lean 4.35.0 and Python 3.13.18 with python-chess 2.0.0 [20], python-shogi 1.2.2 [21], pyffish 0.0.91, which wraps the Fairy-Stockfish engine [22], sgfmill 1.1.1 [23], endplay 0.5.12 [24] and the mahjong package 2.3.0 [25]. Appendix B lists each archive with its snapshot and the seed of each random set. The playbook study of Section 9 uses pandas 3.0.5 and numpy 2.5.3, and its resamples use the seed 20261224. Every count in this paper comes from a single run. The replays are deterministic, so a second run reproduces them.
+
+3.7 One edge case, from the text to the test
+
+We take one edge case through the four steps. The case is who may be the first to touch a forward pass in the NFL. It holds two situations that puzzle a newcomer. A lineman may catch a pass if he tells the referee first. A receiver who steps out of bounds may come back onto the field, and he may still not catch the ball. Table 4 sets each step beside what it gives here.
+
+Table 4. The process on one edge case, the first touch of a forward pass. The numbers are from the play-by-play record of the seasons 2009 to 2026.
+
+| Step | What it does | In this case
+
+| 1. Write the text as clauses | A relation from the facts of a case to a ruling, with one clause for each clause of the text | Six facts, 64 cases and five clauses of Rules 8-1-5 and 8-1-8
+
+| 2. State hypotheses and settle them | Lean proves each hypothesis, or proves a case that breaks it | The articles read alone conflict. With one exception applied there is no gap, no conflict and no dead clause. One word carries a rule. Two amendments are narrow
+
+| 3. Replay the record | The same definitions, compiled, rule on every recorded case | 12,723 reports of eligibility, 121 catches by ineligible numbers, 140 fouls for illegal touching and 926 for a player downfield
+
+| 4. Classify each difference | Model, harness, record or rule | 49 catches with no report or tip in the record, classed with the record. 4 fouls with other yards, not traced
+
+**The text.** Six articles answer the question [16]. Rule 5-1-2 gives eligible receivers the numbers 0 to 49 and 80 to 89. Rule 5-3-1 lets a player change the status of his number, in either direction, by a report to the referee before the play. Rule 8-1-5 lists who is eligible, and Rule 8-1-6 lists who is not, among them a receiver who has been out of bounds. Rule 8-1-8 names two fouls. A first touch by a player who was never eligible costs five yards, and a first touch by a receiver who went out and came back costs the down. Rule 7-2-1 ends the play when a runner goes out of bounds. A player with the ball cannot leave the field and play on, and a player without it can.
+
+**Step one, the relation.** A case is one offensive player on one pass. Six facts describe it. They are whether his number is eligible, whether he reported, whether his spot at the snap is an eligible one, whether he has been out of bounds, whether a foul forced him out, and whether a defender or an eligible receiver has already touched the pass. That makes 64 cases. Five clauses rule on them. Listing 6 gives the clauses as a `Book`, which is a list of clauses that each hold a test on the facts and a ruling, and Section 5 gives its definition. Panel (a) of Figure 5 draws the procedure that an official follows.
+
+**Step two, the hypotheses.** Each one is a Lean theorem. Read one article at a time, the text contradicts itself. An end with an eligible number who steps out, returns and catches the pass is eligible under Article 5 and commits a foul under Article 8. Article 6 sets the players of Article 5 aside. With that exception applied, all 64 cases get exactly one ruling, every clause decides some case, and the official's procedure gives the ruling of the text. One word carries a rule. Article 6 makes ineligible a receiver who was legally forced out. Without the word legally, a receiver whom a foul forced out is eligible under one item and ineligible under another. A report changes eligibility in both directions, and a tip by a defender frees every player to catch the pass. Two amendments are narrow. Since 2015 a player with an eligible number who reports as ineligible must line up in the core of the line [26]. Since 2016 the receiver who went out and came back costs the down, where he used to cost five yards [27]. Lean proves that each amendment changes one case and no other.
+
+Listing 6. The first touch of a forward pass, abridged from `Rulebook/Eligibility.lean`. The comments are added and the proofs are omitted.
+
+| structure Facts where
+|   eligibleNumber : Bool   -- he wears 0 to 49 or 80 to 89
+|   reported : Bool         -- he reported a change of position for this play
+|   eligibleSpot : Bool     -- on an end of the line, or a yard behind it
+|   wentOut : Bool          -- he has been out of bounds
+|   fouledOut : Bool        -- a foul forced him out and he came straight back
+|   touched : Bool          -- a defender or an eligible receiver touched the pass
+| def Facts.original (f : Facts) : Bool := (f.eligibleNumber != f.reported) && f.eligibleSpot
+| def text (legally : Bool) : Book Facts Ruling :=
+|   [⟨"8-1-5 (d)", fun f => f.touched, .legal⟩,
+|    ⟨"8-1-8 (a)", fun f => !f.touched && !f.original, .fiveYards⟩,
+|    ⟨"8-1-5 (e)", fun f => !f.touched && f.original && f.wentOut && f.fouledOut, .legal⟩,
+|    ⟨"8-1-8 (b)", fun f => !f.touched && f.original && f.wentOut &&
+|       (!legally || !f.fouledOut), .lossOfDown⟩,
+|    ⟨"8-1-5 (b), (c)", fun f => !f.touched && f.original && !f.wentOut, .legal⟩]
+| def rule (f : Facts) : Ruling :=
+|   if f.touched then .legal
+|   else if !f.original then .fiveYards
+|   else if f.wentOut && !f.fouledOut then .lossOfDown
+|   else .legal
+| theorem articles_alone_conflict : ¬ Consistent ((articles true).literal fun _ => True)
+| theorem sound (f : Facts) : (text true).gap f = false ∧ (text true).conflict f = false
+| theorem first_is_rule (f : Facts) : (text true).first f = some (rule f)
+| theorem the_word_legally_matters :
+|     ¬ Consistent ((text false).literal fun _ => True) ∧ rule fouledOutAndBack = .legal
+| theorem report_changes_eligibility (number reported : Bool) :
+|     rule ⟨number, reported, true, false, false, false⟩ = .legal ↔ number ≠ reported
+| theorem a_tip_frees_everyone (f : Facts) (h : f.touched = true) : rule f = .legal
+
+**Step three, the replay.** The same function, compiled, rules on the play-by-play record of the seasons 2009 to 2026 [28]. The record says on 12,723 plays that a player is eligible by report, and the count has grown from 303 in 2009 to 1,688 in 2025. A player with an ineligible number catches a pass that stands 121 times. The model rules 72 of those catches legal on the facts in the record, 53 by a report and 19 because the pass was tipped first. Players who reported caught 40 touchdown passes. Officials called illegal touching 140 times, and 95 of those fouls were enforced with yards. From the number of the player alone, the model gives the yards of 91. A foul on an ineligible number costs five yards in 8 of 9 cases. A foul on an eligible number costs five yards in 42 of 45 cases through 2015 and no yards in all 41 cases from 2016, which is the amendment. Of 926 fouls for an ineligible player downfield, 917 fall on an ineligible number with no report, and none falls on a player who reported as eligible.
+
+Figure 5. One edge case in the model and in the record. Panel (a) is the procedure that the Lean function `rule` follows. Panel (b) counts the plays of each season on which the record says a player reports as eligible. Panel (c) sorts the 121 catches by a player with an ineligible number that stood. Panel (d) gives the yards enforced for illegal touching, by the number of the player and by period.
+
+**Step four, the classification.** In 49 of the 121 catches the record shows no report and no tip, and the model rules a foul that nobody called. We class these with the record, which does not always carry the fact. Among them are catches on fake kicks and by defenders who line up on offense near the goal line. Four fouls carry yards that the model does not give, and we have not traced them. The best-known play in this record is a two-point try in the game of 30 December 2023 between Detroit and Dallas. The record names number 70 as the player who reported and number 68 as the player who caught the pass, with a foul of five yards for illegal touching. The model gives the same ruling on those facts. The dispute after the game was about who had reported [29]. The model takes the report as an input, which places that dispute in a fact. The text itself gives one ruling for each account of the facts.
+
+4. Results
+
+**Do the models reproduce the record?** They do, with a short list of exceptions that Figure 6 draws and Table 5 itemizes. No comparison misses more than one item in thirty, and the largest shares belong to rules that the model does not have and to records that are wrong. Fourteen of the twenty games in this section have an archive of real play. In football the model reproduces all 1,648 final scores from the scoring plays of six seasons [28] and 185,639 of 186,007 down-and-distance situations. In golf it reproduces all 1,928,053 hole score names and 211 of the 212 cut lines in events that have a cut [30]. In chess it agrees with the python-chess library on every one of 281,070 positions from 4,100 archived games. People played 4,000 of them on the Lichess server [31], and engines played 100 in the Top Chess Engine Championship, known as TCEC [32]. Checkers, Othello and Go agree on every game. For chess, shogi and xiangqi the model also reproduces the published counts of move sequences from the initial position [33, 34, 35]. The remaining six games have no archive that we could reach and are compared with a reference, which is a weaker test.
+
+The three sports added last behave the same way. Basketball reproduces the final score of 6,456 of 6,461 NBA games from the period scores, and every game with a complete record ends when the rule says, at the first period after the fourth with the scores apart [36, 37]. Five play-by-play files are incomplete. Three games of 2025 belong to the All-Star tournament, which was played to a target of 40 points [38]. That is another rulebook. In soccer 35 of 36 penalty shootouts stop at the kick where the model decides them, and the record of the other ends with the shootout still open [39, 40]. One shootout ended after six kicks, the minimum that the theorem `not_decided_before_six` allows. In cricket the model reproduces the winner and the margin of 5,813 of 5,815 matches that were decided without a rain rule [41, 42]. The two exceptions are records that disagree with themselves. The model closes an innings at ten wickets. In 103 innings the record stops with eight or nine wickets down, as happens when a side has no fit batter left, and the model does not cover that case.
+
+**Does the comparison notice damage?** In twelve of the fifteen replays it does, almost without exception, as the right panel of Figure 6 shows. One changed input per item is flagged on every item in tennis, bridge, mahjong, checkers, poker, shogi and xiangqi. It is flagged on 4,531 of 4,532 Othello games, on 422,303 of 422,387 baseball lines and on 1,213 of 1,255 Go games. It is flagged on each of the 36 soccer shootouts and on 6,458 of 6,461 basketball games, where the three exceptions have a single period that the damage cannot remove. Three comparisons do worse. In snooker 14,332 of 20,000 damaged breaks are flagged. The damage leaves 1,549 very short breaks unchanged, and most of the others that pass are illegal before and after it. In Hex only 216 of 6,000 boards are flagged, because one flipped cell seldom changes who wins a random board. The Hex comparison is a weak test, and its agreement in Table 5 should be read that way. In cricket the result survives in 3,289 of 5,815 damaged matches, because a removed ball that scored nothing leaves the winner and the margin as they were. A second check sees much of what the result misses. Among those surviving matches only 3,515 of 6,578 innings still close at their last ball, against 11,516 of 11,626 in the clean run.
+
+Figure 6. Every comparison of a model with a record or a reference, for the twenty games of this section. The left panel gives the share of items that the model does not reproduce, on a logarithmic scale, with one mark for each class of difference. The right panel gives the share of damaged inputs that the same comparison flags.
+
+Table 5. Replay outcomes. A marks an archive of real play and R a reference program. The last column gives every difference with its class.
+
+| Game | Source | Compared | Agree | Differences and class
+
+| Football | A, play-by-play, seasons 2021 to 2026 | 1,648 final scores. 186,007 downs. 6,374 pre-snap fouls | 1,648. 185,639. 6,011 | 697 one-yard spot differences and 32 first-down edge cases, model, which measures in whole yards. 2 others, record
+
+| Golf | A, PGA Tour hole scores, 2021 to 2026 | 1,928,053 hole scores. 11,227 totals. 212 cut lines | All. 11,183. 211 | 22 playoff holes, 22 missing or incomplete cards and 1 cut with incomplete cards, record. 31,270 malformed Stableford rows, record
+
+| Chess | A, Lichess and TCEC. R, python-chess | 4,100 games, 281,070 positions. 300 random games, 135,918 positions | All | 1 of 1,202 recorded results, a win on time after a mating move, record
+
+| Tennis | A, Match Charting Project, men, 2020s | 3,671 matches, 603,190 points | 3,655 matches | 13 matches under other rules, model. 3 charting slips and 16 wrong match lengths, record
+
+| Baseball | A, Retrosheet game logs, 1871 to 2026 | 422,387 team lines | 419,399 as written. 422,117 with placed runners | 2,718 lines, rule. 268 lines, record, of which 267 before 1930. 2 lines, harness
+
+| Basketball | A, NBA play-by-play and schedules, 2021 to 2025 | 6,461 games | 6,456 scores. 6,457 endings | 3 games to a target score, rule. 5 incomplete files and 13 games with misvalued plays, record
+
+| Soccer | A, StatsBomb open data | 36 shootouts | 35 | 1 shootout whose record ends while it is still open, record
+
+| Cricket | A, Cricsheet, T20 and one-day internationals | 6,227 matches, 5,815 decided without a rain rule | 5,813 results and margins | 2 records that contradict themselves, record. 103 innings closed short of ten wickets, model. 167 miscounted overs, record
+
+| Connect Four | A, UCI data set | 67,557 positions | All | None. The reading of the archive was inferred
+
+| Othello | A, WTHOR, 2021 to 2023 | 4,532 games, 271,244 moves | All | None
+
+| Go | A, KGS, April 2019. R, sgfmill | 1,255 games, 234,980 stones | All | None
+
+| Checkers | A, Open Checkers Archive | 22,621 games, 1,158,096 moves | All | None
+
+| Poker | A, PHH hand histories, chiefly the Pluribus sessions | 10,011 hands | 10,003 | 8 hands, an odd chip dropped, record
+
+| Shogi | A, floodgate, 1 January 2024. R, python-shogi | 377 games, 48,042 positions. 150 random games, 35,509 positions | All, and 22 of 22 repetition rulings | None
+
+| Xiangqi | R, Fairy-Stockfish | 400 random games, 76,341 positions | All | None
+
+| Bridge | R, endplay | 2,940 results | All | None
+
+| Mahjong | R, mahjong package | 572 table cells | All | None
+
+| Darts | R, brute force | 200 targets | All | None
+
+| Snooker | R, independent simulation | 20,000 random breaks | All | None
+
+| Hex | R, independent search | 6,000 random boards | All | None. A weak test, as the fault injection shows
+
+**What do the proofs establish?** The strongest results concern whether a game must end. Lean proves that Connect Four ends within 42 moves and Hex within the number of cells, and that Othello ends because every move fills a square. It proves that chess under the present Laws ends, by exhibiting a quantity that every legal move lowers, and the theorem `game_length` bounds a game from the initial position at 19,478 half-moves. The sharp value is 17,697, argued on paper in a recent preprint [43]. Our bound is weaker and is checked by the kernel against the same model that the replay tests. Lean also proves the opposite for ten rule sets as modeled. Play under the 2009 Laws of Chess [44] can continue forever when neither player claims a draw, a tennis game can return to deuce forever, a darts leg can be missed forever, and the moves of checkers, shogi and xiangqi allow two pieces to shuffle without end. Table 6 collects these, and Appendix A lists the principal theorems of every game.
+
+Table 6. Termination results. Each entry is a Lean theorem about the model named.
+
+| Rule set as modeled | Result | Theorem
+
+| Chess, Laws of 2023 | Ends within 19,478 half-moves | `play_terminating`, `game_length`
+
+| Chess, Laws of 2009, no claims | Need not end | `play2009_not_terminating`
+
+| Golf, match play | Ends with the last hole | `matchPlay_terminating`
+
+| Football, one series of downs | Ends within four downs | `series_terminating`
+
+| Connect Four | Ends within 42 moves | `game_terminating`
+
+| Othello | Ends | `game_terminating`
+
+| Hex on n by n cells | Ends within n squared moves | `game_terminating`
+
+| Tennis, one game | Need not end | `play_not_terminating`
+
+| Basketball, with overtime | Need not end | `nba_not_terminating`
+
+| Basketball, four periods only | Ends within four periods | `four_periods_terminating`
+
+| Baseball, extra innings | Need not end | `extra_innings_not_terminating`
+
+| Soccer, kicks from the penalty mark | Need not end | `sudden_death_not_terminating`
+
+| Cricket, one innings | Need not end | `innings_not_terminating`
+
+| Cricket, legal balls only | Ends within six balls an over | `fair_only_terminating`
+
+| Darts, one leg | Need not end | `leg_not_terminating`
+
+| Checkers, moves alone | Need not end | `game_not_terminating`
+
+| Shogi, moves alone | Need not end | `game_not_terminating`
+
+| Xiangqi, moves alone | Need not end | `game_not_terminating`
+
+Other proofs settle the wording of a rule. Article 9.6.2 of the Laws of Chess ends with a sentence that gives checkmate precedence over the 75-move draw. The theorem `literal_not_consistent` shows that without the sentence a mate on the last quiet move is both a win and a draw. Article 9.6.1, the fivefold repetition draw, has no such sentence, and `mate_never_repeats` shows that it needs none. In football a literal reading of two clauses awards both a touchdown and a new series when a gain reaches the goal line and the line to gain together, as Figure 1 shows. The rulebook awards a new series when the ball is dead in the offense's possession at or beyond the line to gain, and it defines a touchdown by the ball in a player's possession at the goal line. We found no article that ranks the two. The order follows only from the articles that end the down on a touchdown and send play to a try. The model states that practice as a priority, and Lean proves that the prioritized reading gives one ruling. Section 5 makes this reading a test and runs it on fifteen rule texts.
+
+A third group gives closed forms and bounds. The scores a football game can reach are characterized exactly, and a team can hold a score of 1 only against 6 or against 8 and more. A golf match over 18 holes can end by exactly 18 margins. No break in snooker exceeds 147, or 155 after a free ball. A three-dart finish exists for the scores from 2 to 170 except seven, and a leg of 501 needs nine darts. In baseball every batter and every placed runner ends a game as a run, a runner left on base or a putout. In Go the area margin equals the territory margin plus the difference in stones played, given a bookkeeping condition that holds in all 1,255 replayed games and that we have not proved. Table 7 shows which of the eight properties hold for the three games modeled in depth.
+
+Table 7. The eight properties in the three games modeled in depth.
+
+| Property | Football | Golf | Chess
+
+| `Complete` | Proved | Proved | Proved for the ruling on a state
+
+| `Consistent` | Fails for the literal clauses, proved. Holds with a priority, proved | Proved | Holds as written, proved. Fails without the last sentence of 9.6.2, proved
+
+| `DecidedBy` | Proved | Proved for the match verdict and the cut | Proved for rulings. Open for moves
+
+| `Safe` | Proved | Proved | Proved
+
+| `Terminating` | Proved for a series of downs only | Proved for match play | Proved, with a bound. Disproved for the 2009 Laws
+
+| `Symmetric` | Proved for reachable scores | Proved for match play | Tested on 416,988 positions
+
+| `NoProfitableFoul` | Proved for one pre-snap foul | Not applicable | Not applicable
+
+| `AgreesOn` | Proved | Proved for the cut change from 70 to 65 | Proved for the 2014 amendment
+
+**What does proof catch that replay does not?** It catches errors in what we believed. We wrote down 2,980, the redoubled grand slam, as the highest score in duplicate bridge, and the kernel refused the theorem. The highest score is 3,160, for one notrump redoubled and vulnerable with all thirteen tricks, and bridge references give the same figure [45]. The replay could not have exposed this, because the model and the reference library already agreed on all 2,940 results. The error was in our statement about the table. The same holds for the chess sentence above and for the bridge amendment of 1987 [46, 47]. Lean shows that before the amendment a side that was not vulnerable could bid seven spades over a vulnerable grand slam and profit by taking two tricks, and that the same sacrifice now needs five.
+
+**What does replay catch that proof does not?** It catches a model that is proved and wrong, and it catches errors in the record. The baseball model first stated the scorer's check as Rule 9.03(c) of the Official Baseball Rules prints it. A team's times at bat, walks, hit batters, sacrifices and awards of first base equal its runs, its runners left on base and the putouts made against it [48]. The theorem was proved. The replay then failed on 2,720 team lines of the 2020s, after one failure in the ninety years before. Since 2020 Rule 7.01(b)(2) places a runner who never batted on second base in each extra half-inning. With that runner counted, 30,948 of the decade's 30,950 lines balance, as Figure 7 shows. The other two lines belong to one eight-inning game of 16 August 2020 that the log lists as a single game. Each is short by one runner, which fits a game scheduled for seven innings, and the harness has no field that says so. The model now carries the placed runner, and the theorem `written_rule_iff` states that the printed check holds exactly when no runner was placed. The 2026 edition still prints the check without the placed runner, although Rule 7.01(b)(2) tells the scorer to record each placement. The correction itself is known elsewhere. The softball scoring rules in the scorebook of the National Collegiate Athletic Association add the tie-breaker runner to the same check [49]. The replay adds the count in the record, and Lean adds a proof of the corrected statement.
+
+Figure 7. The share of team lines in the Retrosheet game logs that fail the scorer's check, by decade. The check as printed fails on 2,720 lines of the 2020s, which is 8.79% of the decade, and on two lines once placed runners are counted. Early records fail for reasons of their own.
+
+Replay also found defects in our own code that no theorem addressed. An early football harness credited every safety to the defense and missed one that belonged to the kicking team. The golf harness met Modified Stableford rows whose recorded pars include minus five and seven, and we added a class for malformed records. An early baseball harness assumed seven innings for every doubleheader of 2020 and 2021. Four lines from the doubleheader of 28 July 2020, whose line scores run nine innings, exposed the error. The poker harness counted a big blind ante as part of the bet to call. One hand from the World Series of Poker exposed that error while we measured the size of each deviation, and the model now treats antes as dead money. In the archives themselves the replay found sixteen tennis matches listed with the wrong match length [50], three with charting slips, a chess game whose last move is a checkmate by Black and whose recorded result is a win for White on time, and eight poker hands whose recorded stacks sum to one chip less than they began with [51]. The Connect Four data set [52] describes its 67,557 positions as those in which the next move is not forced. The model reaches 184,275 positions in eight moves, and the archive is exactly the set in which neither player has an immediate win, with one position kept from each left-right mirror pair. The page of the data set says nothing of mirror images.
+
+One finding concerns how the game is played. The tennis theorem `fewer_points_can_win` builds a match won 48 points to 56. In the archive 200 of 3,596 completed matches, or 5.6%, went to the player who won fewer points. Wright, Rodenberg and Sackmann report about 4.5% in more than 61,000 professional matches [53]. Our sample is smaller and consists of matches that volunteers chose to chart.
+
+**What does each deviation change?** A count of disagreements says little until each one is weighed. Table 8 gives the size of every deviation and what it alters. Most are small. The football model measures in whole yards, and officials spot the ball in fractions. The model is a yard off on 697 of 192,381 rulings, and it gives the same down as the record on every one of them. It gives a different down on 32 others, all after a five-yard foul by the defense. In 31 of them the model awards a first down that the officials did not, and 23 of those came on third or fourth down. A record in whole yards cannot settle about one such ruling in two hundred. The eight poker hands lose one chip each. One deviation is large. A chess game in the Lichess archive ends with Black giving checkmate, and the record awards the game to White on time.
+
+The baseball deviation is systematic. The printed check fails in each of the 1,360 games from 2020 to 2026 that went past the scheduled innings, which is 8.8% of the 15,475 games, and it fails on both team lines. The line is short by one runner in 1,950 cases, by two in 546 and by as many as seven, with 3,788 placed runners in all on the 2,718 lines that we can count. A scorer who follows Rule 9.03(c) as printed rejects every extra-inning box score.
+
+Table 8. What each deviation and each rule change alters. Record rows compare the archive with the model. Rule rows replay the archive under two versions of a rule, or cite a theorem.
+
+| Kind | Game | Deviation or rule change | Cases | Size | What it changes
+
+| Record | Football | The spot in whole yards | 697 of 192,381 rulings | One yard | Nothing. The down is the same in every case
+
+| Record | Football | A first down after a five-yard foul by the defense | 32 of 6,374 fouls | Under one yard | The down. The model awards 31 first downs that officials did not, 23 of them on third or fourth down
+
+| Record | Baseball | The printed check without the placed runner | 2,720 lines in 1,360 games | One to seven runners a line, 3,788 in all | Every extra-inning box score since 2020 fails the scorer's check
+
+| Record | Baseball | Early box scores | 268 lines, 267 of them before 1930 | Not measured | The record does not balance
+
+| Record | Chess | A result recorded against the board | 1 of 1,202 games decided on the board | The whole point | The winner. Black mates and the record gives White the game on time
+
+| Record | Poker | The odd chip of a split pot | 8 of 10,011 hands | One chip, with a big blind of 100 | One chip leaves the table in the record
+
+| Record | Golf | Playoff holes inside a recorded total | 22 of 11,227 totals | The playoff strokes | The total, and never the regulation score
+
+| Record | Tennis | A match length listed wrongly | 16 of 3,671 matches | None | Nothing in the score
+
+| Rule | Golf | The cut at 65 and ties against 70 and ties [18] | 179 tournaments | 706 players, up to 25 in one. The line moves in 56 tournaments, by one stroke | Who plays the weekend
+
+| Rule | Chess | A draw by claim against an automatic draw | 4,000 human games | 45 games with an unclaimed draw, 21 of them with a winner | Half a point for each of the 11 losers who could have claimed
+
+| Rule | Tennis | Sets against points won | 3,596 completed matches | 200 winners with fewer points, by up to 17. 45 level | The winner, in 5.6% of matches
+
+| Rule | Checkers | Compulsory capture | 1,158,096 moves | 304,739 positions, 26.3% | The mover may choose only among captures
+
+| Rule | Baseball | A runner placed on second base in extra innings | 2,127 games before 2020, 1,359 since | The chance of a further inning falls from 0.55 to 0.28 | How long a level game lasts. The mean falls from 2.22 extra innings to 1.39
+
+| Rule | Soccer | Three points for a win against two | 9 full league seasons, 133 teams | 36 final places change. No champion changes | The bottom three, in 4 of the 9 seasons
+
+| Rule | Soccer | Five substitutes against three | 3,074 team-matches from June 2020 | 2,285 used four or more, 74% | Who plays
+
+| Rule | Basketball | Overtime against a drawn game | 6,457 games | 331 level after four periods, 5.1% | Those games would stand as draws
+
+| Record | Cricket | An over miscounted | 167 of 356,298 overs | One ball too few in 83, one too many in 84 | A ball lost or gained
+
+| Rule | Bridge | The undertrick scale of 1987, by theorem | Every contract | Five tricks needed, up from two | When a sacrifice over a grand slam pays
+
+| Rule | Mahjong | The optional rounding of 1,920 to 2,000, by theorem | Every hand | Two combinations of han and fu | The payment for those two hands only
+
+**What does a rule change cost in real play?** The same model can replay an archive under a rule that is no longer in force, and the difference is the cost of the amendment. The PGA Tour moved its cut from the low 70 players and ties to the low 65 and ties in 2019. We ran both rules over the 36-hole scores of 179 tournaments, and Figure 8 shows the outcome beside three other rules. The two rules draw the same line in 123 of them, because the players tied at the line already reach past the 70th place. In the other 56 the lines are one stroke apart, and 706 players who would have played the weekend under the old rule went home, as many as 25 in one tournament. Chess shows the cost of a draw that must be claimed. In 45 of the 4,000 human games a position occurred for the third time and the player to move played on. Of those games 24 were drawn in the end and 21 had a winner, and in 11 the loser had held the right to claim. The amendment of 2014 makes the draw automatic only at the fifth occurrence, which ended one game in this archive. Tennis shows what the set structure costs the player who wins more points. In 200 of 3,596 completed matches the winner took fewer points, by as many as 17, and in 45 more the two players were level. Soccer shows the reach of two more rules. We rank nine full league seasons by points, then goal difference, then goals scored, once with three points for a win and once with two. The choice moves 36 of 133 final places and no champion, and it alters the bottom three in four of the nine seasons. A temporary amendment of May 2020 raised the number of substitutes from three to five, and it became permanent in 2022 [54]. From June 2020 a side used four or more substitutes in 2,285 of 3,074 team-matches, against 12 of 4,848 before. Basketball has the smallest loop to price. Of 6,457 games 331 were level after four periods, and a rulebook without overtime would have left them drawn. Two amendments are settled by theorems alone. The bridge scale of 1987 raises the tricks needed for a profitable seven-spade sacrifice over a vulnerable grand slam from two to five. The optional rounding rule in mahjong raises the basic points of two hands from 1,920 to 2,000 and changes no other hand.
+
+**Which rules does the archive never exercise?** An archive tests only the rules that play reaches. No poker hand in the archive has a side pot, so the side-pot arithmetic rests on its theorems. No Go game has a suicide or a forbidden recapture. No human chess game reaches the 75-move draw, which only the random games exercise, and no tennis match uses an advantage final set. Agreement on these rules is untested by real play.
+
+**What does it cost?** The twenty-seven models, the playbook of Section 9 and their proofs take 7,481 lines of Lean, the runners 923 and the harness 4,182 lines of Python. Proof is the larger share where it is deep. Chess needs 312 lines for the rules and 727 for the proofs. The model is also slow. Counting the 4,865,609 five-move sequences from the initial chess position takes it 31.0 seconds and python-chess 7.0 seconds on the same machine, because we wrote the model for the kernel, and speed came second.
+
+Figure 8. Four rules measured on recorded play. Panel (a) counts the players whom the golf cut at 65 sends home and the cut at 70 would keep. Panel (b) gives the points of the winner less the points of the loser in tennis. Panel (c) ranks one league season under three points for a win and under two, and the dotted line marks the bottom three. Panel (d) gives the substitutes that a side used before and after the amendment of 2020.
+
+5. The logic of a rule text
+
+**What can be wrong with a rule text?** A formal check of the federal law of the United States reports 1,516 faults of logic in six classes, among them 967 conflicting rules, 233 impossible rules, 88 circular definitions and 55 gaps [11]. We put the same question to a rulebook. That report does not define its classes, so the reading for games in Table 9 is ours. We add two tests that statutes also invite. A cliff is a point where one unit of play moves the result by far more than the units around it. Judgment is a ruling that the text hands to an official.
+
+Table 9. Eight tests on a rule text. The second column names the class of fault in the check of statutes that each test answers to, in our reading. The sixth class of that check, one term with two definitions, is the subject of Section 7.
+
+| Test | Class in the check of statutes | Lean statement | Where it appears
+
+| Conflict | Conflicting rules | `Book.conflict b f = true`, which refutes `Consistent` | Cricket, chess, football and the decision of the judges, each closed by a clause or by practice
+
+| Gap | Gap | `Book.gap b f = true`, which refutes `Complete` | The short bust rule of darts and the four sentences of Life
+
+| Dead clause | Impossible rules | `Book.dead b cases` is not empty | None in the three texts tested
+
+| Impossible duty | Impossible rules | `¬ CanEnd r over s`, or `Stuck r over s` | A darts player left on 1 under the short bust rule
+
+| Circular term | Circular definition | Lean does not accept the definition | None. Chess avoids one by Articles 3.1.3 and 3.9.1
+
+| Paying foul | Inverted rules | `NoProfitableFoul` fails | The bridge sacrifice before 1987
+
+| Cliff or reversal | No class | `jump f x`, the change for one more unit | Bridge, the golf cut, tennis and the cards of the judges
+
+| Judgment | No class | `Book.withJudge b judge`, for every `judge` | Golf, baseball, soccer and the cards of the judges
+
+**How do we state the tests in Lean?** A section of a rulebook becomes a list of clauses in the order of the text. A clause has a test on the facts of a case and a ruling. We read the list twice. In the literal reading every clause that applies gives its ruling, so a case can have two rulings or none. In the ordered reading the first clause that applies decides. Listing 7 gives the definitions. A gap is a case to which no clause applies, and a conflict is a case on which two clauses rule differently. Both are computable, so the kernel runs them over every case of a small text. Two theorems tie the tests to the properties of Table 2. A case with a conflict refutes consistency. A text with no gap and no conflict is decided by its first applicable clause, which is the third property. The procedure is the one that Section 4 applies to chess. We read a text once without one of its clauses and once with it. If the first reading has a fault and the second has none, that clause carries the rule.
+
+Listing 7. The tests on clauses, abridged from `Rulebook/Logic.lean`, and the cricket dismissals, abridged from `Rulebook/CricketLogic.lean`. In `stands` the three factors after `f.met m` are Laws 32.2, 33.5 and 39.1.2. Proofs are omitted.
+
+| structure Clause (F R : Type) where
+|   name : String
+|   applies : F → Bool
+|   ruling : R
+| abbrev Book (F R : Type) := List (Clause F R)
+| def Book.literal (b : Book F R) (ok : F → Prop) : Rules F Unit R where
+|   yields f _ r := ∃ c, c ∈ b ∧ c.applies f = true ∧ c.ruling = r
+|   ok := ok
+| def Book.first (b : Book F R) (f : F) : Option R :=
+|   (b.find? fun c => c.applies f).map (·.ruling)
+| def Book.gap (b : Book F R) (f : F) : Bool := b.all fun c => !c.applies f
+| def Book.conflict (b : Book F R) (f : F) : Bool :=
+|   b.any fun c => c.applies f && b.any fun d => d.applies f && decide (c.ruling ≠ d.ruling)
+| theorem Book.not_consistent_of_conflict (b : Book F R) (ok : F → Prop) (f : F)
+|     (hok : ok f) (h : b.conflict f = true) : ¬ Consistent (b.literal ok)
+| theorem Book.decidedBy (b : Book F R) (ok : F → Prop) (d : R)
+|     (hg : ∀ f, ok f → b.gap f = false) (hc : ∀ f, ok f → b.conflict f = false) :
+|     DecidedBy (b.literal ok) (fun f _ => (b.first f).getD d)
+| def stands (f : Facts) (m : Method) : Bool :=
+|   f.met m && (m == .bowled || !f.bowled) && (m == .bowled || m == .caught || !f.caught) &&
+|     (m != .runOut || !f.stumped)
+| def padThenStumps : Facts := ⟨true, false, false, false, true, false, false, false⟩
+| theorem each_law_not_consistent : ¬ Consistent (eachLaw.literal fun _ => True)
+| theorem bowled_takes_precedence :
+|     withPrecedence.conflict padThenStumps = false ∧
+|     withPrecedence.first padThenStumps = some (some .bowled)
+| theorem fourteen_pairs_ordered :
+|     pairs.length = 28 ∧ (openPairs eachLaw).length = 28 ∧
+|     (openPairs withPrecedence).length = 14
+
+**Do two clauses rule on one case?** In cricket they do. Each of eight methods of dismissal has a Law of its own [42]. A ball that goes from the pad onto the stumps meets the conditions of Bowled and of Leg before wicket, and the theorem `each_law_not_consistent` shows that the Laws read one at a time put the striker out twice. The Laws repair this in three places. Law 32.2 gives Bowled precedence over every other method. Law 33.5 gives Caught precedence over every method except Bowled, and Law 39.1.2 gives Stumped precedence over Run out. Lean proves that the three clauses leave one dismissal whenever Bowled or Caught is met. The same test counts what they leave open. Eight methods make 28 pairs, and the three clauses order 14 of them. For the other 14, such as Leg before wicket with Hit wicket, we found no clause. Law 20.1.1.3 makes the ball dead from the incident that causes a dismissal, so in play the first incident decides. We have not had this confirmed by an umpire or by the MCC. The rule on scoring by three judges holds a milder case. A majority draw is a bout in which two judges score a draw [55]. If two means at least two, three level cards are a unanimous draw and a majority draw at once. Read as exactly two, the six results by decision cover all 27 sets of cards once each. Lean makes the reader choose. Football has both kinds, as Section 3.7 shows for the first touch of a pass, where one article is an exception to another and one word separates two items.
+
+**Does every case get a ruling?** The third strike in baseball is the cleanest text we tested. Three clauses of the Official Baseball Rules cover it [48]. The batter is out when the third strike is caught, and out when it is not caught with first base occupied and fewer than two out. In the remaining cases the batter becomes a runner. The eight cases get one ruling each, and every clause decides at least one case. The rule of the song, three strikes and you are out, contradicts the book in three of the eight. Life is the opposite case. Its rules are usually given as four sentences on survival, isolation, overcrowding and birth [56, 57]. No sentence speaks of an empty cell whose count of live neighbors differs from three, which is 8 of the 18 cases. The reader supplies that such a cell stays empty, and with that default the four sentences equal the one-line rule of Section 7.
+
+**Can a rule demand the impossible?** A leg of darts must finish on a double, and the lowest double scores 2. A player left on 1 can therefore never finish. Two rule texts state the bust rule that should prevent this. The playing rules of the British Darts Organisation void a visit that scores more than the player requires [58]. The rules of the World Darts Federation also void a visit that reaches zero without a double and a visit that leaves a score of one [59]. Listing 8 models both, and panel (c) of Figure 9 draws them. Under the short text a player on 2 who hits a single 1 stands on 1, and `short_strands` proves that no line of play from there ends the leg. Under the full text `full_safe` proves that no player is ever left on 1, and `full_can_end` proves that some line of play ends the leg from every score of 2 or more. Players apply the full rule under either text, and the proof shows that the short text relies on them to. We read the short text in an undated copy on a retailer's page, and we found no copy published by the organization itself. Board games meet the same duty with a ruling. A chess player with no legal move is checkmated or stalemated, and an Othello player with no move passes unless the game is over. Lean proves for both games that no position is left without a ruling.
+
+Listing 8. Two texts of the darts bust rule, abridged from `Rulebook/DartsLogic.lean`. A state is the score that a player still requires, and 0 stands for a leg that is won. Proofs are omitted.
+
+| inductive Short : Nat → Visit → Nat → Prop
+|   | win : v.total = s → v.double = true → Short s v 0
+|   | bust : s < v.total → Short s v s
+|   | count : v.total < s → Short s v (s - v.total)
+| inductive Full : Nat → Visit → Nat → Prop
+|   | win : v.total = s → v.double = true → Full s v 0
+|   | over : s < v.total → Full s v s
+|   | noDouble : v.total = s → v.double = false → Full s v s
+|   | leavesOne : v.total + 1 = s → Full s v s
+|   | count : v.total + 1 < s → Full s v (s - v.total)
+| theorem short_not_complete : ¬ Complete short
+| theorem short_strands : ¬ CanEnd (playable short) (fun s => s = 0) 1
+| theorem full_sound : Complete full ∧ Consistent full
+| theorem full_safe : Safe full
+| theorem full_can_end (s : Nat) (h : 2 ≤ s) : CanEnd (playable full) (fun s => s = 0) s
+
+**Is a definition circular?** Chess comes close. A legal move is one that does not leave the mover's king in check. Check is an attack on the king. If an attack required a legal move, the three terms would define one another. Articles 3.1.3 and 3.9.1 cut the circle. A piece attacks a square even when it cannot legally move there [19]. The theorem `pinned_piece_gives_check` shows the consequence on a board, where a bishop pinned to its own king has no legal move and still gives check. Lean guards against the fault on its own account. It accepts a recursive definition only with a proof that the recursion ends, so a circular definition does not compile.
+
+**Where does judgment enter?** Three of the rulebooks say outright who decides a case that the text does not cover. An umpire rules on any point that the baseball rules do not cover [48]. A golf committee decides any situation that the Rules do not cover [17]. The body that keeps the Laws of soccer writes that they cannot deal with every situation and expects the referee to decide within the spirit of the game [40]. We model the official as a parameter of the text, so a theorem holds for every official. One theorem says that two officials can differ only on a case where the text has a gap. Soccer also shows judgment inside a rule. When two offenses occur at the same time the referee punishes the more serious one [40]. Lean proves that exactly one offense is punished under any ranking, and that two referees who rank two offenses in opposite orders both follow the Law and rule differently. The text gives each official one ruling. It does not give two officials the same one. Legal theory calls such terms open-textured.
+
+**Where are the cliffs?** In duplicate bridge every trick adds to the score. Lean proves that the trick which makes the contract adds between 120 and 3,380 points, while any other trick can add as little as 20. Golf has the cut line, where one stroke sends a player home, and Section 4 counts the 706 players whom a change at that line removed. A score can also reverse. A tennis player can win a match with fewer points, as 200 of 3,596 archived matches show, and a fighter can win five of the nine rounds that three judges score and lose a split decision. Formula 1 and mahjong have no reversal, since a better result never scores less in either. A rule can also pay the offender. Before 1987 a side that was not vulnerable could bid seven spades over a vulnerable grand slam and profit by taking two tricks, and the amendment raised that number to five [47].
+
+Figure 9. Rule logic in three views. Panel (a) gives the result of each test on each rule text. C marks a fault proved absent, R a fault that one clause of the text repairs, O a case left to the reader or an official, and M a cliff or a reversal that is proved and sized. Panel (b) gives the method of every dismissal in 6,357 cricket matches by the umpire's call. Panel (c) follows a darts player who requires 2 under two texts of the bust rule.
+
+**What does the archive say?** Rule logic has consequences that a record can confirm. Laws 21.18 and 22.9 name the methods of dismissal that stand when the umpire has called No ball or Wide [42]. We put every dismissal of 6,357 international matches to the Lean function for those two Laws [41]. All 86,083 dismissals by one of the eight methods are allowed on their call. The 34 that fall on a No ball are run outs, and the 218 on a Wide are 158 stumpings, 57 run outs and 3 hit wickets, as panel (b) of Figure 9 shows. With every call changed to No ball the check flags 79,522 of them, so it can notice an error. One delivery in the record carries two dismissals, a batter bowled and a partner run out, in a match of 24 May 2026. Law 20.1.1.3 excludes that, and we class it as a fault of the record. The football record shows the conflict of Section 4 in another light. In the seasons 2009 to 2026 it marks 22,739 of 22,741 touchdowns from scrimmage as first downs too [28]. The statistics keep both labels and the game keeps one ruling, since no new series follows a touchdown. For the judges, Section 7 reports that the decision named from the three cards matches the record in 4,131 of 4,136 bouts.
+
+**What did the audit find?** Panel (a) of Figure 9 gives all 37 entries on fifteen rule texts. Each entry names the theorems that carry it, 51 in all, and the script that draws the figure stops if one is missing from the source. Twenty entries prove a fault absent in the text as written. Seven show a fault that appears without one clause of the text and vanishes with it. Six show a case that the text leaves to the reader or to an official, and four size a cliff or a reversal. Table 10 lists the faults. We found no conflict that a rulebook and its practice leave standing. That separates these texts from the statutes, where the same kind of test reports conflicting rules in force [11]. A rulebook is applied in public thousands of times a season, and a clause that gives two rulings does not last there. The fine print is where the repair is kept. The theorem `the_fine_print_carries_the_rule` states this for football, chess, cricket and darts at once.
+
+Table 10. The faults that the tests found, with what closes each one. A theorem named twice belongs to two games and lives in the file of each.
+
+| Rule text | Fault in the reading without the clause | What closes it | Lean theorems
+
+| Cricket, the eight dismissals | One ball gives two dismissals in all 28 pairs of methods | Laws 32.2, 33.5 and 39.1.2 order 14 pairs, and the order of events decides the rest | `each_law_not_consistent`, `bowled_or_caught_settles`, `fourteen_pairs_ordered`
+
+| Chess, the end of the game | A mate on the 75th quiet move is a win and a draw | The last sentence of Article 9.6.2 | `literal_not_consistent`, `written_sound`
+
+| Football, the first touch of a pass | An end who steps out and returns is eligible and commits a foul. Without one word, so does a receiver whom a foul forced out | Article 6 as an exception to Article 5, and the word legally | `articles_alone_conflict`, `the_word_legally_matters`, `sound`
+
+| Football, the ruling on a down | A gain to the goal line is a touchdown and a new series | No article. The articles that end the down on a score | `literal_not_consistent`, `prioritized_sound`
+
+| Judges, the six results by decision | Three level cards are a unanimous draw and a majority draw | Reading two judges as exactly two, or the order of the clauses | `at_least_two_not_consistent`, `exactly_two_decides`
+
+| Darts, the bust rule | Zero without a double has no ruling, and a player left on 1 can never finish | The two further cases of the full rule | `short_not_complete`, `short_strands`, `full_sound`, `full_safe`, `full_can_end`
+
+| Life, the four sentences | Eight of 18 cases have no sentence | The reader, who keeps an empty cell empty | `sentences_gaps`, `sentences_not_complete`, `default_gives_the_rule`
+
+| Bridge, the penalties before 1987 | A sacrifice over a grand slam pays with two tricks | The amendment of 1987 | `old_sacrifice`, `new_sacrifice`
+
+| Soccer, two offenses at once | The ruling depends on how the referee ranks them | The referee | `one_offense_punished`, `ranking_decides`
+
+| Baseball, the third strike | None. Three clauses give eight cases one ruling each | Nothing is needed | `sound`, `every_clause_live`, `song_conflicts`
+
+| Chess, check and the legal move | None. Attack does not depend on legality | Articles 3.1.3 and 3.9.1 | `pinned_piece_gives_check`
+
+| Chess and Othello, no legal move | None. Every such position has a ruling | Articles 5.1.1 and 5.2.1 in chess, the pass in Othello | `no_deadlock`
+
+6. Rules as mathematical statements
+
+**What does a rulebook say in mathematical terms?** Few rules of a game are written as mathematics, and many of their consequences are. Table 11 restates eighteen results of the repository as plain claims. Each has a Lean name and a proof that the kernel has checked. A bound says how long or how large something can be. An invariant says what never changes. A structure claim says what a piece or a pattern can reach. A comparison says where two editions of a rule agree. Several claims come with a witness. The break of 147 is played out inside the proof, and the half of football with 3T plays is built for every T.
+
+Table 11. Eighteen results as mathematical statements. Each row gives the claim, its kind and the Lean theorems that carry it.
+
+| Claim | Kind | Lean theorems
+
+| A game of chess under the Laws in force since 2014 ends within 19,478 half-moves. | Bound | `Chess.game_length`
+
+| A half of football of T seconds without fouls holds at most 3T plays, and some half holds exactly 3T. | Bound, reached | `Half.half_bound`, `Half.bound_attained`
+
+| With the extension for a foul by the defense, a half of n + 3 plays exists for every n. | No bound | `Half.no_bound_with_fouls`
+
+| No break in snooker exceeds 147, or 155 after a free ball, and both are reached. | Bound, reached | `Snooker.maximum_break`, `maximum_break_exists`
+
+| The score of one deal of duplicate bridge lies between minus 7,600 and 3,160. | Bound | `Bridge.score_bounds`
+
+| No penalty shootout is decided before the sixth kick. | Lower bound | `Soccer.not_decided_before_six`
+
+| A bout under the Unified Rules of mixed martial arts lasts at most 25 minutes. | Bound | `MMA.at_most_25_minutes`
+
+| On a lap of L meters a Grand Prix has ⌊305,000 / L⌋ + 1 laps, the least number that exceeds 305 km. | Well defined | `FormulaOne.laps_exceed`
+
+| A race with a limit of 7,200 seconds and laps of at most m seconds is over before 7,200 + m seconds. | Bound | `Racing.timed_safe`, `timed_terminating`
+
+| The old chess elephant reaches exactly 8 of the 64 squares from any start. The four elephants of the opening position share no square. | Structure | `OldChess.alfil_reaches_eight`, `elephants_never_meet`
+
+| One move takes the old counsellor to at most 4 squares and the queen to 27, the elephant to at most 4 and the bishop to 13. | Structure | `OldChess.reform_mobility`
+
+| The glider of Life is back in shape one cell down and across after four generations. | Structure | `Life.glider_moves`
+
+| In a box score, plate appearances and placed runners equal runs, runners left on base and the other side's putouts. | Invariant | `Baseball.box_score_proves`
+
+| In freeze tag the runners, free and frozen, never change in number. In dodgeball no player joins or leaves a side. | Invariant | `Tag.runners_conserved`, `Dodgeball.squads_conserved`
+
+| A decision by three judges is the same when the cards are shuffled, and it swaps when the corners swap. | Symmetry | `Scorecard.decision_ignores_order`, `decision_symmetric`
+
+| A fighter can win five of the nine rounds scored by three judges and lose the decision. | Witness | `Scorecard.more_rounds_can_lose`
+
+| The NFL kickoff rule of 2023 agrees with the rule of 2016 except on fair catches behind the 25, and it equals the college rule. | Comparison | `Kickoff.amendment_2023_is_narrow`, `nfl_2023_is_the_college_rule`
+
+| Two wins outscore three second places on the Formula 1 scale of 1991 and on neither later scale. | Comparison | `FormulaOne.two_wins_or_three_seconds`
+
+**How many plays can a half of football hold?** Listing 9 models a half as a clock of T seconds and a phase of play. A timed down takes at least one second. A kickoff that is not returned takes none, because the clock starts when the ball is legally touched in the field of play (Rule 4, Section 3, Article 1), and a try is an untimed down (Article 2) [16]. The college code has the same two rules [60]. Call the potential of a situation 3c for a kickoff with c seconds left, 3c − 1 for a scrimmage down and 3c + 1 for a try. Every play lowers the potential by at least one, so a half of T seconds without fouls holds at most 3T plays. The bound is exact. A touchdown each second, a try and a kickoff out of the end zone fill the half with 3T plays, and the theorem `bound_attained` builds that half for every T. A half of 1,800 seconds in the NFL or in college holds at most 5,400 plays, and a high school half of 1,440 seconds at most 4,320. One clause removes the bound. A foul by the defense on the play during which time expires extends the period by an untimed down [16], and the theorem `no_bound_with_fouls` builds a legal half of n + 3 plays for every n.
+
+Listing 9. Five of the ten clauses of a half of football, the potential, and four theorems, abridged from `Rulebook/FootballHalf.lean`.
+
+| inductive Step : State → State → Prop where
+|   | touchback {c} : 0 < c → Step ⟨c, .kickoff⟩ ⟨c, .scrimmage⟩
+|   | down {c t} : 0 < t → t < c → Step ⟨c, .scrimmage⟩ ⟨c - t, .scrimmage⟩
+|   | touchdown {c t} : 0 < c → 0 < t → Step ⟨c, .scrimmage⟩ ⟨c - t, .try_⟩
+|   | tryThenKick {c} : 0 < c → Step ⟨c, .try_⟩ ⟨c, .kickoff⟩
+|   | tryAtTheEnd : Step ⟨0, .try_⟩ ⟨0, .over⟩
+| def pot : State → Nat
+|   | ⟨c, .kickoff⟩ => 3 * c
+|   | ⟨c, .scrimmage⟩ => 3 * c - 1
+|   | ⟨c, .try_⟩ => 3 * c + 1
+|   | _ => 0
+| theorem step_pot (h : Step a b) : pot b + 1 ≤ pot a
+| theorem half_bound (h : Plays Step ⟨T, .kickoff⟩ n e) : n ≤ 3 * T
+| theorem bound_attained : ∀ T, 0 < T → Plays Step ⟨T, .kickoff⟩ (3 * T) ⟨0, .over⟩
+| theorem no_bound_with_fouls (T n : Nat) (hT : 0 < T) :
+|     Plays StepF ⟨T, .kickoff⟩ (n + 3) ⟨0, .over⟩
+
+**How far is real play from the bound?** Very far in football and no distance at all in mixed martial arts, as Figure 10 shows. The 9,708 halves of regulation from 2009 to 2026 hold between 55 and 110 plays, with a median of 77. The fullest half reaches 2% of the bound. The record also tests the assumptions about time. A try takes no time in 24,753 of 24,760 cases, and a kickoff for a touchback takes none in 23,382 of 23,763. A timed down takes at least a second in 668,486 of 671,489 cases. In the other 3,003 the record shows the same clock before and after the down, and we have not traced whether the play or the record is short. The loop of untimed downs is rare. A scrimmage down was snapped at 0:00 in 92 halves, once in 90 of them, twice in one and three times in one. In mixed martial arts the bound is the usual ending. A bout of three rounds lasts at most 15 minutes, and 3,851 of 8,071 such bouts, or 48%, end on that minute.
+
+Figure 10. Two proved bounds beside the record. Panel (a) gives the plays in each half of regulation in the NFL from 2009 to 2026, on a logarithmic scale, with the bound of 5,400 plays. Panel (b) gives the minutes fought in UFC bouts of three rounds, where the bound of 15 minutes is the most common ending.
+
+7. One game, several rulebooks
+
+**Why compare rulebooks?** Comparative law sets two legal systems side by side and asks how each rules on the same facts [12, 61]. Game rules allow the same study with less doubt, because two rulebooks for one game can be run on one record. We compare along three lines. One rule changes over time. One game has several codes at the same time. Some games have so short a rulebook that a single clause decides their character. Seven games join the twenty for this purpose. They are boxing, mixed martial arts, Formula 1, drone racing, tag, dodgeball and Conway's Game of Life. Table 13 lists every comparison with a record in this section.
+
+**Does an archive show which edition was in force?** It does, season by season. The NFL kicked off from its 30-yard line from 1994 and from the 35 from 2011 [62]. A touchback brought the ball out to the 20 until 2016 and to the 25 after [63]. From 2023 a fair catch behind the 25 was spotted at the 25 [64]. The dynamic kickoff of 2024 put a touchback at the 30, or at the 20 when the ball first lands in the field of play, and 2025 moved the first of these to the 35 [65, 66]. Table 12 gives the editions as the Lean model has them, with the college and high school codes. Lean proves that every amendment changed some ruling, that no amendment moved the touchback back, and that the amendment of 2023 agrees with the rule of 2016 on everything except fair catches behind the 25. We replayed 45,088 kickoffs of the seasons 2009 to 2026 that were kicked from the standard line with no penalty. The edition in force gives the kick line and the next spot of 44,935 of them. In 134 of the others the kick line is off the edition, which a penalty carried over from an earlier play would explain. In 17 the next series starts off the spot, and 2 have no spot in the record. Figure 11 replays each season under every edition. The edition in force explains the most kickoffs in all 18 seasons. No other edition explains more than a fifth of a season, with one exception that the theorem predicts. The editions of 2016 and 2023 differ only on fair catches behind the 25, and each explains at least 95.9% of the other's seasons.
+
+Table 12. Eight codes of the kickoff as modeled. Yard lines are those of the kicking side for the kick and of the receiving side for the spot. The reach is the distance from the kick to the touchback spot.
+
+| Code | Kick from | Touchback to | Fair catch behind the 25 | Reach
+
+| NFL from 1994 | 30 | 20 | At the catch | 50
+
+| NFL from 2011 | 35 | 20 | At the catch | 45
+
+| NFL from 2016 | 35 | 25 | At the catch | 40
+
+| NFL in 2023 | 35 | 25 | At the 25 | 40
+
+| NFL in 2024 | 35 | 30, or 20 after a bounce | Not modeled | 35
+
+| NFL from 2025 | 35 | 35, or 20 after a bounce | Not modeled | 30
+
+| College | 35 | 25 | At the 25 | 40
+
+| High school | 40 | 20 | Not checked | 40
+
+Figure 11. One archive replayed under every edition of its rule. Panel (a) gives, for each NFL season, the share of kickoffs ending in a touchback or a fair catch whose kick line and next spot an edition explains. Panel (b) gives the share of Formula 1 results in places 1 to 6 whose points a scale explains. The outline marks the edition in force.
+
+Formula 1 gives the same picture over 77 seasons. Six scales of points have been in force. The winner scored 8 points from 1950, 9 from 1961, 10 from 1991 and 25 from 2010, and the scales of 2003 and 2010 widened the scoring places to eight and to ten [67]. The scale in force gives the points of 13,049 of 13,124 results in places 1 to 12, once the point for the fastest lap is set aside [68]. The 75 others follow rules outside the model. Half points for a race stopped early account for 42 results in 6 races, a fastest-lap point shared between drivers for 11, and the double points of the last race of 2014 for 10. Twelve results in 6 races are not traced. The lap count is a second test. A Grand Prix runs the least number of laps that exceeds 305 km, or 260 km in Monaco [69], and the theorem `laps_exceed` shows that ⌊305,000 / L⌋ + 1 is that number for a lap of L meters. All 196 races from 2018 to 2026 have the lap count that the formula gives. The record does not separate racing time from time under suspension, so the limit of two hours is not tested.
+
+Table 13. Replay outcomes for the comparison of editions. Each row is one comparison of a model with an archive of real play.
+
+| Comparison | Archive | Compared | Agree | Differences and class
+
+| Kickoff editions | NFL play-by-play, 2009 to 2026 | 45,088 kickoffs | 44,935 | 134 kick lines off the edition, a penalty carried over or the record. 17 series that start off the spot, a penalty or the record. 2 with no spot, record
+
+| Plays in a half | The same | 9,708 halves | All within the bound | 3,003 of 671,489 timed downs show no time off the clock, against an assumption of the model, not traced
+
+| Football overtime | The same | 275 regular season games and 17 postseason games | All | None
+
+| UFC time formats | UFC results, 1993 to 2026 | 9,009 bouts with a format | All | None
+
+| UFC decisions | The same | 4,136 decisions with three cards | 4,131 | 5 names that the cards contradict, record. 10 technical decisions, rule
+
+| Formula 1 points | F1DB, 1950 to 2026 | 13,124 results | 13,049 | 42 half points, 11 shared fastest laps and 10 double points, rule. 12 not traced
+
+| Formula 1 lap count | The same, 2018 to 2026 | 196 races | All | None
+
+**What did the amendments do?** Figure 12 follows the regular seasons. The move of the kick to the 35 cut the share of kickoffs returned from 82% in 2010 to 54% in 2011, and the mean start of the next series fell from the 26.4-yard line to the 22.1. The touchback at the 25 raised that start to the 24.8 in 2016 and changed the return share little. The fair catch rule of 2023 brought the return share to its low of 21%. The dynamic kickoff raised it to 33% in 2024, and the touchback at the 35 raised it to 76% in 2025, with the mean start past the 30. Press figures for the same four seasons are 80%, 53.4%, 21.8% and 33% [70, 66], within two points of ours.
+
+Figure 12. The NFL kickoff in the regular seasons 2009 to 2026. The upper panel gives the share of kickoffs returned and the share ending in a touchback. The lower panel gives the mean yard line at which the next series starts. Dashed lines mark the five amendments.
+
+**Does the edition decide whether play ends?** For nine games it does. Listing 10 states one theorem with nine pairs of rulebooks, and Table 14 reads it as a table. Three pairs are editions in time. Chess gained its automatic draws in 2014. Boxing under the London Prize Ring Rules ended a round when a man went down and named no last round [71, 72]. The Queensberry rules of 1867 timed the round at three minutes [73, 74], and title fights later ran a set distance of 15 rounds and, from the 1980s, of 12 [75]. That cut took 540 seconds of boxing off a title fight. Mixed martial arts began in 1993 with no rounds, no time limit and no judges [76]. The Unified Rules set rounds of five minutes and allow at most five [77], so no bout lasts more than 25 minutes. One pair is two codes of one game, which is football overtime in the regular season of the NFL and in college. The other five are one rulebook with and without a single clause.
+
+Listing 10. The theorem that pairs rulebooks of one game, from `Rulebook/Atlas.lean`. In each pair the first rule set need not end and the second must.
+
+| theorem the_edition_decides_the_ending :
+|   (¬ Terminating (Chess.play Chess.result2009) ∧ Terminating (Chess.play Chess.result)) ∧
+|   (¬ Terminating Boxing.prizeRing ∧ ∀ n, Terminating (Boxing.distance n)) ∧
+|   (¬ Terminating MMA.noTimeLimit ∧ ∀ n, Terminating (MMA.unified n)) ∧
+|   (¬ Terminating Codes.untilDecided ∧ Terminating Codes.nflRegular) ∧
+|   (¬ Terminating Half.fouls ∧ Terminating Half.clean) ∧
+|   (¬ Terminating Basketball.nba ∧ Terminating Basketball.fourPeriods) ∧
+|   (¬ Terminating (Cricket.innings 20 none) ∧ ∀ overs, Terminating (Cricket.fairOnly overs)) ∧
+|   (¬ Terminating Dodgeball.withCatch ∧ Terminating Dodgeball.hitsOnly) ∧
+|   (¬ Terminating (Tag.tag 2) ∧ Terminating Tag.elimination)
+
+Table 14. Nine games under two rulebooks each. Lean proves that play need not end under the rule set of the middle column and must end under the rule set of the right column.
+
+| Game | Play need not end | Play must end
+
+| Chess | Laws of 2009, with no claim of a draw | Laws since 2014, within 19,478 half-moves
+
+| Boxing | London Prize Ring Rules | A set distance of n rounds
+
+| Mixed martial arts | No time limit, as in 1993 | Unified Rules, within 25 minutes
+
+| Football overtime | NFL postseason and college, until a side leads | NFL regular season, one period
+
+| Football, one half | With the extension for a foul by the defense | Without fouls, within 3T plays
+
+| Basketball | Overtime while the score is level | Four periods
+
+| Cricket, one innings | With wides and no-balls | Legal balls only
+
+| Dodgeball | With the catch rule | Hits only
+
+| Tag | Tag | Elimination tag
+
+The UFC archive shows the change of edition as it happened. Figure 13 covers 9,048 bouts from November 1993 to December 2026 [78]. All 39 bouts of 1993 and 1994 had no time limit, and the longest ran 949 seconds. From 1995 to 1998 every bout had one long period or rounds with overtime, and the longest of 1995 lasted 36 minutes. Rounds of five minutes appear in 1999 and cover every bout of 2002, with a few exceptions in later years. Each of the 9,009 bouts with a time format ends inside it. The judges' decision is a second test. The model names a decision from the three cards, and it reproduces the recorded name in 4,131 of 4,136 decisions. In the other 5 the record names a decision that its own cards contradict. Ten more decisions were read before the last horn, which is a technical decision that the model does not have. The share of bouts that go to the judges rose from none in 1993 and 1994 to between 44% and 54% in every year since 2016. Lean adds two facts about the scoring that no archive can show. The decision does not depend on the order of the three cards or on the corner, and a fighter can win five of the nine rounds scored and lose.
+
+**How do the codes of one game differ?** Football has three codes in the United States. The NFL and the college code play quarters of 15 minutes and the high school code quarters of 12 [79], so the bound on plays in a half is 5,400 in the first two and 4,320 in the third. The high school code kicks off from the 40 and brings a touchback out to the 20. The college code kicks from the 35 and brings it out to the 25. Lean proves that the NFL rule of 2023 gives the same spot as the college rule on every ending, which comparative law would call a transplant. Overtime differs in kind. The NFL plays one period in the regular season and lets a level score stand [80], and the college code plays on until one side leads [81]. The first rule set ends and the second need not. In the archive 275 regular season games from 2009 to 2026 went to overtime, 15 of them ended level, and none had a second period. Of 17 postseason games in overtime one had a second period. The longest overtime clock in the record is 900 seconds through 2016 and 600 from 2017, which dates the amendment that shortened the period [80].
+
+Figure 13. The UFC from 1993 to 2026. The upper panel gives the share of bouts by time format. The lower panel gives the mean bout and the longest bout of each year in minutes, with the limit of 25 minutes that the Unified Rules set.
+
+Racing has two codes that bound different things. A drone race under the FAI rules is three laps, and the first to finish them is placed first [82]. A Grand Prix is a set number of laps with two hours of racing at most [69]. Three laps bound the distance and leave the time open. Two hours bound the time, so a Grand Prix whose slowest lap takes m seconds is over within 7,200 + m seconds whatever its number of laps.
+
+**How short can a rulebook be?** Tag has one clause. The player who is it tags another player, who becomes it. Lean proves that someone is always it and that the game has no last tag. Each playground variant adds one clause. In elimination tag a tagged player is out, and the game ends after as many tags as there are runners. In freeze tag a free runner can thaw a frozen one, the number of runners is conserved, and the game need not end. Dodgeball has the same shape. With hits alone the game ends within as many hits as there are players on court. The rule that a caught ball puts the thrower out and brings a teammate back removes the end, and written rules add a time limit [83, 84]. Conway's Game of Life is one line. A cell lives in the next generation if it has three live neighbors, or if it lives now and has two [56, 57]. Lean checks on a finite board that the block stands still, that the blinker has period two and that the glider is back in shape one cell down and across after four generations. The blinker alone proves that Life need not end. The clause that makes these games worth playing is often the clause that removes the end. Deuce, overtime, the catch and the thaw each reopen a contest that was closing.
+
+**What did the reform of chess change?** Until the late fifteenth century the piece beside the king was a counsellor that stepped one square diagonally, and the bishop's place was held by an elephant that leapt two squares diagonally [85, 86, 87]. Lean proves the arithmetic of the old pieces on an empty board. From any square the elephant can ever reach 8 of the 64 squares, and the four elephants of the opening position share no square, so they could never meet. The counsellor reaches 32 squares and needs up to seven moves. The reform changed how far a piece goes in one move. The counsellor moved to at most 4 squares and the queen moves to 27. The elephant moved to at most 4 and the bishop moves to 13. The reform left the color of the bishop alone, since the old counsellor on d1 and the bishop on f1 reach the same 32 squares. No archive of games under the old rules entered this study.
+
+8. An atlas of twenty-seven rulebooks
+
+**Which rulebooks are alike?** A script reads thirteen traits from the Lean source of each rulebook. Nine come from the statements and proofs of its theorems, such as whether play is proved to end, whether a conflict of clauses is proved and whether two editions are compared. Four describe the device of the model. Figure 14 clusters the twenty-seven rulebooks on these traits, with the Jaccard distance and average linkage, and letters the six families that appear. Family A holds six rulebooks with steps of play and no proof that the steps stay legal or that play ends. They are shogi, checkers, xiangqi, tennis, Go and Life. Family B holds seven rulebooks in which play is proved to end, among them the small board games, the two codes of racing, tag and dodgeball. Family C is snooker alone, with a proved number and little else. Family D is the largest. Each of its ten rulebooks has a theorem by induction and a proof that play stays legal or that rulings are complete. They are chess, football, boxing, mixed martial arts, cricket, golf, soccer, basketball, darts and baseball, and the first five also prove a conflict of clauses. Family E is bridge and mahjong, which are scoring tables with two editions and a proved bound. Family F is poker alone. The grouping follows what was proved more than what kind of game it is. Tennis sits with shogi, and boxing sits with cricket. The columns show where the proofs are thin. Twenty-six rulebooks have a theorem checked by evaluation and ten have one proved by induction. Fifteen prove that play stays legal, eight prove that rulings are complete or decided, and five prove a conflict of clauses.
+
+Figure 14. Thirteen traits of each rulebook, read from its Lean source. A filled cell means that the source has a theorem or a device of that kind. The tree on the left groups rulebooks with similar rows. Letters mark the six families.
+
+**What do the families share?** Listing 11 states the result across rulebooks as two theorems. Ten rule sets have play that need not end, and Lean checks all ten against the one definition of `Terminating` in Listing 1. Eight rule sets have play that must end. Two of the eight are bounded forms of unbounded ones. Basketball ends when a level score may stand after four periods, and a cricket innings ends when every ball is legal. Figure 15 draws six endings in one grammar. Five of the six trees have the same shape, a test that sends play back to an earlier step, and they differ only in what the test asks. Chess has the same cycle in its tree and a measure that falls along it. The theorem of Section 7 adds nine pairs of rulebooks for one game.
+
+Listing 11. Two theorems of the atlas, from `Rulebook/Atlas.lean`. Each conjunct is a theorem of one rulebook, restated under a single definition. The proofs are tuples of those theorems.
+
+| theorem play_need_not_end :
+|     ¬ Terminating (Tennis.play Tennis.bestOfThree) ∧ ¬ Terminating Darts.leg ∧
+|     ¬ Terminating Basketball.nba ∧ ¬ Terminating Soccer.shootout ∧
+|     ¬ Terminating (Cricket.innings 20 none) ∧ ¬ Terminating Baseball.extraInnings ∧
+|     ¬ Terminating Checkers.game ∧ ¬ Terminating Shogi.game ∧ ¬ Terminating Xiangqi.game ∧
+|     ¬ Terminating (Chess.play Chess.result2009)
+| theorem play_must_end :
+|     Terminating (Chess.play Chess.result) ∧ Terminating ConnectFour.game ∧
+|     Terminating Othello.game ∧ (∀ n, Terminating (Hex.game n)) ∧
+|     (∀ N, Terminating (Golf.matchPlay N)) ∧ Terminating NFL.series ∧
+|     Terminating Basketball.fourPeriods ∧ (∀ overs, Terminating (Cricket.fairOnly overs))
+
+Figure 15. How six contests end, drawn in one grammar. An oval is a unit of play, a diamond is a test and a box is a ruling. A thick arrow is a loop that Lean proves need not end. The cycle in the chess tree is bounded by the measure of Listing 5.
+
+**How long do the loops run?** A theorem says that a loop need not end, and an archive says how long it does run. Table 15 and Figure 16 give the length of each loop in real play. A constant chance of another round fits tennis and baseball closely over ten rounds. A game at deuce returns to deuce with a chance of 0.46. A baseball game that reached extra innings needed a further inning with a chance of 0.55 before 2020 and 0.28 since, when a runner has started each extra half-inning on second base. The amendment cut the mean number of extra innings from 2.22 to 1.39 and left the theorem untouched, since scoreless innings can still follow one another. Cricket departs from a constant chance. An over that has had four balls bowled again needs a fifth more often than the figure of 0.18 predicts, and one reading is a bowler who has lost control. Basketball has the shortest loop, with a chance of 0.10 of another overtime. The soccer figure rests on seven shootouts.
+
+Table 15. The loops that Lean proves need not end, measured in the archives. The chance of another round is the maximum-likelihood value for a loop that repeats with a constant chance.
+
+| Loop | Theorem | Cases | Chance of another round | Mean rounds | Longest
+
+| Tennis, deuce in a game | `play_not_terminating` | 21,461 games | 0.458 | 1.84 | 17
+
+| Cricket, a ball bowled again in an over | `innings_not_terminating` | 59,674 overs | 0.178 | 1.22 | 9
+
+| Baseball, extra innings, 2010 to 2019 | `extra_innings_not_terminating` | 2,127 games | 0.549 | 2.22 | 11
+
+| Baseball, extra innings with a placed runner, 2020 to 2026 | `extra_innings_not_terminating` | 1,359 games | 0.282 | 1.39 | 7
+
+| Basketball, overtime | `nba_not_terminating` | 331 games | 0.103 | 1.11 | 3
+
+| Soccer, sudden death after five kicks each | `sudden_death_not_terminating` | 7 shootouts | 0.611 | 2.57 | 5
+
+Figure 16. The share of loops that last k rounds or more, on a logarithmic scale. Dots are the archive and the line is a constant chance of another round. Each panel gives that chance and the number of cases.
+
+9. A practical extension, from rulebook to playbook
+
+A rulebook says what is legal. A playbook says what to choose, and that adds an opponent, a sequence of plays and a payoff. This section takes one playbook through the process of Section 3 to see which parts carry over and what is new. The text is a play caller's card for American football with two sides. The offense side lists twelve plays from one formation, a shotgun set with two receivers on each side and one back. The defense side lists twelve calls from a nickel front of four linemen, two linebackers and five defensive backs. Each call is drawn against the play with the same number, and the card tells its reader to match the numbers. Every play and every call carries one line of the form IF cue, go to number, and a header lists three numbers for each of six situations. Table 16 gives the twenty-four lines and Table 17 the header. The card is an example. An AI image tool generated it at our request, and no team uses it. The model is the file `Playbook.lean`, with 45 theorems in 616 lines.
+
+Table 16. The play caller's card as the Lean model holds it. Each play and each call has one IF line, which names a cue and the number to go to. A call is drawn against the play in its row.
+
+| No. | Play | IF cue | Go to | Call | IF cue | Go to
+
+| 01 | Inside Zone | Nickel steps inside | 05 | Mike Blitz | Run bounces outside | 02
+
+| 02 | Wide Zone | Backside end chases | 10 | Set the Edge | Quarterback boots away | 10
+
+| 03 | GT Counter | End cuts inside the puller | 02 | Spill & Scrape | Back stretches wide | 02
+
+| 04 | Zone Read | Linebacker loops out for the quarterback | 01 | Scrape Exchange | Quarterback keeps handing off | 01
+
+| 05 | Bubble Screen | Corner jumps the bubble | 09 | Cloud Force | Slot turns up the sideline | 12
+
+| 06 | RB Slip Screen | Rushers hang back | 11 | Screen Alert | Back stays in to block | 12
+
+| 07 | Slant / Flat | Corners take away slants | 08 | Two-Read | Slots release vertically | 12
+
+| 08 | Mesh | Defense crowds the middle | 09 | Cover 3 Buzz | Four receivers go deep | 12
+
+| 09 | Smash | Both safeties stay deep | 01 | 2-Man | They run at the light box | 01
+
+| 10 | Boot Flood | End stays home for the quarterback | 02 | Boot Contain | Back gets the handoff | 02
+
+| 11 | Dagger | Safety jumps the dig | 12 | Cover 1 Robber | Slots threaten both seams | 12
+
+| 12 | Four Verticals | Defense drops four deep | 07 | Quarters | Quarterback takes the quick flat | 07
+
+**Which rulebook tests carry over?** The header of the card is a short rule text. It has six clauses, one for each situation, and each clause rules that the call come from a menu of three. We read it with the clause tests of Section 5. It has gaps. Second and eight at midfield is on no menu, and neither is a fourth down outside the red zone (`header_gaps`). It has conflicts, since third and one at the fifteen is on the menu for third and short and on the menu for the red zone (`header_conflict`). The replay program settles how much this matters. Of 632,882 snaps from scrimmage in the football record of 2009 to 2026, 27.7 percent fall in a gap, 64.4 percent have one menu and 7.9 percent have two, as panel (d) of Figure 17 shows. The harness reads the header a second time on its own and agrees with the Lean answer on all 7,353 distinct cases of down, distance and field position. With damaged requests it reports 911 differences. The conflicts follow a pattern that Lean states exactly. The red zone menu takes one play from each third down menu, so every conflict on third down leaves exactly one play that both menus name (`red_zone_shares_one_play`). First and ten in the red zone leaves none, and the record has 20,291 such snaps. A second conflict sits between two lines of the card. The header says to call from the menu and the IF line says to call the counter, and 14 of the 18 counters to menu plays leave their menu (`counters_leave_the_menu`). The card states no precedence between the two.
+
+Table 17. The header of the card. Each situation has a menu of three plays and a menu of three calls. The last two columns come from the football record.
+
+| Situation | Offense menu | Defense menu | Menu play with no answer | Snaps, 2009 to 2026 | League run share
+
+| 1st & 10 | 01, 02, 07 | 01, 02, 10 | 07 Slant / Flat | 250,535 | 48.5%
+
+| 2nd & short | 03, 10, 12 | 03, 10, 12 | None | 32,583 | 62.0%
+
+| 3rd & 1-2 | 01, 03, 04 | 01, 03, 04 | None | 25,865 | 55.7%
+
+| 3rd & 3-6 | 05, 07, 08 | 05, 07, 08 | None | 43,279 | 10.3%
+
+| 3rd & 7+ | 06, 09, 11 | 06, 11, 12 | 09 Smash | 63,330 | 7.2%
+
+| Red zone | 03, 08, 09 | 04, 08, 09 | 03 GT Counter | 91,875 | 44.1%
+
+Figure 17. The play caller's card as logic. Panel (a) sets the twelve plays against the twelve calls. A blue cell is a call drawn against the play, an orange cell is the offense's counter against that call, and an open circle is the matchup that follows on the five plays where the defense expects another counter. Panels (b) and (c) draw each IF line as an arrow, and the filled nodes are the plays and calls that the lines return to. Panel (d) gives the share of recorded snaps that fall under one menu of the header, under none and under two.
+
+Legality carries over as well, because each diagram is a formation that the rulebook rules on. Rule 7-5-1 asks for seven players on the line with an eligible receiver on each end [16]. With five linemen inside, each side needs a receiver on the line. Of the sixteen ways to set four receivers on or off the line, nine are legal formations and four keep all four receivers eligible (`four_alignments_of_sixteen`). A slot receiver who steps onto the line inside his wideout leaves the formation legal and turns the Bubble Screen into a foul of five yards, on the model of Section 3.7 (`covered_slot_costs_five`). The two screens carry a condition that the card does not state. Its text says to follow the wideout's block and to throw as the guards lead. Rule 8-3-1 bars an ineligible player from going more than one yard beyond the line before the pass is thrown, Rule 8-5 bars a block there, and the interference rule applies whether or not the pass crosses the line [16]. The same block two yards downfield is a foul before the throw and legal after the catch (`the_screens_need_a_clock`). The record shows what the missing clause costs. On 106,330 pass plays charted in 2022 to 2026, the officials called offensive pass interference or an ineligible player downfield on 168 of 9,238 screens. That is one screen in 55, against one in 215 for other pass plays, as panel (c) of Figure 18 shows.
+
+The reads inside a play are small rule texts too. Seven plays carry a read. Two give an aim point and one IF that departs from it, and one lists its targets in order, so each of these three rules on every case. Four are worded as cues with no default and leave open the case where no cue shows (`four_reads_leave_a_case`). A coach fills that case by convention, as an official fills a gap in a rulebook.
+
+**What does a playbook add?** Two things have no counterpart in a rulebook. The first is that the card is two documents that model each other. Twelve plays and twelve calls make a table of 144 matchups. The defense side claims the twelve cells where a call meets the play it is drawn against. The offense side claims twelve more, where its counter meets that same call. No cell is claimed by both sides, so the two sides never contradict each other, and they are silent on the other 120 cells (`claimed_cells`, `no_cell_claimed_twice`). The IF line of a call also tells us which play the defense expects next. It names the answer to the offense's own counter on seven plays of twelve (`defense_expects_seven_counters`). On the other five the offense's counter meets a call that neither side rules on, and these are the open circles in panel (a) of Figure 17. The menus agree in three situations of six. On first and ten and on third and long the defense swaps in the answer to a counter. In the red zone it lists Scrape Exchange, which answers no red zone play and no counter to one, and it leaves GT Counter without an answer (`red_zone_slip`). We read that as a slip of the kind a proofreader would catch. Lean found it by evaluation.
+
+The second new thing is sequence. Suppose each side follows its IF line on every snap. This is the limiting case in which every cue fires, and it turns the card into two machines that run side by side. Listing 12 gives the offense's lines as a Lean function and the theorems that describe the run. The offense's lines repeat with period six after at most five snaps, and they end on one of two loops (`offense_repeats`). One loop is Inside Zone, Bubble Screen and Smash. The other is Wide Zone and Boot Flood. Seven of the twelve plays are never called again. The defense's lines repeat with period two after at most two snaps, on Set the Edge and Boot Contain or on Two-Read and Quarters (`defense_repeats`). Now start the defense in the call drawn against the offense's play. From Wide Zone, GT Counter and Boot Flood the call answers the play on every later snap (`three_stay_in_step`). From each of the other nine plays the call never again answers the play from the third snap on (`nine_part_ways`). The proofs go by induction on the number of snaps, with an invariant for each loop. Panels (b) and (c) show the reason. The offense settles on three plays whose answers the defense's lines never return to.
+
+Listing 12. The offense's IF lines as a Lean function, and three theorems on the run of both sides. The function `adjust` holds the defense's lines, `answer` gives the call drawn against a play and `beats` is its inverse.
+
+| def counter : Play → Play
+|   | .insideZone => .bubble      | .wideZone => .bootFlood    | .gtCounter => .wideZone
+|   | .zoneRead => .insideZone    | .bubble => .smash          | .slipScreen => .dagger
+|   | .slantFlat => .mesh         | .mesh => .smash            | .smash => .insideZone
+|   | .bootFlood => .wideZone     | .dagger => .fourVerticals  | .fourVerticals => .slantFlat
+| def iter (f : α → α) : Nat → α → α
+|   | 0, x => x
+|   | n + 1, x => iter f n (f x)
+| theorem offense_repeats (p : Play) (n : Nat) :
+|     iter counter (5 + n + 6) p = iter counter (5 + n) p
+| theorem three_stay_in_step (p : Play) (hp : staysInStep p = true) (k : Nat) :
+|     iter counter k p = beats (iter adjust k (answer p))
+| theorem nine_part_ways (p : Play) (hp : staysInStep p = false) (k : Nat) (hk : 3 ≤ k) :
+|     iter counter k p ≠ beats (iter adjust k (answer p))
+
+Figure 18. The card against the football record. Panel (a) gives the share of runs on each menu and in the league. Panel (b) gives what a run earns over a dropback in expected points added (EPA) per play. Panel (c) counts two fouls per 1,000 screens and per 1,000 other pass plays in 2022 to 2026. Panel (d) compares the coverage that a call names with the other six coverages on the route of the play it is drawn against. Panel (e) gives the IF lines and menu entries that the record can see. Each bar is a 95 percent interval from resampled games.
+
+**Does the advice hold on the record?** A rule holds on every play, so one recorded play can refute a model of it. A line of a playbook claims what pays, and that holds on average. The test therefore changes form. We report a difference of means with a 95 percent interval from 2,000 resamples of whole games, where the earlier sections count mismatches. The measure is expected points added per play, written EPA, a value that the record carries for every play [28]. The Lean model supplies the facts of the card and the words that name a play or a call in the record. The record is the play-by-play file joined to two charting files, which give the route of the targeted receiver, the coverage, the number of rushers and the defenders near the line, called the box [88]. A claim is with the card when the interval lies on the side that the card names and against it when the interval lies on the other side. Otherwise the record shows no clear difference. Table 18 counts the 24 claims that we could test, and Figure 18 shows each one.
+
+The menus mostly agree with the record on the choice between a run and a dropback. Four of the six lean the way that pays. The exception is first and ten. Its menu lists two runs in three, the league runs on 48.5 percent of those snaps, and a dropback earns 0.143 expected points more than a run, with an interval from 0.135 to 0.150. The card repeats a habit that an earlier study measured, which found that professional teams pass less than they should [89]. On third and one or two the menu lists three runs. Runs gain the first down on 66.5 percent of those snaps and dropbacks on 56.7 percent, and expected points show no difference.
+
+The pairings are weaker. Five of the twelve calls name a coverage that the record charts (`five_calls_visible`). The record changes its words for routes in 2023, so we test each pairing in two periods. The coverage that the call names allows fewer expected points per throw than the other six in two of the ten tests. They are 2-Man against the hitch and corner routes of Smash, and Cover 1 against the dig of Dagger, both in 2018 to 2022. Neither holds in 2023 to 2025. The other eight tests show no clear difference, and none goes against the card. The record sees one more effect. Quarterbacks throw go routes on 6.3 to 7.7 percent of passes against Cover 4 and on 8.3 to 10.1 percent against the other coverages, so the call changes where the ball goes more clearly than it changes what a throw earns.
+
+Table 18. The claims of the card that the record can test, by the part of the card they come from. Intervals are 95 percent and carry no correction for the number of tests.
+
+| Part of the card | What the record tests | Tests | With the card | No clear difference | Against the card
+
+| Menus | A run against a dropback in each of the six situations | 6 | 4 | 1 | 1
+
+| Pairings | The route of the play under the coverage that the call names and under the other six, in two periods | 10 | 2 | 8 | 0
+
+| IF lines and play text | The counter against the play when the cue shows, and the play with and without its cue | 4 | 2 | 1 | 1
+
+| Single menu entries | One play of a menu against the other dropbacks in that situation | 4 | 1 | 2 | 1
+
+| All |  | 24 | 9 | 12 | 3
+
+The IF lines are where the record disagrees most. The card sends the caller from Four Verticals to Slant and Flat when the defense drops four deep. Against Cover 4 the quick routes earn 0.190 points less than go routes. They earn 0.163 less against every other coverage, so the cue adds nothing that we can measure. The card lists the screen to the back on third and seven or more. Those screens gain a first down on 16.1 percent of tries, against 29.6 percent for other dropbacks. The line that sends the caller from that screen to the dig when the rushers hang back is with the card, and the dig earns as much more when five or more rush, so again the cue is not what matters. One cue does matter. An inside run on first and ten earns 0.045 points more against six or fewer in the box than against seven or more, and that light box is a cue the card names on both sides.
+
+The record sees less than half of the card. Three of the twelve offense lines, one of the twelve defense lines and five of the twelve pairings have words in the record. The rest name a run fit, a blocker or a defender's first step. The extension also shows which parts of the method depend on the text being a rulebook. Writing clauses, testing them for gaps and conflicts, proving what follows and replaying a record all carry over. The four classes of difference do not, since a play that goes against the card refutes nothing, and the interval takes their place. The Lean side grows in turn. A rulebook has one voice. A card has two, and they can be set against each other and run forward in time.
+
+10. Related work and what this study adds
+
+Two lines of work tie a language model to a structure outside itself. The first uses knowledge graphs. A graph holds facts as entities and relations under a schema [3]. A roadmap for joining graphs and language models lists their complementary strengths, with the graph explicit and accurate and often incomplete [4], and Think-on-Graph lets the model walk the graph and answer from the paths it finds [5]. The second line uses symbolic solvers. Logic-LM has the model translate a problem into a formal language and hands the inference to a solver [6]. LINC does the same with a first-order prover [7], and LeanReasoner uses Lean, which checks every step of the proof [1]. These systems are tested on short problems that carry their own premises. Benchmarks built from real rules show how far there is to go. RuleArena draws 95 rules from airline baggage fees, the transaction rules of a basketball league and tax regulations, and reports that current models perform poorly on them [2]. DeonticBench collects 6,232 tasks on tax, baggage, immigration and housing rules and allows a symbolic route to the answer [90]. Our study supplies the other half of such a system for one kind of text. It writes the rules of a domain once in the solver's language, and it adds the check that a knowledge graph gets from curation, which is the record of how the rules were applied. Our account of the two benchmarks follows their abstracts.
+
+Law as code has a long record. A Prolog program encoded parts of the British Nationality Act in 1986 [91]. Catala is a language designed for statutes and has been used on tax law [10], and legal scholars have weighed what machine-executable statutes would change in tax administration [92]. A tax form and sections of the tax code have been written in Lean [9, 8]. Our replay follows that work, with one difference of scale. A game archive supplies hundreds of thousands of rulings that officials made in real play, where the tax work compares against published examples and other programs. The baseball result depends on that volume.
+
+Our first three properties restate older ideas. Alchourrón and Bulygin describe gaps and contradictions in normative systems [14]. Heitmeyer and colleagues check requirements tables for coverage and disjointness with automated tools [15]. The football and chess results apply the same checks to rule clauses and add a proof that a stated priority removes the overlap. A check of the federal law of the United States in Lean reports faults of these kinds at the scale of statutes [11], and a library that holds law as Lean definitions states a divergence between two sources of law as a theorem [93]. Section 5 runs such tests on rule texts and adds what a game supplies. Each fault comes with the clause of the same rulebook that repairs it and with a record that confirms the repair.
+
+Game description languages make rules into data. The Game Description Language of general game playing [94] and the Ludii system [95] let one program play many games. They run a game. Properties of a game written in such a language have also been proved, by induction with an answer set solver [96]. Table 19 sets seven notations for chess side by side. The public descriptions we read end a quiet game by a fixed counter that is not in the Laws, at step 201 in one file and at a count of 99 in the other. Lean derives the end of the game from the 75-move rule of the Laws themselves.
+
+Table 19. Seven notations for the rules of chess. Sizes come from one file of each project, read on 23 December 2026.
+
+| Notation | Size for chess | Plays a game | Proves a claim about every position | How a quiet game stops
+
+| The Laws in English [19] | Articles 3, 5 and 9 | No | No | Article 9.6
+
+| python-chess 2.0.0 [20] | 5,000 lines in its core file | Yes | No | Tests for the draws of Article 9.6
+
+| Game Description Language file [97] | 1,342 lines, 160 rules | Yes | No | A counter stops play at step 201
+
+| Ludii file [98] | 207 lines | Yes | No | A draw when a counter reads 99
+
+| Isabelle/HOL, king and rook endgame [99] | About 12,000 lines | Yes | Yes | Repetition and the fifty-move rule are left out
+
+| Earlier Lean 4 library [100] | 1,711 lines | Yes | Yes, forced wins from set positions | No draw rules
+
+| This study | 312 lines of rules, 727 of proof | Yes | Yes | The 75-move rule, with a proof that it suffices
+
+Proof assistants have been applied to chess before. Hurd verified endgame databases in the HOL4 prover [101]. Marić, Janičić and Maliković proved a strategy for the king and rook endgame in Isabelle/HOL [99], and the same group compared a C program, a constraint solver and the proof assistant on one conjecture and found that the proof assistant alone could state the central theorem [102]. They leave out repetition and the fifty-move rule. An earlier Lean 4 chess library proves forced wins from set positions and describes itself as incomplete [100]. Outside chess, Lean has been used for tic-tac-toe [103] and for matchup equilibria in a trading card game [104], and its mathematics library holds the theory of combinatorial games [105]. Tromp and Taylor give the rules of Go a deliberately minimal statement [106], and a recent study parses 44 editions of the Laws of Cricket to measure how a rulebook grows [107]. An early precedent is the dissertation of Filman, which axiomatizes chess positions in first-order logic to solve retrograde puzzles [108]. We found no proof-assistant model of the rules of Go, shogi, xiangqi, checkers, Othello, baseball, bridge or poker, and no model of a sport that is replayed against a public archive. Our descriptions of the preprints of 2026 follow their abstracts.
+
+Comparative law gives Section 7 its frame. The functional method compares how legal systems solve the same problem [12], and its limits are well described [61]. A game offers that comparison a control that law lacks, since one record can be replayed under each rulebook. We are not aware of a study that dates the amendments of a rule by replaying an archive under each of its editions.
+
+Three recent studies come close to parts of our process. A study of the Laws of Cricket builds a machine-readable text of 44 editions from 1752 to 2019 and measures how the structure of the rulebook grows, with no test of its logic and no replay of matches [109]. A benchmark for language models generates games with their rulebooks and replays its own recorded matches to check each engine against its rulebook, and it names no proof assistant [110]. A third system learns the rules of a set of games from play, holds the learned model in Lean and replays its own winning runs there [111]. Our account of these preprints follows their text as we read it in December 2026. We are not aware of earlier work that takes the published rulebook of a game through both steps on one model, which are hypotheses that a proof assistant checks and a replay of the public record of real play.
+
+The playbook of Section 9 touches a separate literature. Game theory predicts how a team should mix run and pass. A study of 125,000 play choices in the National Football League found that teams pass less than they should and that their calls are negatively correlated from one play to the next [89]. Our test of the menu for first and ten agrees with the first finding. Our search also found software that stores the plays of a playbook as structured records. We found no playbook stated in a proof assistant and are not aware of one.
+
+**What this study adds.** It builds for the rules of games the kind of checked structure that a knowledge graph provides for facts, and it tests that structure against the record. It sets out one process that takes a rulebook from its text to hypotheses that a proof assistant checks and to a mechanical test against the record of play. It states eight properties of a rulebook once and asks them of twenty-seven games. It tests fifteen rule texts clause by clause for the faults of logic that a check of statutes reports, and for each fault it proves that one clause of the same rulebook removes it. It runs each model against the public record and classifies every difference. It gives machine-checked proofs that chess ends under its present Laws and need not end under the Laws of 2009, and that a sentence of Article 9.6.2 is necessary. It measures how often the printed scorer's check in baseball has failed since 2020 and proves the corrected statement. It weighs every deviation by what it changes, and it replays three archives under an older or an alternative rule to price the difference. Last, we read traits from the Lean sources, cluster the rulebooks on them, and measure in the archives the loops that the theorems leave open. We are not aware of earlier machine-checked versions of the chess results. The sharp chess bound is known on paper [43], and the baseball correction is known in softball scoring [49]. We may have missed other work. It states its main theorems as mathematical claims with witnesses, and it replays two archives under every edition of a rule. It carries the method from a rulebook to a playbook, proves how the two sides of a play caller's card run against each other, and tests 24 of its claims on the record. It publishes a catalog of 143 open games with the body that publishes each rule text, as an invitation to finish the list.
+
+**What this study does not show.** It does not show that any model is a complete rulebook. The audit of Section 5 covers fifteen sections of rulebooks and no rulebook in full. It does not show that Lean is required, since other proof assistants could carry the same models. It does not prove that the chess move generator equals a declarative statement of Article 3, and agreement with a reference on every replayed position takes the place of that proof. The six games compared only with a reference are tested less severely than the sixteen with archives. The theorems for poker, shogi and xiangqi are checked instances on small positions and are not general statements. It does not show that a language model reasons better about a game with these files at hand, since no model is in the loop. The playbook results describe one example card and the average play of a league, and they say nothing about a team that runs the card.
+
+11. Discussion and limitations
+
+Weighing the deviations reorders them. The most frequent one, a yard of rounding in football, alters no ruling. The rarest, a single chess result, reverses a winner. The largest effects come from the rules themselves. A cut line, a draw that must be claimed and the set structure of tennis each decide more outcomes in these archives than every recording error we found.
+
+The baseball case states the main lesson. A proof holds for the model and for nothing else, and the model was a faithful account of a rule that the game had changed. No amount of proving would have found that. The bridge case states the converse. The model and an independent library agreed on every result while our own claim about the table was false, and no amount of replay would have found that. A formal rulebook needs both checks, and it needs a way to tell their failures apart, which is what the four classes provide.
+
+The analogy with a knowledge graph is most useful where it breaks. A graph stores facts, and a reasoner works on them from outside. A Lean rulebook stores the rule, so it rules on cases that nobody listed and proves properties of all of them. The price is a harder question of fidelity. A fact in a graph can be checked against its source one at a time. A formal rule can be faithful to a text that the game has since amended, as the baseball case shows, and only the record reveals it.
+
+The models are partial. Football has no clock, kicking game, turnovers or live-ball fouls, and it measures in whole yards. Golf has no penalties and no concessions. Chess has no clock and no touch-move rule. It has no draws by claim or agreement, and the dead-position rule of Article 5.2.2 is stated as a proposition that the model does not compute. Tennis has no rules of service or lets. Baseball has the accounting and no rules of baserunning. Basketball has scoring values and periods and no fouls or clock. Soccer has the kicks from the penalty mark and league points and no play. Cricket has no rain rule and no rule for a side that is short of batters. Its count of awards of first base comes from one field of the game logs, which does not separate the shift violations that Rule 9.03(c) has listed since the 2025 edition. Bridge and mahjong have the scoring tables only. The mahjong table scores thirteen han as a counted yakuman, as the World Riichi Championship rules of 2025 do, and several other rule sets cap that hand one tier lower. Snooker has the free ball only at the start of a break with every red on the table, which is the case that allows 155. Go has no life-and-death judgment, so the territory score treats every stone as alive. Shogi omits the impasse rule and declared wins, and its test for mate by a dropped pawn looks one level deep. Xiangqi omits the rules on perpetual check and chase, which differ between federations. Checkers omits the draws that a player must claim from the referee. The seven games added for comparison are thinner still. Boxing is a count of rounds, mixed martial arts a count of minutes with the three cards, and racing a count of laps with a clock. Tag and dodgeball follow the rules as children play them. The kickoff model leaves out onside kicks, kicks out of bounds and penalties, and from 2024 it has no fair catch.
+
+The archives are samples of convenience. We took the first 4,000 rated games of one month from Lichess, one month of Go records, one day of shogi server games and the men's tennis matches of one decade. Agreement on a sample does not establish agreement elsewhere. The counts are exhaustive within each sample and involve no statistical inference. All results come from one run on one machine.
+
+The comparison of editions has limits of its own. The bound on plays in a half rests on a second for each timed down, and the record shows 3,003 downs with none. The Formula 1 record cannot test the limit of two hours. Five games have theorems and no record, which are boxing, tag, dodgeball, Life and drone racing, and chess before the reform has none. The replays of Section 7 were not rerun with damaged inputs. For kickoffs and for points the replay under a wrong edition plays that part. Several statements about older or smaller rule texts rest on secondary sources. They concern the London Prize Ring Rules, the distance of title fights, the quarters of the high school code, the chess pieces before the reform, the scales of Formula 1 points and the rules of one dodgeball league. The entries we cite for them are encyclopedia pages or reproductions, and a primary text would be the better source for each.
+
+The audit of rule logic has limits too. Each test reads a section of a rulebook as a short list of clauses, and the list is our reading of the text, so a fault in the list can be a fault of the reading. The cases of a clause test are combinations of conditions, and some of them cannot occur on a field. We tested dead clauses on two texts and circular terms on one. The class names follow a check of statutes that does not define them, and the correspondence is ours. The cricket check covers international matches only, and the record does not mark free hits. The edge case of Section 3.7 reads reports and tips from the free text of the football record. A catch that stands with neither can be a missed call or a missing note, and we cannot tell which.
+
+The playbook extension has limits of a different kind. It rests on one example card, which an AI image tool generated and which we read from the image. A card in use by a team would differ. The run of the two sides assumes that each follows its IF line on every snap, which is a limiting case and no description of a game. The record names a route and a coverage and never a play, so each play is tested through the route it throws and each call through the coverage it names. Charters assign those labels, and the labels for routes change in 2023. The plays are the league's plays from every formation. One back with four wide receivers, the set on the card, appears on 1.2 percent of charted snaps, and five defensive backs on 57.0 percent. Expected points come from the model that the record carries. Coaches choose plays and quarterbacks choose targets, so a difference of means between two groups of plays compares chosen samples and is no experiment. We ran 24 tests at the 95 percent level with no correction, and about one false signal is to be expected at that rate. The 2026 season in the record runs through week 15, and the participation file ends in 2025.
+
+We wrote four models from the official text. They are football, golf, chess and the baseball scoring rule. We wrote the other sixteen from the rules as they are commonly stated. For basketball, soccer and cricket we then checked the clauses that the models use against the published rules [37, 40, 42]. A later pass compared those descriptions with the rule texts that we could retrieve. It found several descriptions incomplete and one that holds only for some rule sets, and this section lists what it added. Where no text was retrieved, the archive or the reference is the only guard against a misreading. A model can also encode its author's misreading in a way that a reference written by someone else happens to share. The traits of the atlas are read from source text by pattern. A theorem stated in an unusual form can be missed, and the families describe our models as much as the games. The soccer loop rests on seven cases. In cricket 7 innings that stop with fewer than eight wickets down and 61 balls bowled after the model closes an innings remain untraced. The cost of a rule change is computed on play that happened under the rule in force. Players adapt to rules, so the 706 golfers and the 11 chess players measure the reach of a rule over recorded play and forecast nothing about play under another rule. The chess count also assumes that a player may claim whenever a position has occurred three times with that player to move, as Article 9.2 allows. Fault injection shows that most comparisons detect damage to the inputs, and it shows that the Hex comparison detects little. It does not show that the model and the reference are free of a common error. The seven games added in Section 7 follow the sources cited there, and the clause tests of Section 5 follow the rule texts cited there.
+
+Three directions follow. The first is a second, declarative statement of the chess moves with a proof that the generator equals it, which the Isabelle work shows to be feasible [99]. The second is a return to statutes with the replay step intact, on a domain where recorded outcomes exist at scale. The third puts a language model in the loop. The model would answer questions about a play with and without the Lean rulebook at hand, and the archive would grade the answers.
+
+12. An open catalog and the smallest game
+
+Twenty-seven rulebooks are a small sample. Wikipedia's list of sports runs to well over a thousand entries by a rough count of its sections [112]. We therefore publish the repository with a map of what remains and an invitation to finish it. The file `GAMES.md` has one row for each game, whether or not any Lean exists for it yet. The pattern comes from a project that keeps one repository for each national jurisdiction, where a country with no law loaded still records where its law is published [113]. A finished row names the Lean files and the record they were compared with. An open row names the body that publishes the rules, a public record where we know of one, and a first question that a theorem or a replay could answer. A row moves through four stages. They are the text in Lean, the proofs, the replay and a second edition of the same rule. Table 20 counts the 143 open rows. We group them by how a contest is decided, since that fixes the shape of the Lean model. The open rows are leads from general knowledge, and the file marks them as such. A second file, `CONTRIBUTING.md`, gives the steps and the checks for a new game.
+
+Table 20. The open rows of `GAMES.md` by how a contest is decided, with examples and one question from each group. The counts are read from the file.
+
+| How the contest is decided | Open rows | Examples | A first question
+
+| Board games with nothing hidden | 12 | Chess960, international draughts, renju | What does the majority-capture rule of draughts leave to choice?
+
+| Cards, dice and tiles | 11 | Cribbage, backgammon, Scrabble | Is 29 the highest hand in cribbage?
+
+| Bat and ball | 6 | Softball, rounders, the rest of baseball | What does the tiebreak runner do to the scorer's check?
+
+| Goals and tries | 23 | Rugby, ice hockey, Australian rules football | Is offside decidable from positions at the moment of the pass?
+
+| Over a net or off a wall | 9 | Table tennis, badminton, volleyball | Does a cap on the score force a game to end?
+
+| Targets | 12 | Tenpin bowling, curling, archery | Is 300 the highest score in tenpin bowling?
+
+| Combat | 10 | Judo, fencing, sumo | Is right of way in fencing decidable from the phrase?
+
+| Races | 16 | Athletics, swimming, sailing | Can the right-of-way rules of sailing bind both boats to keep clear?
+
+| Measured marks | 6 | Jumps and throws, weightlifting, speedcubing | Does the countback always break a tie?
+
+| Judged by a panel | 12 | Gymnastics, figure skating, diving | Can every published score be recomputed from the panel's marks?
+
+| The same game with a classification rule | 6 | Wheelchair basketball, goalball, boccia | Are the classes a partition of the athletes?
+
+| The contest around the game | 8 | League tiebreakers, Swiss pairing, playoff seeding | Do the tiebreakers give a total order?
+
+| Playground and folk games | 5 | Musical chairs, hide-and-seek, tug of war | Does musical chairs end with one winner?
+
+| Video games, puzzles and automata | 7 | The fifteen puzzle, Tower of Hanoi, esports titles | Which positions of the fifteen puzzle can be solved?
+
+| All | 143 |  | 
+
+**How small can a contribution be?** Rock paper scissors shows the whole pattern in one listing. We take it through the four steps of Section 3.
+
+**Step one, the text.** Children state the game in two sentences. Rock beats scissors, scissors beats paper and paper beats rock. Equal throws tie. A case is a pair of throws, and a ruling names the first player, the second player or a tie. Listing 13 writes the first sentence as the function `beats` and the text as a list of three clauses. The first sentence gives two clauses, one for each player. The second sentence gives the third.
+
+Listing 13. Rock paper scissors, abridged from `Examples/RockPaperScissors.lean`. The comments are added and the proofs are omitted. Every proof is a check of at most nine cases.
+
+| inductive Throw where | rock | paper | scissors
+| inductive Result where | first | second | tie
+| def beats : Throw → Throw → Bool                       -- sentence 1
+|   | .rock, .scissors | .scissors, .paper | .paper, .rock => true
+|   | _, _ => false
+| def text : Book (Throw × Throw) Result :=              -- the text as three clauses
+|   [⟨"1, first player", fun t => beats t.1 t.2, .first⟩,
+|    ⟨"1, second player", fun t => beats t.2 t.1, .second⟩,
+|    ⟨"2, equal throws", fun t => t.1 == t.2, .tie⟩]
+| def sentenceOne : Book (Throw × Throw) Result := text.take 2
+| def referee (t : Throw × Throw) : Result :=            -- what a referee does
+|   if beats t.1 t.2 then .first else if beats t.2 t.1 then .second else .tie
+| theorem one_sentence_leaves_a_gap : sentenceOne.gap (.rock, .rock) = true
+| theorem sound (t : Throw × Throw) : text.gap t = false ∧ text.conflict t = false
+| theorem first_is_referee (t : Throw × Throw) : text.first t = some (referee t)
+| theorem every_clause_live : text.dead cases = []
+| theorem no_best_throw (a : Throw) : ∃ b, beats b a = true
+
+**Step two, the hypotheses.** Lean settles each one by checking cases, nine at most. The first sentence alone gives no ruling when both players throw rock, so it leaves a gap (`one_sentence_leaves_a_gap`). With the second sentence every case has a ruling and none has two (`sound`), and the completeness and consistency of Section 3.1 follow from the two general theorems of Section 5. The procedure that a referee follows gives the ruling of the clauses (`first_is_referee`), and each clause decides some case (`every_clause_live`). The last theorem is about the game itself. Every throw loses to some throw, so no throw is best (`no_best_throw`).
+
+**Steps three and four, the record.** The game has nine cases and the proofs cover all of them, so a replay can add nothing and no difference is left to classify. That is the exception among games. A record earns its place when the cases cannot be listed, as with the snaps of Section 9. The example also shows where a rulebook stops. The two sentences say who wins a pair of throws and nothing about what to throw. That is a question for a playbook, and a record of real throws would test one.
+
+The file has 82 lines and seven theorems. It builds with the repository and stands outside the twenty-seven rulebooks and the count of 419. A reader who wants to add a game can copy it, replace the three clauses with the clauses of another rule text, and state which of the eight properties should hold. Lean then proves each one or shows the case that breaks it, and either answer is a result.
+
+Data and code availability
+
+The Lean models, runners, harness, per-game result files and figures are in the repository `lean-games` at https://github.com/reveondivad/lean-games. We release it under CC0 1.0, a dedication to the public domain. The file `GAMES.md` lists the games in Lean and the open ones, and `CONTRIBUTING.md` says how to add one. The repository holds no archive data. The archives are public, and Appendix B lists them. Lichess releases its games under CC0 and TCEC under CC BY-SA 3.0. The Connect Four data set and the nflverse data carry CC BY 4.0. The Match Charting Project carries CC BY-NC-SA 4.0, which limits its use to non-commercial work. The Othello, Go, checkers and shogi records are published without a stated license. Retrosheet supplies its game logs free of charge and holds their copyright, and it asks that its notice appear with any use. StatsBomb releases its data under a user agreement that asks for attribution and limits use to non-commercial work, and Cricsheet asks for attribution. This study is non-commercial research, and it uses the Match Charting Project data and the StatsBomb data on those terms. StatsBomb is the source of the soccer data. Retrosheet's notice is at www.retrosheet.org/notice.txt. The football study of Section 7 uses the nflverse seasons 2009 to 2026 [28], the UFC study a public scrape of ufcstats.com [78] and the Formula 1 study the F1DB release [68]. The F1DB release carries CC BY 4.0, as the nflverse play-by-play data do. The scraper for the UFC records is published under the GNU General Public License, version 3, and the records themselves belong to ufcstats.com. The playbook study of Section 9 adds the participation, charting and player files of the nflverse releases [88]. The charting files, and the participation files from 2023 on, are released under CC BY-SA 4.0 and are credited to FTN Data via nflverse.
+
+Acknowledgments
+
+The author thanks the PeopleTec Technical Fellows program for its support. The Lean models, the replays and the first draft of this text were produced with Claude, a model made by Anthropic, under the author's direction. The author reviewed the results and is responsible for the content.
+
+References
+
+[1] Jiang, D., Fonseca, M., and Cohen, S. B. LeanReasoner: Boosting Complex Logical Reasoning with Lean. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), 7497-7510, 2024. arXiv:2403.13312.
+
+[2] Zhou, R., Hua, W., Pan, L., Cheng, S., Wu, X., Yu, E., and Wang, W. Y. RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios. Annual Meeting of the Association for Computational Linguistics, long papers, 2025. ACL Anthology 2025.acl-long.27. arXiv:2412.08972.
+
+[3] Hogan, A., Blomqvist, E., Cochez, M., d'Amato, C., de Melo, G., Gutierrez, C., Kirrane, S., Labra Gayo, J. E., Navigli, R., Neumaier, S., Ngonga Ngomo, A.-C., Polleres, A., Rashid, S. M., Rula, A., Schmelzeisen, L., Sequeda, J., Staab, S., and Zimmermann, A. Knowledge Graphs. ACM Computing Surveys 54(4), Article 71, 2021.
+
+[4] Pan, S., Luo, L., Wang, Y., Chen, C., Wang, J., and Wu, X. Unifying Large Language Models and Knowledge Graphs: A Roadmap. IEEE Transactions on Knowledge and Data Engineering 36(7), 3580-3599, 2024.
+
+[5] Sun, J., Xu, C., Tang, L., Wang, S., Lin, C., Gong, Y., Ni, L. M., Shum, H.-Y., and Guo, J. Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph. International Conference on Learning Representations, 2024.
+
+[6] Pan, L., Albalak, A., Wang, X., and Wang, W. Y. Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning. Findings of the Association for Computational Linguistics: EMNLP 2023, 3806-3824, 2023.
+
+[7] Olausson, T. X., Gu, A., Lipkin, B., Zhang, C. E., Solar-Lezama, A., Tenenbaum, J. B., and Levy, R. LINC: A Neurosymbolic Approach for Logical Reasoning by Combining Language Models with First-Order Logic Provers. Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, 5153-5176, 2023.
+
+[8] Yahya, A. Formalizing the US tax code. Lexifina, 10 November 2026. https://lexifina.com/blog/formalizing-the-us-tax-code
+
+[9] Morris, J. Debugging Tax Forms with Lean: Chris Bailey at ProLaLa 2022. Blog post, 17 January 2022. https://gauntlet173.github.io/post/debugging_tax_forms_with_formal_verification
+
+[10] Merigoux, D., Chataing, N., and Protzenko, J. Catala: A Programming Language for the Law. Proceedings of the ACM on Programming Languages 5(ICFP), article 77, 2021. https://doi.org/10.1145/3473582
+
+[11] Yahya, A. Formally detecting logical errors in US law. Lexifina, 5 December 2026. https://lexifina.com/blog/logical-errors-in-us-law
+
+[12] Zweigert, K., and Kötz, H. An Introduction to Comparative Law. Translated by T. Weir. 3rd edition, 1998.
+
+[13] de Moura, L., and Ullrich, S. The Lean 4 Theorem Prover and Programming Language. In Automated Deduction, CADE 28, Lecture Notes in Computer Science 12699, Springer, 2021, pp. 625-635. https://doi.org/10.1007/978-3-030-79876-5_37
+
+[14] Alchourrón, C. E., and Bulygin, E. Normative Systems. Springer-Verlag, Vienna and New York, 1971.
+
+[15] Heitmeyer, C. L., Jeffords, R. D., and Labaw, B. G. Automated Consistency Checking of Requirements Specifications. ACM Transactions on Software Engineering and Methodology 5(3), 231-261, 1996. https://doi.org/10.1145/234426.234431
+
+[16] National Football League. 2026 NFL Rulebook. https://operations.nfl.com/rules-officiating/2026-nfl-rulebook
+
+[17] The R&A and USGA. Rules of Golf, effective January 2023. R&A Rules Limited and the United States Golf Association, 2022.
+
+[18] Golf Digest. PGA Tour to implement new cut line in 2019-'20, reducing number of players who'll advance to the weekend. 28 July 2019. https://www.golfdigest.com/story/pga-tour-to-implement-new-cut-line-in-2019-20-reducing-number-of-players-who-will-advance-past-36-holes
+
+[19] FIDE. FIDE Laws of Chess taking effect from 1 January 2023. FIDE Handbook E.01. https://handbook.fide.com/chapter/E012023
+
+[20] Fiekas, N. python-chess, version 2.0.0. https://github.com/niklasf/python-chess
+
+[21] Suenaga, T. python-shogi, version 1.2.2. https://github.com/gunyarakun/python-shogi
+
+[22] Fichter, F., and contributors. Fairy-Stockfish, with the pyffish binding, version 0.0.91. https://github.com/fairy-stockfish/Fairy-Stockfish
+
+[23] Woodcraft, M. sgfmill, version 1.1.1. https://github.com/mattheww/sgfmill
+
+[24] Price, D. endplay, version 0.5.12. https://github.com/dominicprice/endplay
+
+[25] Lisikhin, A., and contributors. mahjong, version 2.3.0. https://github.com/MahjongRepository/mahjong
+
+[26] NFL Football Operations. Owners act on ineligible receivers and more. https://operations.nfl.com/updates/football-ops/owners-act-on-ineligible-receivers-and-more
+
+[27] National Football League. 2016 Official Playing Rules of the National Football League, list of rules changes. https://operations.nfl.com/media/2224/2016-nfl-rulebook.pdf
+
+[28] Ho, T., and Carl, S. nflverse-data, play-by-play releases. https://github.com/nflverse/nflverse-data
+
+[29] Action Network. NFL Provides Rule Guidance After Lions vs. Cowboys Eligible Receiver Controversy. https://www.actionnetwork.com/nfl/nfl-provides-rule-guidance-after-lions-vs-cowboys-eligible-receiver-controversy
+
+[30] Carpenter, R. golfastr, version 0.3.0. https://github.com/array-carpenter/golfastr
+
+[31] Lichess. Lichess open database. https://database.lichess.org/
+
+[32] Top Chess Engine Championship. TCEC games archive. https://github.com/TCEC-Chess/tcecgames
+
+[33] Chess Programming Wiki. Perft Results. https://www.chessprogramming.org/Perft_Results
+
+[34] Duhamel, P. Perft for Xiangqi & Shogi. TalkChess forum post, 12 June 2016. http://talkchess.com/forum3/viewtopic.php?t=60445
+
+[35] Chess Programming Wiki. Chinese Chess Perft Results. https://www.chessprogramming.org/Chinese_Chess_Perft_Results
+
+[36] Gilani, S. hoopR: The SportsDataverse's R Package for Men's Basketball Data. 2021. https://hoopR.sportsdataverse.org
+
+[37] National Basketball Association. 2025-26 NBA Rulebook, Rule No. 5: Scoring and Timing. https://official.nba.com/rule-no-5-scoring-and-timing
+
+[38] National Basketball Association. News release on the new format of the 2025 NBA All-Star Game, a tournament of four teams in which the first side to reach 40 points wins. 2024. https://www.nba.com/news/2025-nba-all-star-game-new-format
+
+[39] StatsBomb. StatsBomb Open Data. https://github.com/statsbomb/open-data
+
+[40] The International Football Association Board. Laws of the Game 2025/26, Laws 3, 5 and 10 and the introduction to the Laws. https://www.theifab.com/laws
+
+[41] Rushe, S. Cricsheet: ball-by-ball match data for cricket. https://cricsheet.org/
+
+[42] Marylebone Cricket Club. The Laws of Cricket 2017 Code (3rd Edition, 2022), Laws 16, 17, 20 to 22, 32, 33 and 39. https://www.lords.org/mcc/laws
+
+[43] Yim, J. The maximum length of a chess game under the 2023 FIDE Laws. arXiv:2608.14762, 2026.
+
+[44] FIDE. FIDE Laws of Chess, in force from 1 July 2009. https://www.fide.com/FIDE/handbook/LawsOfChess.pdf
+
+[45] English Bridge Union. Bridge scoring, part two. https://www.ebu.co.uk/documents/laws-and-ethics/articles/full-bridge-scoring.pdf
+
+[46] World Bridge Federation. The Laws of Duplicate Bridge 2017.
+
+[47] Bridge Champ. 1981 Bermuda Bowl (Port Chester) – Meckstroth’s 7♠ Sacrifice that Changed the Rules. Blog post, 31 July 2025. https://bridgechamp.com/blog/1981-bermuda-bowl-meckstroth-7spades-sacrifice/
+
+[48] Office of the Commissioner of Baseball. Official Baseball Rules, 2026 Edition. ISBN 978-1-63727-896-3.
+
+[49] National Collegiate Athletic Association. The Official National Collegiate Athletic Association Baseball and Softball Scorebook, softball scoring rules, Sections 29 and 32. NCAA Publishing, undated. http://fs.ncaa.org/Docs/stats/Stats_Manuals/Baseball/baseball_softball_scorebook.pdf
+
+[50] Sackmann, J., and the Tennis Abstract Match Charting Project. Crowdsourced shot-by-shot professional tennis data. https://github.com/JeffSackmann/tennis_MatchChartingProject
+
+[51] Kim, J. Recording and Describing Poker Hands. 2024 IEEE Conference on Games (CoG), pp. 1-8. https://doi.org/10.1109/CoG60054.2024.10645611. Data at https://github.com/uoftcprg/phh-dataset
+
+[52] Tromp, J. Connect-4. UCI Machine Learning Repository, 1995. https://doi.org/10.24432/C59P43
+
+[53] Wright, B., Rodenberg, M. R., and Sackmann, J. Incentives in Best of N Contests: Quasi-Simpson's Paradox in Tennis. International Journal of Performance Analysis in Sport 13(3), 790-802, 2013. https://doi.org/10.1080/24748668.2013.11868689
+
+[54] The International Football Association Board. The IFAB permanently approves five-substitute option in top-level competitions. 13 June 2022. https://www.theifab.com/news/the-ifab-permanently-approves-five-substitute-option-in-top-level-competitions/
+
+[55] State of Ohio. Ohio Administrative Code, Rule 3773-7-13. https://codes.ohio.gov/ohio-administrative-code/rule-3773-7-13
+
+[56] Gardner, M. Mathematical Games: The fantastic combinations of John Conway's new solitaire game 'life'. Scientific American, October 1970, pages 120 to 123.
+
+[57] LifeWiki. Conway's Game of Life. https://conwaylife.com/wiki/Conway's_Game_of_Life
+
+[58] British Darts Organisation. Playing Rules, as reproduced by Red Dragon Darts, undated. https://www.reddragondarts.com/pages/darts-rules
+
+[59] World Darts Federation. WDF Playing and Tournament Rules, twentieth revised edition, 28 February 2018. https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf
+
+[60] NCAA Football Rules and Interpretations, Rule 3, Section 3, Starting and Stopping the Clock, web copy. https://rulebook.github.io/en/rules/3/sections/3
+
+[61] Michaels, R. The Functional Method of Comparative Law. In Reimann, M., and Zimmermann, R. (eds.), The Oxford Handbook of Comparative Law. Oxford University Press, 2019.
+
+[62] Football Zebras. Chronology of kickoff rules changes. 17 May 2018. https://www.footballzebras.com/2018/05/17/chronology-of-kickoff-rules-changes/
+
+[63] National Football League. 2016 Official Playing Rules of the National Football League, list of rules changes, Rule 11-6-3. https://operations.nfl.com/media/2224/2016-nfl-rulebook.pdf
+
+[64] National Football League. NFL Health and Safety Related Rules Changes Since 2002. https://www.nfl.com/_amp/nfl-health-and-safety-related-rules-changes-since-2002
+
+[65] NFL Football Operations. New Dynamic Kickoff Rule Explainer. 2024. https://operations.nfl.com/updates/football-ops/nfl-kickoff-rule-proposal
+
+[66] CBS Sports. NFL makes another change to dynamic kickoff format ahead of 2025 season to spark more kick returns. 2025. https://www.cbssports.com/nfl/news/nfl-makes-another-change-to-dynamic-kickoff-format-ahead-of-2025-season-to-spark-more-kick-returns/amp
+
+[67] Wikipedia contributors. List of Formula One World Championship points scoring systems. https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems
+
+[68] F1DB. Formula 1 database, CSV release. https://github.com/f1db/f1db
+
+[69] Fédération Internationale de l'Automobile. 2022 Formula 1 Sporting Regulations, Issue 7, 29 June 2022. https://www.fia.com/sites/default/files/fia_2022_formula_1_sporting_regulations_-_issue_7_-_2022-06-29.pdf
+
+[70] Associated Press. NFL kickoff rule change leads to highest return rate since 2010. NFL.com, September 2025. https://www.nfl.com/news/nfl-kickoff-rule-change-leads-to-highest-return-rate-since-2010
+
+[71] British Boxing Board of Control. The History of Boxing. https://bbbofc.com/boxing-history
+
+[72] Wikipedia contributors. London Prize Ring Rules. https://en.wikipedia.org/wiki/London_Prize_Ring_Rules
+
+[73] BoxRec. Marquess of Queensberry Rules. https://boxrec.com/wiki/index.php/Marquess_of_Queensberry_Rules
+
+[74] World Boxing Association. 160 Years of the Queensberry Rules: The Code That Shaped Boxing History. https://wbaboxing.com/boxing-news/160-years-of-the-queensberry-rules
+
+[75] Wikipedia contributors. The distance (boxing). https://en.wikipedia.org/wiki/The_distance_(boxing)
+
+[76] Bleacher Report. A Timeline of UFC Rules: From No-Holds-Barred to Highly Regulated. https://bleacherreport.com/articles/1614213-a-timeline-of-ufc-rulesfrom-no-holds-barred-to-highly-regulated
+
+[77] Association of Boxing Commissions and Combative Sports. Unified Rules of Mixed Martial Arts, as approved April 2001 and later amended. https://dca.ca.gov/csac/forms_pubs/publications/unified_mma_rules.pdf
+
+[78] Greco1899. scrape_ufc_stats, fight results and event details from ufcstats.com. https://github.com/Greco1899/scrape_ufc_stats
+
+[79] Wikipedia contributors. High school football. https://en.wikipedia.org/wiki/High_school_football
+
+[80] NFL Football Operations. NFL Overtime Rules. https://operations.nfl.com/the-rules/nfl-overtime-rules
+
+[81] National Collegiate Athletic Association. New football overtime rules displayed this season. 27 October 2021. https://www.ncaa.org/news/2021/10/27/general-new-football-overtime-rules-displayed-this-season.aspx
+
+[82] Fédération Aéronautique Internationale. The World Games 2025 Drone Racing Sporting Rules, based on the F9U class rules. https://ciam.fai.org/sites/default/files/ciam/wcup_drones/twg_2025_drone_racing_sporting_rules_01-06-2025.pdf
+
+[83] University of Massachusetts Lowell, Campus Recreation. Dodgeball rules. https://www.uml.edu/campusrecreation/programs/intramurals/sports-rules/dodgeball.aspx
+
+[84] Wikipedia contributors. National Dodgeball League rules. https://en.wikipedia.org/wiki/National_Dodgeball_League_rules
+
+[85] Wikipedia contributors. Shatranj. https://en.wikipedia.org/wiki/Shatranj
+
+[86] GNU XBoard. Shatranj (ancient Arabic/Persian Chess). https://www.gnu.org/software/xboard/whats_new/rules/Shatranj.html
+
+[87] World History Encyclopedia. The History of Chess. https://www.worldhistory.org/article/2793/the-history-of-chess/
+
+[88] nflverse. nflverse-data, releases pbp_participation, ftn_charting and players. https://github.com/nflverse/nflverse-data/releases
+
+[89] Kovash, K., and Levitt, S. D. Professionals Do Not Play Minimax: Evidence from Major League Baseball and the National Football League. NBER Working Paper 15347, 2009.
+
+[90] Dou, G., Brena, L., Deo, A., Jurayj, W., Zhang, J., Holzenberger, N., and Van Durme, B. DeonticBench: A Benchmark for Reasoning over Rules. arXiv:2604.04443, 2026.
+
+[91] Sergot, M. J., Sadri, F., Kowalski, R. A., Kriwaczek, F., Hammond, P., and Cory, H. T. The British Nationality Act as a Logic Program. Communications of the ACM 29(5), 370-386, 1986. https://doi.org/10.1145/5689.5920
+
+[92] Lawsky, S. B. Tax Law and Flexible Formalizations. The University of Chicago Law Review Online, 18 November 2024. https://lawreview.uchicago.edu/online-archive/tax-law-and-flexible-formalizations
+
+[93] than4213. Lawlib: the formal logic of law, in Lean 4. Software repository. https://github.com/than4213/lawlib
+
+[94] Thielscher, M. The General Game Playing Description Language Is Universal. Proceedings of the Twenty-Second International Joint Conference on Artificial Intelligence, 2011, pp. 1107-1111.
+
+[95] Piette, É., Soemers, D. J. N. J., Stephenson, M., Sironi, C. F., Winands, M. H. M., and Browne, C. Ludii - The Ludemic General Game System. Proceedings of ECAI 2020, Frontiers in Artificial Intelligence and Applications 325, IOS Press, pp. 411-418. arXiv:1905.05013.
+
+[96] Haufe, S., Schiffel, S., and Thielscher, M. Automated Verification of State Sequence Invariants in General Game Playing. Artificial Intelligence 187-188, 1-30, 2012. https://doi.org/10.1016/j.artint.2012.04.003
+
+[97] GGP repository, file war/root/games/chess/chess.kif, first draft by T. Fawcett, 2006. https://github.com/ggp-org/ggp-repository, commit d6e0610.
+
+[98] Ludii, file Common/res/lud/board/war/replacement/checkmate/chess/Chess.lud, version 1.3.14. https://github.com/Ludeme/Ludii
+
+[99] Marić, F., Janičić, P., and Maliković, M. Proving Correctness of a KRK Chess Endgame Strategy by Using Isabelle/HOL and Z3. In Automated Deduction, CADE-25, Lecture Notes in Computer Science 9195, Springer, 2015, pp. 256-271. https://doi.org/10.1007/978-3-319-21401-6_17
+
+[100] Renshaw, D., Firsching, M., and Kjos-Hanssen, B. Chess.lean, an incomplete implementation of chess in Lean 4. https://github.com/dwrensha/Chess.lean, commit 4f0c288, 2026.
+
+[101] Hurd, J. Formal Verification of Chess Endgame Databases. In Theorem Proving in Higher Order Logics: Emerging Trends Proceedings, Oxford University Computing Laboratory Technical Report PRG-RR-05-02, 2005, pp. 85-100.
+
+[102] Janičić, P., Marić, F., and Maliković, M. Computer-Assisted Proving of Combinatorial Conjectures Over Finite Domains: A Case Study of a Chess Conjecture. Logical Methods in Computer Science 15(1), paper 34, 2019. https://doi.org/10.23638/LMCS-15(1:34)2019
+
+[103] aochagavia. tic-tac-toe: Formalized tic-tac-toe, using Lean 4. https://reservoir.lean-lang.org/@aochagavia/tic-tac-toe
+
+[104] Ramos, A. F., and Soria, T. From Rules to Nash Equilibria: A Lean 4 Case Study in Game-Theoretic Analysis of a Competitive Trading Card Game. arXiv:2607.08692, 2026.
+
+[105] The mathlib community. Mathlib.SetTheory.Game.Nim: Nim and the Sprague-Grundy theorem. https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Game/Nim
+
+[106] Tromp, J. The game of Go, with the logical rules of Tromp and Taylor. https://tromp.github.io/go.html
+
+[107] Chia, D., Youn, H., Singer, J., Jeong, D., Kempes, C., Ogbunugafor, C. B., West, G. B., and Holehouse, J. Three Centuries of the Laws of Cricket Reveal Core Principles of the Evolution of Regulatory Mechanisms. arXiv:2607.05586, 2026.
+
+[108] Filman, R. E. The Interaction of Observation and Inference. PhD dissertation, Stanford University, 1979. Stanford Artificial Intelligence Laboratory Memo AIM-327.
+
+[109] Chia, D., Youn, H., Singer, J., Jeong, D., Kempes, C., Ogbunugafor, C. B., West, G. B., and Holehouse, J. Three Centuries of the Laws of Cricket Reveal Core Principles of the Evolution of Regulatory Mechanisms. arXiv:2607.05586, 2026.
+
+[110] Shadarevian, V., Ghods, K., Kenich, A., and Kotawala, A. GENSTRAT: Toward a Science of Strategic Reasoning in Large Language Models. arXiv:2605.23238, version 3, 20 November 2026.
+
+[111] Pan, G., Yuan, Y., Tan, Q., and Yao, A. C. Algebraic World Model: From Exploration to Proofs. arXiv:2610.40503, 2026.
+
+[112] Wikipedia contributors. List of sports. https://en.wikipedia.org/wiki/List_of_sports. Version read on 21 December 2026.
+
+[113] Lexifina. Organization profile on GitHub, with one repository for each jurisdiction. https://github.com/lexifina. Version read on 29 October 2026.
+
+[114] Retrosheet. Game logs, 1871 to 2026, as distributed by the Chadwick Baseball Bureau. https://github.com/chadwickbureau/retrosheet
+
+[115] Fédération Française d'Othello. La base WTHOR. https://www.ffothello.org/informatique/la-base-wthor/
+
+[116] Görtz, U. KGS game records. https://u-go.net/gamerecords/
+
+[117] l'Hoest, H., with Loy, J., and others. Open Checkers Archive 2.0. Hosted by M. Fierz at https://www.fierz.ch/download.php
+
+[118] Floodgate computer shogi server. Game records. http://wdoor.c.u-tokyo.ac.jp/shogi/
+
+Appendix A. Principal theorems
+
+Table A1. Principal theorems by game. Each name is a theorem in the file shown, checked by the Lean kernel.
+
+| Game | Theorem | Statement in words
+
+| Football | `reachable_iff`, `one_point` | The scores a game can reach. A score of 1 occurs only against 6 or against 8 and more.
+
+| Football | `literal_not_consistent`, `prioritized_decidedBy` | Two clauses overlap at the goal line. With a priority the ruling is a function.
+
+| Football | `presnap_spot_stable` | A one-yard error in the spot stays within one yard after a half-the-distance penalty.
+
+| Golf | `winsBy_iff` | The margins by which a match over N holes can end.
+
+| Golf | `cutLine_spec`, `cutLine_unique`, `cutLine_mono` | The cut line exists and is unique, and a smaller cut number never raises it.
+
+| Chess | `play_terminating`, `game_length` | Every game under the present Laws ends, within 19,478 half-moves from the initial position.
+
+| Chess | `play2009_not_terminating` | Under the 2009 Laws play without claims can continue forever.
+
+| Chess | `literal_not_consistent`, `mate_never_repeats` | The last sentence of Article 9.6.2 is necessary. Article 9.6.1 needs no such sentence.
+
+| Chess | `amendment_agreesOn` | The 2014 amendment changes no ruling below a count of 150 half-moves.
+
+| Tennis | `fewer_points_can_win`, `play_not_terminating` | A match is won 48 points to 56. A game can return to deuce forever.
+
+| Baseball | `box_score_proves`, `written_rule_iff` | Plate appearances and placed runners equal runs, runners left and putouts. The printed check holds exactly when no runner was placed.
+
+| Bridge | `score_bounds`, `every_trick_counts` | Scores lie between minus 7,600 and 3,160. One more trick always scores more.
+
+| Bridge | `old_sacrifice`, `new_sacrifice` | A seven-spade sacrifice over a vulnerable grand slam profited with two tricks before 1987 and needs five since.
+
+| Darts | `three_dart_finishes`, `no_eight_dart_leg` | Three darts finish 2 to 170 except seven scores. Eight darts cannot score 501.
+
+| Snooker | `maximum_break`, `maximum_with_free_ball` | No break exceeds 147, or 155 after a free ball.
+
+| Mahjong | `kiriage_agrees`, `tsumo_at_least_ron` | The rounding option changes two cells. A self-drawn win collects at least what a win by discard collects, and at most 200 more.
+
+| Connect Four | `game_safe`, `game_terminating` | Columns never exceed six discs. A game ends within 42 moves.
+
+| Othello | `filled_place`, `game_terminating` | Every move adds exactly one disc. A game ends.
+
+| Hex | `game_terminating` | A game on n by n cells ends within n squared moves.
+
+| Go | `area_minus_territory`, `suicide_rules_differ` | Area and territory margins differ by the stones played. Two families of rules rule differently on one suicide.
+
+| Checkers | `capture_is_compulsory`, `game_not_terminating` | When a capture exists the legal moves are the captures. Two kings can shuffle forever.
+
+| Poker | `categories_in_order`, `side_pot_example` | Checked instances of the hand ranking, of a side pot and of an ante.
+
+| Basketball | `final_not_level`, `nba_not_terminating` | A finished game has a winner. Overtime need not end.
+
+| Soccer | `not_decided_before_six`, `sudden_death_not_terminating` | No shootout is decided before the sixth kick. Sudden death need not end.
+
+| Soccer | `three_points_handed_out` | A match hands out three league points, or two when it is drawn.
+
+| Cricket | `fair_only_terminating`, `innings_not_terminating` | With legal balls only an innings ends. With wides it need not.
+
+| American football | `half_bound`, `bound_attained`, `no_bound_with_fouls` | A half of T seconds without fouls holds at most 3T plays and can hold exactly 3T. With the foul extension no bound holds.
+
+| American football | `every_amendment_bites`, `amendment_2023_is_narrow` | Each kickoff amendment changed a ruling. The amendment of 2023 touched only fair catches behind the 25.
+
+| American football | `nfl_regular_terminating`, `until_decided_not_terminating` | One overtime period ends a regular season game. Overtime until a side leads need not end.
+
+| Chess | `alfil_reaches_eight`, `elephants_never_meet`, `reform_mobility` | The old elephant reaches 8 squares and the four elephants never meet. The reform raised the most squares in one move from 4 to 27 and from 4 to 13.
+
+| Boxing | `two_editions`, `fifteen_to_twelve` | The prize ring names no last round and a set distance does. The cut from 15 rounds to 12 removed 540 seconds.
+
+| Mixed martial arts | `two_editions`, `at_most_25_minutes` | A bout with no time limit need not end. Under the Unified Rules no bout passes 25 minutes.
+
+| Judges | `decision_symmetric`, `decision_ignores_order`, `more_rounds_can_lose` | The decision is fair to the corners and to the order of the judges. A fighter can win five of nine scored rounds and lose.
+
+| Formula 1 | `laps_exceed`, `race_totals`, `two_wins_or_three_seconds` | The lap count is the least that exceeds the target. A race hands out 101 points on the scale of 2010. Two wins beat three second places only on the scale of 1991.
+
+| Drone racing | `two_ways_to_end` | Three laps bound the distance and a time limit bounds the time.
+
+| Tag | `tag_not_terminating`, `elimination_terminating`, `runners_conserved` | Tag has no last tag. Elimination tag ends. Freeze tag conserves the runners and need not end.
+
+| Dodgeball | `hits_terminating`, `catch_not_terminating`, `squads_conserved` | Hits alone end the game. The catch rule removes the end. No player changes sides.
+
+| Life | `rule_table`, `glider_moves`, `life_not_terminating` | A cell is born on three neighbors and survives on two or three. The glider moves one cell in four generations. Life need not end.
+
+| All | `the_edition_decides_the_ending` | For nine games one rulebook lets play run without end and another ends it.
+
+| All | `play_need_not_end`, `play_must_end` | Ten rule sets need not end and eight must, under one definition.
+
+| Shogi | `pawn_drop_squares`, `no_mate_by_pawn_drop` | Checked instances of the two-pawn rule and of the ban on mate by a dropped pawn.
+
+| Xiangqi | `cannon_needs_a_screen`, `generals_may_not_face` | Checked instances of the cannon capture and of the facing generals.
+
+| Rule logic | `not_consistent_of_conflict`, `decidedBy` | A case with a conflict refutes consistency. A text with no gap and no conflict is decided by its first applicable clause.
+
+| Rule logic | `officials_agree_outside_gaps`, `ranking_decides` | Two officials can differ only where the text has a gap. Where the text asks for the more serious of two offenses, the ruling depends on the ranking.
+
+| Cricket | `each_law_not_consistent`, `bowled_or_caught_settles`, `fourteen_pairs_ordered` | The Laws of dismissal read one at a time give two dismissals. Three precedence clauses order 14 of the 28 pairs.
+
+| Darts | `short_not_complete`, `short_strands` | Under the short bust rule zero without a double has no ruling, and no line of play ends a leg from a score of 1.
+
+| Darts | `full_sound`, `full_safe`, `full_can_end` | The full bust rule has one ruling for every visit, never leaves a score of 1, and can end the leg from every score of 2 or more.
+
+| Baseball | `sound`, `every_clause_live`, `song_conflicts` | The three clauses on the third strike give each of eight cases one ruling. Three strikes and out contradicts them in three cases.
+
+| Judges | `exactly_two_decides`, `at_least_two_not_consistent` | The six results by decision cover the 27 sets of cards once each if two judges means exactly two, and name one set twice if it means at least two.
+
+| Life | `sentences_gaps`, `default_gives_the_rule` | The four sentences leave 8 of 18 cases open. With the default that an empty cell stays empty they equal the rule.
+
+| Chess | `no_deadlock`, `pinned_piece_gives_check` | A position with no legal move has a result. A pinned piece gives check.
+
+| Othello | `no_deadlock` | A player with no move passes, or the game is over.
+
+| Bridge | `the_line_is_a_cliff` | The trick that makes the contract is worth 120 to 3,380 points, and any other trick at least 20.
+
+| All | `the_fine_print_carries_the_rule`, `what_the_texts_leave_open` | Four rule texts have a fault without one clause and none with it. Three texts leave named cases open.
+
+| Football | `articles_alone_conflict`, `sound`, `first_is_rule` | The articles on the first touch of a pass conflict when read alone. With the exception applied, each of 64 cases has one ruling, and the procedure gives it.
+
+| Football | `the_word_legally_matters`, `report_changes_eligibility`, `a_tip_frees_everyone` | One word separates two items. A report changes eligibility in both directions. After a tip every player may catch the pass.
+
+| Football | `amendment_2015_is_narrow`, `amendment_2016_is_narrow`, `with_the_ball_and_without` | Each amendment changes one case. A runner out of bounds ends the play, and a player without the ball may return.
+
+| Playbook | `header_gaps`, `header_conflict`, `red_zone_shares_one_play` | The header of the card has gaps and conflicts. Every conflict on third down leaves one play that both menus name.
+
+| Playbook | `claimed_cells`, `defense_expects_seven_counters`, `red_zone_slip` | The two sides claim 24 of 144 matchups and never the same one. The defense expects seven of the twelve counters. One red zone call answers nothing.
+
+| Playbook | `offense_repeats`, `defense_repeats`, `three_stay_in_step`, `nine_part_ways` | The IF lines of each side repeat. From three plays the defense's call always answers the offense's play, and from nine it never does after the third snap.
+
+| Playbook | `four_alignments_of_sixteen`, `covered_slot_costs_five`, `the_screens_need_a_clock` | Four of sixteen alignments keep four receivers eligible. A covered slot costs five yards. The timing of a screen block decides whether it is a foul.
+
+Appendix B. Archives, references and seeds
+
+Random sets use fixed seeds. The chess games of random legal play use seed 2026, snooker breaks 147, Hex boards 11, shogi games 81 and xiangqi games 90.
+
+Table B1. Archives and references used in the replays, with the snapshot we read.
+
+| Game | Archive or reference | Snapshot
+
+| Football | nflverse play-by-play releases, seasons 2021 to 2026 [28] | Read 23 December 2026. The 2026 season runs through the games played by that date
+
+| Golf | Hole scores and leaderboards of the PGA Tour, 2021 to 2026, as hosted by the golfastr package. The scores originate from ESPN [30] | Read 23 December 2026
+
+| Chess | Lichess open database, standard rated games of January 2013, first 4,000 games [31]. Season 29 Superfinal of the Top Chess Engine Championship, 100 games [32] | TCEC repository at commit 3dd69a4
+
+| Tennis | Match Charting Project, men's points of the 2020s [50] | Commit 4d704ce of 9 December 2026
+
+| Baseball | Retrosheet game logs, 1871 to 2026, in the copy of the Chadwick Baseball Bureau [114] | Commit 9613071 of 16 December 2026
+
+| Connect Four | Connect-4 data set of the UCI Machine Learning Repository, donated by Tromp [52] | Read 23 December 2026
+
+| Othello | WTHOR base of the French Othello federation, files for 2021, 2022 and 2023 [115] | Read 23 December 2026
+
+| Go | KGS game records of April 2019, 1,255 games between strong players, as collected at u-go.net [116] | Read 23 December 2026
+
+| Checkers | Open Checkers Archive 2.0, compiled by l'Hoest with Loy [117] | Read 23 December 2026
+
+| Poker | PHH data set of hand histories, no-limit hold'em hands [51] | Commit 2834429
+
+| Shogi | Floodgate computer shogi server at the University of Tokyo, the 377 games of 1 January 2024 [118] | Read 23 December 2026
+
+| Basketball | ESPN play-by-play and schedules of the NBA, seasons 2021 to 2025, as released by the sportsdataverse project [36] | Read 24 December 2026
+
+| Soccer | StatsBomb open data, 3,961 matches in the index, with lineups for all and events for the matches that went to kicks [39] | Read 24 December 2026
+
+| Cricket | Cricsheet, men's T20 internationals and one-day internationals [41]. The replay of Section 4 reads the 6,227 matches with two innings and compares the 5,815 that have a result and no rain rule. The check of dismissals in Section 5 reads all 6,357 | Read 24 December 2026
+
+| Football editions | nflverse play-by-play of the NFL, seasons 2009 to 2026 [28] | Read 24 December 2026
+
+| Mixed martial arts | UFC fight results and event dates scraped from ufcstats.com [78] | Read 24 December 2026
+
+| Formula 1 | F1DB race results and races, CSV release [68] | Read 24 December 2026
+
+| References | python-chess, python-shogi, Fairy-Stockfish, sgfmill, endplay and the mahjong package | Versions in Section 3.6
+
+| Football playbook | nflverse play-by-play 2009 to 2026, joined to the participation files 2016 to 2025, the FTN charting files 2022 to 2026 and the players file [28, 88] | Read 24 December 2026. No participation file for 2026 was published by that date

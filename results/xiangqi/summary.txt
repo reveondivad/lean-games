@@ -1,0 +1,4 @@
+xiangqi, reference: Fairy-Stockfish (pyffish) on seeded random games (no archive reached)
+move sequences from the opening position, depth 1 to 4: 44, 1920, 79666, 3290240 (Fairy-Stockfish 44, 1920, 79666, 3290240, published 44, 1920, 79666, 3290240)
+games 400, identical: 400, positions 76341, legal moves compared 2691979
+games that end with the side to move having no legal move: 59

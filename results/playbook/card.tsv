@@ -1,0 +1,25 @@
+side	number	name	if_line_goes_to	matched_number	expected_next	run	words_2018_2022	words_2023_2025
+offense	1	Inside Zone	5	1		1		
+offense	2	Wide Zone	10	2		1		
+offense	3	GT Counter	2	3		1		
+offense	4	Zone Read	1	4		1		
+offense	5	Bubble Screen	9	5		0	SCREEN	SCREEN
+offense	6	RB Slip Screen	11	6		0	SCREEN	SCREEN
+offense	7	Slant / Flat	8	7		0	SLANT|FLAT	SLANT|QUICK OUT
+offense	8	Mesh	9	8		0	CROSS	SHALLOW CROSS/DRAG
+offense	9	Smash	1	9		0	HITCH|CORNER	HITCH/CURL|CORNER
+offense	10	Boot Flood	2	10		0		
+offense	11	Dagger	12	11		0	IN	IN/DIG
+offense	12	Four Verticals	7	12		0	GO	GO
+defense	1	Mike Blitz	2	1	2		-	-
+defense	2	Set the Edge	10	2	10		-	-
+defense	3	Spill & Scrape	2	3	2		-	-
+defense	4	Scrape Exchange	1	4	1		-	-
+defense	5	Cloud Force	12	5	12		COVER_2	COVER_2
+defense	6	Screen Alert	12	6	12		-	-
+defense	7	Two-Read	12	7	12		-	-
+defense	8	Cover 3 Buzz	12	8	12		COVER_3	COVER_3
+defense	9	2-Man	1	9	1		2_MAN	2_MAN
+defense	10	Boot Contain	2	10	2		-	-
+defense	11	Cover 1 Robber	12	11	12		COVER_1	COVER_1
+defense	12	Quarters	7	12	7		COVER_4	COVER_4

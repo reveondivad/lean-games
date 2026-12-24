@@ -1,0 +1,474 @@
+{
+ "lexifina": {
+  "text": "Yahya, A. Formalizing the US tax code. Lexifina, 10 November 2026. https://lexifina.com/blog/formalizing-the-us-tax-code",
+  "verified": true
+ },
+ "bailey": {
+  "text": "Morris, J. Debugging Tax Forms with Lean: Chris Bailey at ProLaLa 2022. Blog post, 17 January 2022. https://gauntlet173.github.io/post/debugging_tax_forms_with_formal_verification",
+  "verified": true
+ },
+ "catala": {
+  "text": "Merigoux, D., Chataing, N., and Protzenko, J. Catala: A Programming Language for the Law. Proceedings of the ACM on Programming Languages 5(ICFP), article 77, 2021. https://doi.org/10.1145/3473582",
+  "verified": true
+ },
+ "lean4": {
+  "text": "de Moura, L., and Ullrich, S. The Lean 4 Theorem Prover and Programming Language. In Automated Deduction, CADE 28, Lecture Notes in Computer Science 12699, Springer, 2021, pp. 625-635. https://doi.org/10.1007/978-3-030-79876-5_37",
+  "verified": true
+ },
+ "alchourron": {
+  "text": "Alchourrón, C. E., and Bulygin, E. Normative Systems. Springer-Verlag, Vienna and New York, 1971.",
+  "verified": true
+ },
+ "heitmeyer": {
+  "text": "Heitmeyer, C. L., Jeffords, R. D., and Labaw, B. G. Automated Consistency Checking of Requirements Specifications. ACM Transactions on Software Engineering and Methodology 5(3), 231-261, 1996. https://doi.org/10.1145/234426.234431",
+  "verified": true
+ },
+ "nflrules": {
+  "text": "National Football League. 2026 NFL Rulebook. https://operations.nfl.com/rules-officiating/2026-nfl-rulebook",
+  "verified": true
+ },
+ "rog": {
+  "text": "The R&A and USGA. Rules of Golf, effective January 2023. R&A Rules Limited and the United States Golf Association, 2022.",
+  "verified": true
+ },
+ "pgacut": {
+  "text": "Golf Digest. PGA Tour to implement new cut line in 2019-'20, reducing number of players who'll advance to the weekend. 28 July 2019. https://www.golfdigest.com/story/pga-tour-to-implement-new-cut-line-in-2019-20-reducing-number-of-players-who-will-advance-past-36-holes",
+  "verified": true
+ },
+ "fide2023": {
+  "text": "FIDE. FIDE Laws of Chess taking effect from 1 January 2023. FIDE Handbook E.01. https://handbook.fide.com/chapter/E012023",
+  "verified": true
+ },
+ "fide2009": {
+  "text": "FIDE. FIDE Laws of Chess, in force from 1 July 2009. https://www.fide.com/FIDE/handbook/LawsOfChess.pdf",
+  "verified": true
+ },
+ "pythonchess": {
+  "text": "Fiekas, N. python-chess, version 2.0.0. https://github.com/niklasf/python-chess",
+  "verified": true
+ },
+ "pythonshogi": {
+  "text": "Suenaga, T. python-shogi, version 1.2.2. https://github.com/gunyarakun/python-shogi",
+  "verified": true
+ },
+ "fairystockfish": {
+  "text": "Fichter, F., and contributors. Fairy-Stockfish, with the pyffish binding, version 0.0.91. https://github.com/fairy-stockfish/Fairy-Stockfish",
+  "verified": true
+ },
+ "sgfmill": {
+  "text": "Woodcraft, M. sgfmill, version 1.1.1. https://github.com/mattheww/sgfmill",
+  "verified": true
+ },
+ "endplay": {
+  "text": "Price, D. endplay, version 0.5.12. https://github.com/dominicprice/endplay",
+  "verified": true
+ },
+ "mahjonglib": {
+  "text": "Lisikhin, A., and contributors. mahjong, version 2.3.0. https://github.com/MahjongRepository/mahjong",
+  "verified": true
+ },
+ "nflverse": {
+  "text": "Ho, T., and Carl, S. nflverse-data, play-by-play releases. https://github.com/nflverse/nflverse-data",
+  "verified": true
+ },
+ "golfastr": {
+  "text": "Carpenter, R. golfastr, version 0.3.0. https://github.com/array-carpenter/golfastr",
+  "verified": true
+ },
+ "lichess": {
+  "text": "Lichess. Lichess open database. https://database.lichess.org/",
+  "verified": true
+ },
+ "tcec": {
+  "text": "Top Chess Engine Championship. TCEC games archive. https://github.com/TCEC-Chess/tcecgames",
+  "verified": true
+ },
+ "cpwperft": {
+  "text": "Chess Programming Wiki. Perft Results. https://www.chessprogramming.org/Perft_Results",
+  "verified": true
+ },
+ "duhamel": {
+  "text": "Duhamel, P. Perft for Xiangqi & Shogi. TalkChess forum post, 12 June 2016. http://talkchess.com/forum3/viewtopic.php?t=60445",
+  "verified": true
+ },
+ "cpwxq": {
+  "text": "Chess Programming Wiki. Chinese Chess Perft Results. https://www.chessprogramming.org/Chinese_Chess_Perft_Results",
+  "verified": true
+ },
+ "yim": {
+  "text": "Yim, J. The maximum length of a chess game under the 2023 FIDE Laws. arXiv:2608.14762, 2026.",
+  "verified": true
+ },
+ "lawsbridge": {
+  "text": "World Bridge Federation. The Laws of Duplicate Bridge 2017.",
+  "verified": true
+ },
+ "ebu": {
+  "text": "English Bridge Union. Bridge scoring, part two. https://www.ebu.co.uk/documents/laws-and-ethics/articles/full-bridge-scoring.pdf",
+  "verified": true
+ },
+ "bridge1987": {
+  "text": "Bridge Champ. 1981 Bermuda Bowl (Port Chester) – Meckstroth’s 7♠ Sacrifice that Changed the Rules. Blog post, 31 July 2025. https://bridgechamp.com/blog/1981-bermuda-bowl-meckstroth-7spades-sacrifice/",
+  "verified": true
+ },
+ "obr": {
+  "text": "Office of the Commissioner of Baseball. Official Baseball Rules, 2026 Edition. ISBN 978-1-63727-896-3.",
+  "verified": true
+ },
+ "ncaa": {
+  "text": "National Collegiate Athletic Association. The Official National Collegiate Athletic Association Baseball and Softball Scorebook, softball scoring rules, Sections 29 and 32. NCAA Publishing, undated. http://fs.ncaa.org/Docs/stats/Stats_Manuals/Baseball/baseball_softball_scorebook.pdf",
+  "verified": true
+ },
+ "mcp": {
+  "text": "Sackmann, J., and the Tennis Abstract Match Charting Project. Crowdsourced shot-by-shot professional tennis data. https://github.com/JeffSackmann/tennis_MatchChartingProject",
+  "verified": true
+ },
+ "phh": {
+  "text": "Kim, J. Recording and Describing Poker Hands. 2024 IEEE Conference on Games (CoG), pp. 1-8. https://doi.org/10.1109/CoG60054.2024.10645611. Data at https://github.com/uoftcprg/phh-dataset",
+  "verified": true
+ },
+ "c4data": {
+  "text": "Tromp, J. Connect-4. UCI Machine Learning Repository, 1995. https://doi.org/10.24432/C59P43",
+  "verified": true
+ },
+ "wright": {
+  "text": "Wright, B., Rodenberg, M. R., and Sackmann, J. Incentives in Best of N Contests: Quasi-Simpson's Paradox in Tennis. International Journal of Performance Analysis in Sport 13(3), 790-802, 2013. https://doi.org/10.1080/24748668.2013.11868689",
+  "verified": true
+ },
+ "sergot": {
+  "text": "Sergot, M. J., Sadri, F., Kowalski, R. A., Kriwaczek, F., Hammond, P., and Cory, H. T. The British Nationality Act as a Logic Program. Communications of the ACM 29(5), 370-386, 1986. https://doi.org/10.1145/5689.5920",
+  "verified": true
+ },
+ "lawsky": {
+  "text": "Lawsky, S. B. Tax Law and Flexible Formalizations. The University of Chicago Law Review Online, 18 November 2024. https://lawreview.uchicago.edu/online-archive/tax-law-and-flexible-formalizations",
+  "verified": true
+ },
+ "gdl": {
+  "text": "Thielscher, M. The General Game Playing Description Language Is Universal. Proceedings of the Twenty-Second International Joint Conference on Artificial Intelligence, 2011, pp. 1107-1111.",
+  "verified": true
+ },
+ "ludii": {
+  "text": "Piette, É., Soemers, D. J. N. J., Stephenson, M., Sironi, C. F., Winands, M. H. M., and Browne, C. Ludii - The Ludemic General Game System. Proceedings of ECAI 2020, Frontiers in Artificial Intelligence and Applications 325, IOS Press, pp. 411-418. arXiv:1905.05013.",
+  "verified": true
+ },
+ "ggprepo": {
+  "text": "GGP repository, file war/root/games/chess/chess.kif, first draft by T. Fawcett, 2006. https://github.com/ggp-org/ggp-repository, commit d6e0610.",
+  "verified": true
+ },
+ "ludiirepo": {
+  "text": "Ludii, file Common/res/lud/board/war/replacement/checkmate/chess/Chess.lud, version 1.3.14. https://github.com/Ludeme/Ludii",
+  "verified": true
+ },
+ "maric": {
+  "text": "Marić, F., Janičić, P., and Maliković, M. Proving Correctness of a KRK Chess Endgame Strategy by Using Isabelle/HOL and Z3. In Automated Deduction, CADE-25, Lecture Notes in Computer Science 9195, Springer, 2015, pp. 256-271. https://doi.org/10.1007/978-3-319-21401-6_17",
+  "verified": true
+ },
+ "chesslean": {
+  "text": "Renshaw, D., Firsching, M., and Kjos-Hanssen, B. Chess.lean, an incomplete implementation of chess in Lean 4. https://github.com/dwrensha/Chess.lean, commit 4f0c288, 2026.",
+  "verified": true
+ },
+ "hurd": {
+  "text": "Hurd, J. Formal Verification of Chess Endgame Databases. In Theorem Proving in Higher Order Logics: Emerging Trends Proceedings, Oxford University Computing Laboratory Technical Report PRG-RR-05-02, 2005, pp. 85-100.",
+  "verified": true
+ },
+ "janicic": {
+  "text": "Janičić, P., Marić, F., and Maliković, M. Computer-Assisted Proving of Combinatorial Conjectures Over Finite Domains: A Case Study of a Chess Conjecture. Logical Methods in Computer Science 15(1), paper 34, 2019. https://doi.org/10.23638/LMCS-15(1:34)2019",
+  "verified": true
+ },
+ "tictactoe": {
+  "text": "aochagavia. tic-tac-toe: Formalized tic-tac-toe, using Lean 4. https://reservoir.lean-lang.org/@aochagavia/tic-tac-toe",
+  "verified": true
+ },
+ "ramos": {
+  "text": "Ramos, A. F., and Soria, T. From Rules to Nash Equilibria: A Lean 4 Case Study in Game-Theoretic Analysis of a Competitive Trading Card Game. arXiv:2607.08692, 2026.",
+  "verified": true
+ },
+ "mathlibnim": {
+  "text": "The mathlib community. Mathlib.SetTheory.Game.Nim: Nim and the Sprague-Grundy theorem. https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Game/Nim",
+  "verified": true
+ },
+ "tromp": {
+  "text": "Tromp, J. The game of Go, with the logical rules of Tromp and Taylor. https://tromp.github.io/go.html",
+  "verified": true
+ },
+ "cricket": {
+  "text": "Chia, D., Youn, H., Singer, J., Jeong, D., Kempes, C., Ogbunugafor, C. B., West, G. B., and Holehouse, J. Three Centuries of the Laws of Cricket Reveal Core Principles of the Evolution of Regulatory Mechanisms. arXiv:2607.05586, 2026.",
+  "verified": true
+ },
+ "filman": {
+  "text": "Filman, R. E. The Interaction of Observation and Inference. PhD dissertation, Stanford University, 1979. Stanford Artificial Intelligence Laboratory Memo AIM-327.",
+  "verified": true
+ },
+ "zweigert": {
+  "text": "Zweigert, K., and Kötz, H. An Introduction to Comparative Law. Translated by T. Weir. 3rd edition, 1998.",
+  "verified": true
+ },
+ "michaels": {
+  "text": "Michaels, R. The Functional Method of Comparative Law. In Reimann, M., and Zimmermann, R. (eds.), The Oxford Handbook of Comparative Law. Oxford University Press, 2019.",
+  "verified": true
+ },
+ "kickoffhistory": {
+  "text": "Football Zebras. Chronology of kickoff rules changes. 17 May 2018. https://www.footballzebras.com/2018/05/17/chronology-of-kickoff-rules-changes/",
+  "verified": true
+ },
+ "nfl2016": {
+  "text": "National Football League. 2016 Official Playing Rules of the National Football League, list of rules changes, Rule 11-6-3. https://operations.nfl.com/media/2224/2016-nfl-rulebook.pdf",
+  "verified": true
+ },
+ "nflsafety": {
+  "text": "National Football League. NFL Health and Safety Related Rules Changes Since 2002. https://www.nfl.com/_amp/nfl-health-and-safety-related-rules-changes-since-2002",
+  "verified": true
+ },
+ "dynamic2024": {
+  "text": "NFL Football Operations. New Dynamic Kickoff Rule Explainer. 2024. https://operations.nfl.com/updates/football-ops/nfl-kickoff-rule-proposal",
+  "verified": true
+ },
+ "cbs2025": {
+  "text": "CBS Sports. NFL makes another change to dynamic kickoff format ahead of 2025 season to spark more kick returns. 2025. https://www.cbssports.com/nfl/news/nfl-makes-another-change-to-dynamic-kickoff-format-ahead-of-2025-season-to-spark-more-kick-returns/amp",
+  "verified": true
+ },
+ "apkickoff": {
+  "text": "Associated Press. NFL kickoff rule change leads to highest return rate since 2010. NFL.com, September 2025. https://www.nfl.com/news/nfl-kickoff-rule-change-leads-to-highest-return-rate-since-2010",
+  "verified": true
+ },
+ "ncaarules": {
+  "text": "NCAA Football Rules and Interpretations, Rule 3, Section 3, Starting and Stopping the Clock, web copy. https://rulebook.github.io/en/rules/3/sections/3",
+  "verified": true
+ },
+ "nflot": {
+  "text": "NFL Football Operations. NFL Overtime Rules. https://operations.nfl.com/the-rules/nfl-overtime-rules",
+  "verified": true
+ },
+ "ncaaot": {
+  "text": "National Collegiate Athletic Association. New football overtime rules displayed this season. 27 October 2021. https://www.ncaa.org/news/2021/10/27/general-new-football-overtime-rules-displayed-this-season.aspx",
+  "verified": true
+ },
+ "nfhs": {
+  "text": "Wikipedia contributors. High school football. https://en.wikipedia.org/wiki/High_school_football",
+  "verified": true
+ },
+ "lpr": {
+  "text": "Wikipedia contributors. London Prize Ring Rules. https://en.wikipedia.org/wiki/London_Prize_Ring_Rules",
+  "verified": true
+ },
+ "queensberry": {
+  "text": "BoxRec. Marquess of Queensberry Rules. https://boxrec.com/wiki/index.php/Marquess_of_Queensberry_Rules",
+  "verified": true
+ },
+ "distance": {
+  "text": "Wikipedia contributors. The distance (boxing). https://en.wikipedia.org/wiki/The_distance_(boxing)",
+  "verified": true
+ },
+ "ufctimeline": {
+  "text": "Bleacher Report. A Timeline of UFC Rules: From No-Holds-Barred to Highly Regulated. https://bleacherreport.com/articles/1614213-a-timeline-of-ufc-rulesfrom-no-holds-barred-to-highly-regulated",
+  "verified": true
+ },
+ "unifiedrules": {
+  "text": "Association of Boxing Commissions and Combative Sports. Unified Rules of Mixed Martial Arts, as approved April 2001 and later amended. https://dca.ca.gov/csac/forms_pubs/publications/unified_mma_rules.pdf",
+  "verified": true
+ },
+ "ufcstats": {
+  "text": "Greco1899. scrape_ufc_stats, fight results and event details from ufcstats.com. https://github.com/Greco1899/scrape_ufc_stats",
+  "verified": true
+ },
+ "f1db": {
+  "text": "F1DB. Formula 1 database, CSV release. https://github.com/f1db/f1db",
+  "verified": true
+ },
+ "f1points": {
+  "text": "Wikipedia contributors. List of Formula One World Championship points scoring systems. https://en.wikipedia.org/wiki/List_of_Formula_One_World_Championship_points_scoring_systems",
+  "verified": true
+ },
+ "fia": {
+  "text": "Fédération Internationale de l'Automobile. 2022 Formula 1 Sporting Regulations, Issue 7, 29 June 2022. https://www.fia.com/sites/default/files/fia_2022_formula_1_sporting_regulations_-_issue_7_-_2022-06-29.pdf",
+  "verified": true
+ },
+ "fai": {
+  "text": "Fédération Aéronautique Internationale. The World Games 2025 Drone Racing Sporting Rules, based on the F9U class rules. https://ciam.fai.org/sites/default/files/ciam/wcup_drones/twg_2025_drone_racing_sporting_rules_01-06-2025.pdf",
+  "verified": true
+ },
+ "dodgeball": {
+  "text": "University of Massachusetts Lowell, Campus Recreation. Dodgeball rules. https://www.uml.edu/campusrecreation/programs/intramurals/sports-rules/dodgeball.aspx",
+  "verified": true
+ },
+ "ndl": {
+  "text": "Wikipedia contributors. National Dodgeball League rules. https://en.wikipedia.org/wiki/National_Dodgeball_League_rules",
+  "verified": true
+ },
+ "gardner": {
+  "text": "Gardner, M. Mathematical Games: The fantastic combinations of John Conway's new solitaire game 'life'. Scientific American, October 1970, pages 120 to 123.",
+  "verified": true
+ },
+ "lifewiki": {
+  "text": "LifeWiki. Conway's Game of Life. https://conwaylife.com/wiki/Conway's_Game_of_Life",
+  "verified": true
+ },
+ "shatranj": {
+  "text": "Wikipedia contributors. Shatranj. https://en.wikipedia.org/wiki/Shatranj",
+  "verified": true
+ },
+ "xboard": {
+  "text": "GNU XBoard. Shatranj (ancient Arabic/Persian Chess). https://www.gnu.org/software/xboard/whats_new/rules/Shatranj.html",
+  "verified": true
+ },
+ "worldhistory": {
+  "text": "World History Encyclopedia. The History of Chess. https://www.worldhistory.org/article/2793/the-history-of-chess/",
+  "verified": true
+ },
+ "hoopr": {
+  "text": "Gilani, S. hoopR: The SportsDataverse's R Package for Men's Basketball Data. 2021. https://hoopR.sportsdataverse.org",
+  "verified": true
+ },
+ "nbarules": {
+  "text": "National Basketball Association. 2025-26 NBA Rulebook, Rule No. 5: Scoring and Timing. https://official.nba.com/rule-no-5-scoring-and-timing",
+  "verified": true
+ },
+ "allstar2025": {
+  "text": "National Basketball Association. News release on the new format of the 2025 NBA All-Star Game, a tournament of four teams in which the first side to reach 40 points wins. 2024. https://www.nba.com/news/2025-nba-all-star-game-new-format",
+  "verified": true
+ },
+ "ifabsubs": {
+  "text": "The International Football Association Board. The IFAB permanently approves five-substitute option in top-level competitions. 13 June 2022. https://www.theifab.com/news/the-ifab-permanently-approves-five-substitute-option-in-top-level-competitions/",
+  "verified": true
+ },
+ "statsbomb": {
+  "text": "StatsBomb. StatsBomb Open Data. https://github.com/statsbomb/open-data",
+  "verified": true
+ },
+ "ifab": {
+  "text": "The International Football Association Board. Laws of the Game 2025/26, Laws 3, 5 and 10 and the introduction to the Laws. https://www.theifab.com/laws",
+  "verified": true
+ },
+ "cricsheet": {
+  "text": "Rushe, S. Cricsheet: ball-by-ball match data for cricket. https://cricsheet.org/",
+  "verified": true
+ },
+ "mcc": {
+  "text": "Marylebone Cricket Club. The Laws of Cricket 2017 Code (3rd Edition, 2022), Laws 16, 17, 20 to 22, 32, 33 and 39. https://www.lords.org/mcc/laws",
+  "verified": true
+ },
+ "retrosheet": {
+  "text": "Retrosheet. Game logs, 1871 to 2026, as distributed by the Chadwick Baseball Bureau. https://github.com/chadwickbureau/retrosheet",
+  "verified": true
+ },
+ "wthor": {
+  "text": "Fédération Française d'Othello. La base WTHOR. https://www.ffothello.org/informatique/la-base-wthor/",
+  "verified": true
+ },
+ "kgs": {
+  "text": "Görtz, U. KGS game records. https://u-go.net/gamerecords/",
+  "verified": true
+ },
+ "oca": {
+  "text": "l'Hoest, H., with Loy, J., and others. Open Checkers Archive 2.0. Hosted by M. Fierz at https://www.fierz.ch/download.php",
+  "verified": true
+ },
+ "floodgate": {
+  "text": "Floodgate computer shogi server. Game records. http://wdoor.c.u-tokyo.ac.jp/shogi/",
+  "verified": true
+ },
+ "lexifinaerrors": {
+  "text": "Yahya, A. Formally detecting logical errors in US law. Lexifina, 5 December 2026. https://lexifina.com/blog/logical-errors-in-us-law",
+  "verified": true
+ },
+ "lawlib": {
+  "text": "than4213. Lawlib: the formal logic of law, in Lean 4. Software repository. https://github.com/than4213/lawlib",
+  "verified": true
+ },
+ "wdf": {
+  "text": "World Darts Federation. WDF Playing and Tournament Rules, twentieth revised edition, 28 February 2018. https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+  "verified": true
+ },
+ "bdo": {
+  "text": "British Darts Organisation. Playing Rules, as reproduced by Red Dragon Darts, undated. https://www.reddragondarts.com/pages/darts-rules",
+  "verified": true
+ },
+ "ohiomma": {
+  "text": "State of Ohio. Ohio Administrative Code, Rule 3773-7-13. https://codes.ohio.gov/ohio-administrative-code/rule-3773-7-13",
+  "verified": true
+ },
+ "haufe": {
+  "text": "Haufe, S., Schiffel, S., and Thielscher, M. Automated Verification of State Sequence Invariants in General Game Playing. Artificial Intelligence 187-188, 1-30, 2012. https://doi.org/10.1016/j.artint.2012.04.003",
+  "verified": true
+ },
+ "chia": {
+  "text": "Chia, D., Youn, H., Singer, J., Jeong, D., Kempes, C., Ogbunugafor, C. B., West, G. B., and Holehouse, J. Three Centuries of the Laws of Cricket Reveal Core Principles of the Evolution of Regulatory Mechanisms. arXiv:2607.05586, 2026.",
+  "verified": true
+ },
+ "genstrat": {
+  "text": "Shadarevian, V., Ghods, K., Kenich, A., and Kotawala, A. GENSTRAT: Toward a Science of Strategic Reasoning in Large Language Models. arXiv:2605.23238, version 3, 20 November 2026.",
+  "verified": true
+ },
+ "awm": {
+  "text": "Pan, G., Yuan, Y., Tan, Q., and Yao, A. C. Algebraic World Model: From Exploration to Proofs. arXiv:2610.40503, 2026.",
+  "verified": true
+ },
+ "nfl2015": {
+  "text": "NFL Football Operations. Owners act on ineligible receivers and more. https://operations.nfl.com/updates/football-ops/owners-act-on-ineligible-receivers-and-more",
+  "verified": true
+ },
+ "nflrules2016": {
+  "text": "National Football League. 2016 Official Playing Rules of the National Football League, list of rules changes. https://operations.nfl.com/media/2224/2016-nfl-rulebook.pdf",
+  "verified": true
+ },
+ "decker": {
+  "text": "Action Network. NFL Provides Rule Guidance After Lions vs. Cowboys Eligible Receiver Controversy. https://www.actionnetwork.com/nfl/nfl-provides-rule-guidance-after-lions-vs-cowboys-eligible-receiver-controversy",
+  "verified": true
+ },
+ "leanreasoner": {
+  "text": "Jiang, D., Fonseca, M., and Cohen, S. B. LeanReasoner: Boosting Complex Logical Reasoning with Lean. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), 7497-7510, 2024. arXiv:2403.13312.",
+  "verified": true
+ },
+ "logiclm": {
+  "text": "Pan, L., Albalak, A., Wang, X., and Wang, W. Y. Logic-LM: Empowering Large Language Models with Symbolic Solvers for Faithful Logical Reasoning. Findings of the Association for Computational Linguistics: EMNLP 2023, 3806-3824, 2023.",
+  "verified": true
+ },
+ "linc": {
+  "text": "Olausson, T. X., Gu, A., Lipkin, B., Zhang, C. E., Solar-Lezama, A., Tenenbaum, J. B., and Levy, R. LINC: A Neurosymbolic Approach for Logical Reasoning by Combining Language Models with First-Order Logic Provers. Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, 5153-5176, 2023.",
+  "verified": true
+ },
+ "hogan": {
+  "text": "Hogan, A., Blomqvist, E., Cochez, M., d'Amato, C., de Melo, G., Gutierrez, C., Kirrane, S., Labra Gayo, J. E., Navigli, R., Neumaier, S., Ngonga Ngomo, A.-C., Polleres, A., Rashid, S. M., Rula, A., Schmelzeisen, L., Sequeda, J., Staab, S., and Zimmermann, A. Knowledge Graphs. ACM Computing Surveys 54(4), Article 71, 2021.",
+  "verified": true
+ },
+ "panroadmap": {
+  "text": "Pan, S., Luo, L., Wang, Y., Chen, C., Wang, J., and Wu, X. Unifying Large Language Models and Knowledge Graphs: A Roadmap. IEEE Transactions on Knowledge and Data Engineering 36(7), 3580-3599, 2024.",
+  "verified": true
+ },
+ "tog": {
+  "text": "Sun, J., Xu, C., Tang, L., Wang, S., Lin, C., Gong, Y., Ni, L. M., Shum, H.-Y., and Guo, J. Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph. International Conference on Learning Representations, 2024.",
+  "verified": true
+ },
+ "rulearena": {
+  "text": "Zhou, R., Hua, W., Pan, L., Cheng, S., Wu, X., Yu, E., and Wang, W. Y. RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios. Annual Meeting of the Association for Computational Linguistics, long papers, 2025. ACL Anthology 2025.acl-long.27. arXiv:2412.08972.",
+  "verified": true
+ },
+ "deonticbench": {
+  "text": "Dou, G., Brena, L., Deo, A., Jurayj, W., Zhang, J., Holzenberger, N., and Van Durme, B. DeonticBench: A Benchmark for Reasoning over Rules. arXiv:2604.04443, 2026.",
+  "verified": true
+ },
+ "kovash": {
+  "text": "Kovash, K., and Levitt, S. D. Professionals Do Not Play Minimax: Evidence from Major League Baseball and the National Football League. NBER Working Paper 15347, 2009.",
+  "verified": true
+ },
+ "nflcharting": {
+  "text": "nflverse. nflverse-data, releases pbp_participation, ftn_charting and players. https://github.com/nflverse/nflverse-data/releases",
+  "verified": true
+ },
+ "wikisports": {
+  "text": "Wikipedia contributors. List of sports. https://en.wikipedia.org/wiki/List_of_sports. Version read on 21 December 2026.",
+  "verified": true
+ },
+ "lexifinaorg": {
+  "text": "Lexifina. Organization profile on GitHub, with one repository for each jurisdiction. https://github.com/lexifina. Version read on 29 October 2026.",
+  "verified": true
+ },
+ "bbbofc": {
+  "text": "British Boxing Board of Control. The History of Boxing. https://bbbofc.com/boxing-history",
+  "verified": true
+ },
+ "wba160": {
+  "text": "World Boxing Association. 160 Years of the Queensberry Rules: The Code That Shaped Boxing History. https://wbaboxing.com/boxing-news/160-years-of-the-queensberry-rules",
+  "verified": true
+ }
+}

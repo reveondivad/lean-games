@@ -1,0 +1,4 @@
+bridge, reference: endplay 0.5.12 (no archive of scored results found)
+results compared: 2940, identical: 2940
+distinct scores: 219, lowest -7600, highest 3160
+distinct scores for made contracts: 179, lowest 70

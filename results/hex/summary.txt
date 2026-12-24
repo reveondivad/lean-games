@@ -1,0 +1,3 @@
+hex, reference: independent search on 6,000 random boards of size 3 to 11 (no archive)
+boards compared: 6000, identical: 6000
+full boards: 3000, with exactly one winner: 3000

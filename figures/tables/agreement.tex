@@ -1,0 +1,27 @@
+% Table 1. Requires \usepackage{booktabs}. Numbers come from nfl-lean/out and golf-lean/out.
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{5.6cm}rrp{5.6cm}@{}}
+\toprule
+Check & Checked & Exact & Every difference, by cause \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Football, 2021 to 2026}} \\
+Final score of each game & 1,648 & 1,648 & none \\
+Next down, distance and spot after a run or pass & 186,007 & 185,639 & 367 one yard off, 1 unexplained \\
+The same after a 5-yard foul before the snap & 6,374 & 6,011 & 330 one yard off, 32 first-down edge, 1 unexplained \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Golf, 2021 to 2026}} \\
+Name of each hole score & 1,928,053 & 1,928,053 & none \\
+Modified Stableford points per hole & 39,231 & 7,961 & 31,270 rows in a malformed block of the archive \\
+Tournament total and score to par & 11,227 & 11,183 & 22 playoff holes in to-par, 20 no card, 2 incomplete card \\
+Cut line of each tournament with a cut & 212 & 211 & 1 event with incomplete cards \\
+Made or missed the cut, per player & 28,862 & 28,856 & 6 made the cut and did not start round 3 \\
+\bottomrule
+\end{tabular}
+\caption{We replay archived results through the Lean models and compare each answer with the record.
+The 2026 football season is complete to 23 December.
+Golf totals use the leaderboards for 2025 and 2026, the two seasons the archive provides.
+Every difference traces to the record, apart from the two plays marked unexplained.}
+\label{tab:agreement}
+\end{table}

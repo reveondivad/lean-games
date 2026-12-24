@@ -1,0 +1,2 @@
+mahjong, reference: mahjong library score calculator (no archive replayed)
+table cells compared: 572, identical: 572

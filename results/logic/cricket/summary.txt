@@ -1,0 +1,11 @@
+cricket, archive: Cricsheet men's T20 internationals and one-day internationals
+matches read: 6357, deliveries: 2242492
+deliveries by call: fair: 2168472, wide: 64922, noball: 9098
+dismissals by one of the eight methods: 86083
+  allowed on the call by Laws 21.18 and 22.9: 86083
+  barred on the call: 0
+  on a No ball: 34 (run out: 34)
+  on a Wide: 218 (stumped: 158, run out: 57, hit wicket: 3)
+entries that are not one of the eight methods: 153 (retired hurt: 124, retired out: 23, retired not out: 5, timed out: 1)
+deliveries with a dismissal by one of the eight methods, by the number of dismissals: 1: 86081, 2: 1
+  Law 20.1.1.3 makes the ball dead at the first dismissal, so two on one delivery is a fault of the record

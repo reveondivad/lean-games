@@ -1,0 +1,7 @@
+HALF. 9708 halves of regulation, seasons 2009 to 2026
+plays in a half (kickoffs, scrimmage downs and tries, with plays wiped out by a penalty left out): least 55, median 77, most 110 in 2012_15_SF_NE Half2
+bound proved in Lean for a half of 1,800 seconds without fouls: 5400 plays; the fullest half reaches 2.0% of it
+timed downs with a later play in the same half: 671489; of them no time off the clock in the record: 3003
+kickoffs for a touchback: 23763; of them no time off the clock: 23382
+tries: 24760; of them no time off the clock: 24753
+halves with a scrimmage down snapped at 0:00, by number of such downs: 1: 90, 2: 1, 3: 1

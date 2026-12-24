@@ -1,0 +1,7 @@
+football, archive: nflverse play-by-play, seasons 2009 to 2026, runs and passes on a numbered down with no penalty
+touchdowns from scrimmage by the offense, no penalty: 22741
+  also marked as a first down: 22739
+  with a gain at or beyond the line to gain: 22713
+other runs and passes that reach the line to gain: 150546
+  marked as a first down: 149730
+touchdowns and those also marked first down, by season: 2009: 1182/1181, 2010: 1192/1192, 2011: 1175/1175, 2012: 1211/1211, 2013: 1250/1250, 2014: 1226/1226, 2015: 1230/1230, 2016: 1254/1254, 2017: 1164/1164, 2018: 1322/1322, 2019: 1291/1291, 2020: 1457/1457, 2021: 1394/1394, 2022: 1291/1291, 2023: 1278/1278, 2024: 1368/1368, 2025: 1361/1360, 2026: 1095/1095

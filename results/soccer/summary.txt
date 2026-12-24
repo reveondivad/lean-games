@@ -1,0 +1,16 @@
+soccer, archive: StatsBomb open data
+matches in the index 3961
+shootouts 36, stopping exactly when the model decides them and in alternate order: 35
+kicks per shootout: 6: 1, 7: 2, 8: 5, 9: 13, 10: 8, 12: 1, 14: 4, 18: 1, 20: 1
+full league seasons, ranked by points, goal difference and goals scored:
+  FA Women's Super League 2023/2024: 132 matches, 12 teams, places that change under two points for a win: 4, champion unchanged, bottom three change
+  Frauen Bundesliga 2023/2024: 132 matches, 12 teams, places that change under two points for a win: 0, champion unchanged, bottom three unchanged
+  Indian Super league 2021/2022: 110 matches, 11 teams, places that change under two points for a win: 2, champion unchanged, bottom three change
+  La Liga 2015/2016: 380 matches, 20 teams, places that change under two points for a win: 9, champion unchanged, bottom three change
+  Liga F 2023/2024: 240 matches, 16 teams, places that change under two points for a win: 5, champion unchanged, bottom three unchanged
+  NWSL 2023: 132 matches, 12 teams, places that change under two points for a win: 3, champion unchanged, bottom three unchanged
+  Premier League 2015/2016: 380 matches, 20 teams, places that change under two points for a win: 6, champion unchanged, bottom three unchanged
+  Serie A 2015/2016: 380 matches, 20 teams, places that change under two points for a win: 7, champion unchanged, bottom three change
+  Serie A Women 2023/2024: 90 matches, 10 teams, places that change under two points for a win: 0, champion unchanged, bottom three unchanged
+substitutes used per team and match, before June 2020: 0: 24, 1: 144, 2: 633, 3: 4035, 4: 12 (team-matches 4848, with four or more: 12)
+substitutes used per team and match, from June 2020: 0: 6, 1: 41, 2: 185, 3: 557, 4: 878, 5: 1380, 6: 26, 7: 1 (team-matches 3074, with four or more: 2285)

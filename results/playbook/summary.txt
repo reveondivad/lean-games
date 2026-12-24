@@ -1,0 +1,48 @@
+playbook, archive: nflverse play-by-play, seasons 2009 to 2026; participation 2016 to 2025; FTN charting 2022 to 2026
+snaps from scrimmage with a run or a dropback: 632882 in 4854 games
+header: distinct down, distance and field position cases sent to the Lean model: 7353; cases where the harness's own reading of the header differs: 0
+  snaps that no situation covers (gap): 175333 (27.7%)
+  snaps in one situation: 407631 (64.4%)
+  snaps in two situations (conflict): 49918 (7.9%)
+    first10,redZone: 20291 snaps, plays that both menus name: -
+    secondShort,redZone: 8457 snaps, plays that both menus name: 3
+    third36,redZone: 8174 snaps, plays that both menus name: 8
+    third7,redZone: 7096 snaps, plays that both menus name: 9
+    third12,redZone: 5900 snaps, plays that both menus name: 3
+  gap snaps by down: 1: 11498, 2: 155120, 4: 8715
+menus: runs on the menu, the league's run share, and expected points added per play (run against dropback)
+  1st & 10: menu 1,2,7, runs on the menu 2 of 3; snaps 250535; league run share 48.5%; EPA run -0.067 (n 121574) against +0.076 (n 128961), difference -0.143 [-0.150, -0.135]; success rate run 36.2% against dropback 50.0% [difference -0.138, -0.142 to -0.134]; the menu leans run, the record pays pass: against the card
+  2nd & short: menu 3,10,12, runs on the menu 1 of 3; snaps 32583; league run share 62.0%; EPA run +0.010 (n 20210) against +0.050 (n 12373), difference -0.040 [-0.063, -0.019]; success rate run 55.5% against dropback 55.2% [difference +0.003, -0.008 to +0.013]; the menu leans pass, the record pays pass: with the card
+  3rd & 1-2: menu 1,3,4, runs on the menu 3 of 3; snaps 25865; league run share 55.7%; EPA run -0.014 (n 14410) against -0.015 (n 11455), difference +0.002 [-0.032, +0.035]; success rate run 66.5% against dropback 56.7% [difference +0.098, +0.087 to +0.111]; the menu leans run, the record pays neither: no clear difference
+  3rd & 3-6: menu 5,7,8, runs on the menu 0 of 3; snaps 43279; league run share 10.3%; EPA run -0.022 (n 4470) against +0.043 (n 38809), difference -0.065 [-0.107, -0.021]; success rate run 42.1% against dropback 48.0% [difference -0.058, -0.073 to -0.042]; the menu leans pass, the record pays pass: with the card
+  3rd & 7+: menu 6,9,11, runs on the menu 0 of 3; snaps 63330; league run share 7.2%; EPA run -0.192 (n 4569) against +0.006 (n 58761), difference -0.198 [-0.228, -0.167]; success rate run 22.8% against dropback 34.2% [difference -0.114, -0.127 to -0.100]; the menu leans pass, the record pays pass: with the card
+  red zone: menu 3,8,9, runs on the menu 1 of 3; snaps 91875; league run share 44.1%; EPA run +0.006 (n 40473) against +0.065 (n 51402), difference -0.060 [-0.077, -0.042]; success rate run 44.7% against dropback 43.1% [difference +0.016, +0.009 to +0.023]; the menu leans pass, the record pays pass: with the card
+pairings: the route of the play that a call is drawn against, under the coverage the call names and under the other six charted coverages
+  Cloud Force (COVER_2) against Bubble Screen (SCREEN), 2018 to 2022: share of throws 4.4% under the call's coverage against 4.3% under the others [difference +0.002, -0.003 to +0.006]; EPA per throw -0.050 (n 541) against -0.033 (n 3335), difference -0.017 [-0.097, +0.059]: no clear difference
+  Cloud Force (COVER_2) against Bubble Screen (SCREEN), 2023 to 2025: share of throws 5.7% under the call's coverage against 4.4% under the others [difference +0.013, +0.008 to +0.018]; EPA per throw -0.053 (n 620) against -0.043 (n 1801), difference -0.011 [-0.088, +0.066]: no clear difference
+  Cover 3 Buzz (COVER_3) against Mesh (CROSS), 2018 to 2022: share of throws 12.1% under the call's coverage against 12.3% under the others [difference -0.001, -0.006 to +0.003]; EPA per throw +0.258 (n 3544) against +0.206 (n 7531), difference +0.052 [-0.002, +0.105]: no clear difference
+  Cover 3 Buzz (COVER_3) against Mesh (SHALLOW CROSS/DRAG), 2023 to 2025: share of throws 5.7% under the call's coverage against 6.9% under the others [difference -0.012, -0.017 to -0.007]; EPA per throw +0.122 (n 655) against +0.079 (n 2788), difference +0.043 [-0.049, +0.133]: no clear difference
+  2-Man (2_MAN) against Smash (HITCH, CORNER), 2018 to 2022: share of throws 14.4% under the call's coverage against 19.1% under the others [difference -0.047, -0.063 to -0.030]; EPA per throw -0.119 (n 275) against +0.177 (n 16947), difference -0.296 [-0.456, -0.140]: with the card
+  2-Man (2_MAN) against Smash (HITCH/CURL, CORNER), 2023 to 2025: share of throws 16.6% under the call's coverage against 22.0% under the others [difference -0.054, -0.068 to -0.040]; EPA per throw +0.074 (n 536) against +0.164 (n 10680), difference -0.090 [-0.197, +0.012]: no clear difference
+  Cover 1 Robber (COVER_1) against Dagger (IN), 2018 to 2022: share of throws 7.0% under the call's coverage against 6.0% under the others [difference +0.010, +0.006 to +0.013]; EPA per throw +0.141 (n 1683) against +0.245 (n 4011), difference -0.104 [-0.184, -0.021]: with the card
+  Cover 1 Robber (COVER_1) against Dagger (IN/DIG), 2023 to 2025: share of throws 10.1% under the call's coverage against 8.5% under the others [difference +0.016, +0.010 to +0.022]; EPA per throw +0.258 (n 1660) against +0.291 (n 3001), difference -0.033 [-0.116, +0.048]: no clear difference
+  Quarters (COVER_4) against Four Verticals (GO), 2018 to 2022: share of throws 7.7% under the call's coverage against 10.1% under the others [difference -0.024, -0.030 to -0.019]; EPA per throw +0.231 (n 946) against +0.255 (n 7919), difference -0.024 [-0.140, +0.090]: no clear difference
+  Quarters (COVER_4) against Four Verticals (GO), 2023 to 2025: share of throws 6.3% under the call's coverage against 8.3% under the others [difference -0.020, -0.027 to -0.013]; EPA per throw +0.346 (n 325) against +0.248 (n 3851), difference +0.098 [-0.102, +0.303]: no clear difference
+lines: IF lines and menu entries that the record can see, EPA per play
+  06 RB Slip Screen, 'Invite the rush', 2018 to 2025: screens to a back against five or more rushers +0.022 (n 1190), screens to a back against four or fewer -0.016 (n 4099), difference +0.038 [-0.044, +0.120]: no clear difference
+  06 RB Slip Screen, IF rushers hang back, go to Dagger, 2018 to 2025: the dig against four or fewer rushers +0.230 (n 7792), screens to a back against four or fewer -0.016 (n 4099), difference +0.246 [+0.204, +0.290]: with the card
+      the same difference against five or more rushers: +0.232 [+0.140, +0.321]; what the cue adds: +0.014 [-0.085, +0.118]
+  12 Four Verticals, IF defense drops four deep, go to Slant / Flat, 2018 to 2025: slant and flat routes against Cover 4 +0.071 (n 3617), go routes against Cover 4 +0.260 (n 1271), difference -0.190 [-0.296, -0.086]: against the card
+      the same difference against the other six coverages: -0.163 [-0.196, -0.128]; what the cue adds: -0.027 [-0.140, +0.082]
+  09 Smash, IF both safeties stay deep, go to Inside Zone; 2-Man, IF they run at the light box, 2016 to 2025: inside runs on first and ten against six or fewer in the box -0.044 (n 12270), inside runs on first and ten against seven or more -0.089 (n 17374), difference +0.045 [+0.031, +0.057]: with the card
+  menu 2nd & short lists Boot Flood, 2022 to 2026: play action dropbacks on second and short +0.088 (n 1085), other dropbacks on second and short +0.022 (n 2400), difference +0.065 [-0.010, +0.140]: no clear difference
+  menu 2nd & short lists Four Verticals, 2018 to 2025: go routes on second and short +0.303 (n 470), other dropbacks on second and short +0.053 (n 5364), difference +0.249 [+0.131, +0.371]: with the card
+  menu 3rd & 7+ lists RB Slip Screen, 2018 to 2025: screens to a back on third and seven or more -0.142 (n 857), other dropbacks on third and seven or more -0.007 (n 25062), difference -0.135 [-0.221, -0.043]: against the card
+  menu 3rd & 3-6 lists Bubble Screen, 2018 to 2025: screens to a wide receiver on third and three to six +0.057 (n 218), other dropbacks on third and three to six +0.037 (n 17253), difference +0.019 [-0.174, +0.216]: no clear difference
+  first downs on third and seven or more: screens to a back 16.1% (n 857), other dropbacks 29.6% (n 25062)
+fouls: pass plays with a charted rush, FTN 2022 to 2026, nullified plays included: 106330; screens among them: 9238
+  offensive pass interference: 61 on 9238 screens (6.6 per 1,000), 273 on 97092 other pass plays (2.8 per 1,000), ratio 2.3
+  ineligible player downfield: 107 on 9238 screens (11.6 per 1,000), 179 on 97092 other pass plays (1.8 per 1,000), ratio 6.3
+  either foul: 168 on 9238 screens (18.2 per 1,000, one screen in 55), 452 on 97092 other pass plays (4.7 per 1,000, one in 215), ratio 3.9
+context: charted snaps with personnel, 2016 to 2025: 396534; one back and four wide receivers, as on the card: 1.2%; one back, one tight end and three wide receivers: 56.1%; five defensive backs, as on the card: 57.0%
+intervals are 95 percent from 2,000 resamples of whole games; no correction for the number of tests

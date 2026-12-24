@@ -1,0 +1,732 @@
+check	season	game	play	class	input	lean_model	record	description
+P	2021	2021_01_ARI_TEN	559	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(8:30) PENALTY on ARI-81-D.Daniels, False Start, 4 yards, enforced at TEN 1 - No Play.
+P	2021	2021_01_BAL_LV	1099	one yard	3 4 59 5 O	next 3 9 64	next 3 10 65	(12:38) (Shotgun) PENALTY on LV-76-J.Simpson, False Start, 6 yards, enforced at LV 41 - No Play.
+P	2021	2021_01_BAL_LV	2424	one yard	3 12 95 5 O	next 3 14 97	next 3 15 98	(12:00) (Shotgun) PENALTY on LV, Delay of Game, 3 yards, enforced at LV 5 - No Play.
+P	2021	2021_01_BAL_LV	4563	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(6:23) PENALTY on LV-70-A.Leatherwood, False Start, 4 yards, enforced at BAL 1 - No Play.
+P	2021	2021_01_GB_NO	1364	one yard	4 3 3 5 D	next 4 2 2	next 4 1 1	(1:14) (Pass formation) PENALTY on GB-94-D.Lowry, Neutral Zone Infraction, 2 yards, enforced at GB 3 - No Play.
+D	2021	2021_01_GB_NO	2471	one yard	4 1 78 0	opp 1 10 22	opp 1 10 21	(1:42) 12-Aa.Rodgers pass incomplete short right to 17-D.Adams (23-M.Lattimore).
+D	2021	2021_01_PIT_BUF	2612	one yard	4 8 35 0	opp 1 10 65	opp 1 10 64	(5:54) (Shotgun) 17-J.Allen pass incomplete deep middle to 13-G.Davis (20-C.Sutton).
+P	2021	2021_01_PIT_BUF	3733	one yard	1 10 43 5 O	next 1 15 48	next 1 16 49	(4:00) (Shotgun) PENALTY on PIT-19-J.Smith-Schuster, False Start, 6 yards, enforced at BUF 43 - No Play.
+D	2021	2021_02_ATL_TB	869	one yard	4 1 55 0	opp 1 10 45	opp 1 10 46	(1:12) (No Huddle) 2-M.Ryan up the middle to ATL 45 for no gain (50-V.Vea).
+D	2021	2021_02_ATL_TB	3828	one yard	4 1 56 0	opp 1 10 44	opp 1 10 43	(5:43) (Shotgun) 2-M.Ryan pass incomplete short middle to 8-K.Pitts [45-D.White].
+D	2021	2021_02_CIN_CHI	1274	one yard	4 2 44 0	opp 1 10 56	opp 1 10 55	(8:26) (Shotgun) 9-J.Burrow pass incomplete short right to 85-T.Higgins (22-K.Vildor).
+P	2021	2021_02_LA_IND	2220	one yard	3 1 8 5 D	next 1 4 4	next 1 3 3	(5:20) (No Huddle) PENALTY on LA-69-S.Joseph, Neutral Zone Infraction, 5 yards, enforced at LA 8 - No Play.
+P	2021	2021_02_NE_NYJ	639	first-down edge	2 5 39 5 D	next 1 10 34	next 2 1 35	(2:42) 10-M.Jones pass incomplete deep middle to 84-K.Bourne (26-B.Echols). PENALTY on NYJ-51-T.Ward, Defensive Offside, 4 yards, enforced at NYJ 39 - No Play.
+D	2021	2021_02_NE_NYJ	2979	one yard	4 2 47 0	opp 1 10 53	opp 1 10 52	(12:46) (Shotgun) 2-Z.Wilson pass incomplete short right to 10-B.Berrios (31-J.Jones).
+D	2021	2021_02_NE_NYJ	3568	one yard	4 2 74 0	opp 1 10 26	opp 1 10 25	(4:39) (Shotgun) 2-Z.Wilson pass incomplete deep left to 10-B.Berrios.
+P	2021	2021_02_NO_CAR	1414	one yard	2 3 29 5 D	next 1 10 24	next 1 10 25	(3:51) PENALTY on NO-98-P.Turner, Neutral Zone Infraction, 4 yards, enforced at NO 29 - No Play.
+D	2021	2021_02_TEN_SEA	3540	one yard	4 2 29 0	opp 1 10 71	opp 1 10 70	(5:52) (No Huddle, Shotgun) 17-R.Tannehill pass incomplete short right to 89-T.Hudson [51-K.Hyder].
+P	2021	2021_02_TEN_SEA	3644	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(4:24) (Run formation) PENALTY on SEA-68-D.Lewis, False Start, 4 yards, enforced at SEA 39 - No Play.
+P	2021	2021_03_BAL_DET	1867	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(1:57) (Shotgun) PENALTY on DET-58-P.Sewell, False Start, 4 yards, enforced at DET 34 - No Play.
+P	2021	2021_03_CHI_CLE	1513	one yard	3 1 57 5 O	next 3 6 62	next 3 5 61	(3:48) PENALTY on CHI-74-G.Ifedi, False Start, 4 yards, enforced at CHI 43 - No Play.
+D	2021	2021_03_GB_SF	1174	one yard	4 1 3 0	opp 1 10 97	opp 1 10 96	(10:25) (Shotgun) 12-Aa.Rodgers pass incomplete short left to 18-R.Cobb [97-N.Bosa].
+P	2021	2021_03_MIA_LV	5100	one yard	2 7 7 5 D	next 2 4 4	next 2 3 3	(:03) (Field Goal formation) PENALTY on MIA-27-J.Coleman, Neutral Zone Infraction, 4 yards, enforced at MIA 7 - No Play.
+D	2021	2021_03_NYJ_DEN	2714	one yard	4 1 25 0	opp 1 10 75	opp 1 10 74	(14:18) (Shotgun) 2-Z.Wilson pass incomplete short right to 25-T.Johnson.
+P	2021	2021_03_NYJ_DEN	3497	one yard	3 2 10 5 O	next 3 7 15	next 3 8 16	(1:51) PENALTY on DEN-5-T.Bridgewater, False Start, 6 yards, enforced at NYJ 10 - No Play.
+P	2021	2021_03_TB_LA	1665	one yard	2 8 60 5 D	next 2 3 55	next 2 2 54	(2:19) (Shotgun) 9-M.Stafford pass incomplete deep left to 1-D.Jackson. PENALTY on TB-54-L.David, Defensive Offside, 6 yards, enforced at LA 40 - No Play.
+D	2021	2021_04_CLE_MIN	779	one yard	4 4 6 -11	opp 1 10 83	opp 1 10 82	(14:54) (Shotgun) 6-B.Mayfield sacked at MIN 17 for -11 yards (97-E.Griffen).
+P	2021	2021_04_DET_CHI	1275	one yard	1 10 95 5 O	next 1 12 97	next 1 13 98	(9:35) PENALTY on CHI-68-J.Daniels, False Start, 3 yards, enforced at CHI 5 - No Play.
+P	2021	2021_04_HOU_BUF	2766	first-down edge	3 5 28 5 D	next 1 10 23	next 3 1 24	(2:07) (Shotgun) PENALTY on HOU-54-J.Martin, Neutral Zone Infraction, 4 yards, enforced at HOU 28 - No Play.
+P	2021	2021_04_KC_PHI	330	one yard	3 1 68 5 D	next 1 10 63	next 1 10 62	(10:25) PENALTY on PHI-94-J.Sweat, Encroachment, 6 yards, enforced at KC 32 - No Play.
+P	2021	2021_04_TEN_NYJ	362	first-down edge	3 5 25 5 D	next 1 10 20	next 3 1 21	(9:18) (No Huddle, Shotgun) 17-R.Tannehill pass incomplete deep right to 15-N.Westbrook-Ikhine. PENALTY on NYJ-47-B.Huff, Defensive Offside, 4 yards, enforced at NYJ 25 - No Play.
+D	2021	2021_04_TEN_NYJ	3629	one yard	4 4 20 0	opp 1 10 80	opp 1 10 79	(3:46) (Shotgun) 17-R.Tannehill pass incomplete short right to 15-N.Westbrook-Ikhine (35-S.Neasman) [37-B.Hall].
+P	2021	2021_05_BUF_KC	256	first-down edge	3 5 42 5 D	next 1 10 37	next 3 1 38	(12:12) (Shotgun) 15-P.Mahomes pass incomplete deep right to 87-T.Kelce. PENALTY on BUF-57-A.Epenesa, Defensive Offside, 4 yards, enforced at BUF 42 - No Play.
+P	2021	2021_05_CHI_LV	2886	first-down edge	3 5 47 5 D	next 1 10 42	next 3 1 43	(:04) PENALTY on CHI-4-E.Jackson, Neutral Zone Infraction, 4 yards, enforced at CHI 47 - No Play.
+P	2021	2021_05_IND_BAL	2393	one yard	3 3 12 5 O	next 3 8 17	next 3 9 18	(7:32) (Shotgun) PENALTY on BAL-65-P.Mekari, False Start, 6 yards, enforced at IND 12 - No Play.
+P	2021	2021_05_MIA_TB	3498	one yard	2 1 13 5 O	next 2 6 18	next 2 5 17	(9:23) PENALTY on TB-76-D.Smith, False Start, 4 yards, enforced at MIA 13 - No Play.
+D	2021	2021_06_CIN_DET	1210	one yard	4 4 38 0	opp 1 10 62	opp 1 10 61	(10:49) (Shotgun) 16-J.Goff pass incomplete short left. Penalty on DET-58-P.Sewell, Offensive Holding, declined.
+P	2021	2021_06_CIN_DET	2400	one yard	4 1 60 5 O	next 4 6 65	next 4 5 64	(9:36) (Shotgun) PENALTY on DET-73-J.Jackson, False Start, 4 yards, enforced at DET 40 - No Play.
+P	2021	2021_06_CIN_DET	4169	one yard	1 10 34 5 O	next 1 15 39	next 1 16 40	(1:07) (Run formation) PENALTY on CIN, Delay of Game, 6 yards, enforced at DET 34 - No Play.
+D	2021	2021_06_LAC_BAL	2392	one yard	4 1 81 0	opp 1 10 19	opp 1 10 18	(5:58) (Shotgun) 10-J.Herbert pass incomplete short left to 5-J.Palmer [49-C.Board].
+D	2021	2021_06_LAC_BAL	3564	one yard	4 13 28 0	opp 1 10 72	opp 1 10 71	(2:12) (Shotgun) 10-J.Herbert pass incomplete short right to 15-J.Guyton.
+P	2021	2021_06_LV_DEN	3539	one yard	3 1 66 5 O	next 3 6 71	next 3 5 70	(10:08) PENALTY on LV-70-A.Leatherwood, False Start, 4 yards, enforced at LV 34 - No Play.
+P	2021	2021_07_KC_TEN	237	first-down edge	3 5 12 5 D	next 1 7 7	next 3 1 8	(11:40) (Shotgun) PENALTY on KC-55-F.Clark, Neutral Zone Infraction, 4 yards, enforced at KC 12 - No Play.
+D	2021	2021_07_WAS_GB	1290	one yard	4 3 27 0	opp 1 10 73	opp 1 10 72	(3:03) (Shotgun) 4-T.Heinicke pass incomplete short left to 17-T.McLaurin (21-E.Stokes).
+D	2021	2021_07_WAS_GB	2657	one yard	4 2 3 0	opp 1 10 97	opp 1 10 96	(1:08) (Shotgun) 4-T.Heinicke pass incomplete short middle to 83-R.Seals-Jones (31-A.Amos). Yard marker changed due to change of possession
+P	2021	2021_08_CIN_NYJ	1797	one yard	2 7 7 5 D	next 2 4 4	next 2 3 3	(2:00) (Shotgun) PENALTY on NYJ-95-Q.Williams, Encroachment, 4 yards, enforced at NYJ 7 - No Play.
+P	2021	2021_08_GB_ARI	3647	one yard	3 1 1 5 O	next 3 6 6	next 3 5 5	(3:39) PENALTY on GB, Delay of Game, 4 yards, enforced at ARI 1 - No Play.
+D	2021	2021_08_JAX_SEA	1381	one yard	4 6 39 0	opp 1 10 61	opp 1 10 60	(6:13) (Shotgun) 16-T.Lawrence pass incomplete short right to 39-J.Agnew [52-D.Taylor]. SEA-52-D.Taylor was injured during the play.
+D	2021	2021_08_LA_HOU	786	one yard	4 1 3 0	opp 1 10 97	opp 1 10 96	(:27) (Shotgun) 9-M.Stafford pass incomplete short right to 27-D.Henderson.
+D	2021	2021_08_NE_LAC	1273	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(8:39) (Shotgun) 10-M.Jones pass incomplete short left to 16-J.Meyers.
+D	2021	2021_08_PHI_DET	2455	one yard	4 11 42 0	opp 1 10 58	opp 1 10 57	(6:07) (Shotgun) 16-J.Goff pass incomplete short right to 11-K.Raymond.
+D	2021	2021_09_ARI_SF	4033	one yard	4 4 26 3	opp 1 10 77	opp 1 10 76	(1:17) (Shotgun) 6-J.Conner up the middle to SF 23 for 3 yards (54-F.Warner; 95-K.Street).
+P	2021	2021_09_BUF_JAX	2542	one yard	2 1 30 5 O	next 2 6 35	next 2 5 34	(8:05) PENALTY on JAX-68-A.Norwell, False Start, 4 yards, enforced at BUF 30 - No Play.
+P	2021	2021_09_CHI_PIT	1703	one yard	4 1 55 5 D	next 1 10 50	next 1 10 49	(2:57) (Run formation) PENALTY on PIT-97-C.Heyward, Encroachment, 6 yards, enforced at CHI 45 - No Play.
+P	2021	2021_09_CLE_CIN	309	one yard	3 7 7 5 D	next 3 4 4	next 3 3 3	(9:25) (Shotgun) 9-J.Burrow sacked at CLE 15 for -8 yards (95-M.Garrett). PENALTY on CLE-58-M.McDowell, Defensive Offside, 4 yards, enforced at CLE 7 - No Play.
+D	2021	2021_09_CLE_CIN	3398	one yard	4 14 69 0	opp 1 10 31	opp 1 10 30	(7:08) (Shotgun) 9-J.Burrow pass incomplete deep left to 85-T.Higgins (20-G.Newsome, 22-G.Delpit).
+D	2021	2021_09_TEN_LA	3549	one yard	4 1 40 0	opp 1 10 60	opp 1 10 59	(6:44) 9-M.Stafford pass incomplete short left to 12-V.Jefferson [48-B.Dupree].
+P	2021	2021_10_BUF_NYJ	1228	one yard	4 1 45 5 O	next 4 6 50	next 4 5 49	(11:09) (Run formation) PENALTY on NYJ, Delay of Game, 4 yards, enforced at BUF 45 - No Play.
+P	2021	2021_10_KC_LV	333	one yard	4 1 47 5 O	next 4 6 52	next 4 5 51	(8:47) (Run formation) PENALTY on LV-70-A.Leatherwood, False Start, 4 yards, enforced at KC 47 - No Play.
+P	2021	2021_10_KC_LV	1472	one yard	3 5 7 5 D	next 3 2 4	next 3 1 3	(2:32) (Shotgun) PENALTY on LV-92-S.Thomas, Encroachment, 4 yards, enforced at LV 7 - No Play.
+P	2021	2021_10_KC_LV	2467	one yard	3 9 9 5 D	next 3 5 5	next 3 4 4	(7:52) (Shotgun) PENALTY on LV-98-M.Crosby, Neutral Zone Infraction, 5 yards, enforced at LV 9 - No Play.
+D	2021	2021_10_LA_SF	1703	one yard	4 8 17 2	opp 1 10 85	opp 1 10 84	(:18) (Field Goal formation) 6-J.Hekker pass short right to 86-K.Blanton to SF 15 for 2 yards (93-D.Jones) [29-T.Hufanga]. Caught at SF 21. 6-YAC
+D	2021	2021_10_LA_SF	3901	one yard	4 6 29 5	opp 1 10 76	opp 1 10 75	(:30) 25-E.Mitchell left tackle to LA 24 for 5 yards (50-E.Jones).
+P	2021	2021_10_MIN_LAC	1342	first-down edge	2 5 9 5 D	next 2 1 5	next 1 4 4	(7:57) 33-D.Cook left guard to LAC 8 for 1 yard (9-K.Murray). PENALTY on LAC-97-J.Bosa, Defensive Offside, 5 yards, enforced at LAC 9 - No Play.
+D	2021	2021_10_SEA_GB	1648	one yard	4 2 34 0	opp 1 10 66	opp 1 10 65	(1:07) (Shotgun) 12-A.Rodgers pass incomplete short right to 13-A.Lazard (22-T.Brown). Yard marker changed due to change in possession
+P	2021	2021_10_SEA_GB	3415	first-down edge	2 5 10 5 D	next 1 5 5	next 2 1 6	(3:42) 12-A.Rodgers pass incomplete short left to 17-D.Adams. PENALTY on SEA-98-A.Robinson, Defensive Offside, 4 yards, enforced at SEA 10 - No Play.
+P	2021	2021_11_MIA_NYJ	4057	one yard	4 1 2 5 O	next 4 6 7	next 4 5 6	(2:00) (Run formation) PENALTY on MIA, Delay of Game, 4 yards, enforced at NYJ 2 - No Play.
+D	2021	2021_11_NYG_TB	2454	one yard	4 1 25 0	opp 1 10 75	opp 1 10 74	(12:27) 74-M.Peart reported in as eligible. 8-D.Jones pass incomplete short right to 15-C.Johnson.
+P	2021	2021_11_PIT_LAC	1822	one yard	2 1 47 5 D	next 1 10 42	next 1 10 41	(:39) (Shotgun) 10-J.Herbert sacked at LAC 47 for -6 yards (41-R.Spillane). PENALTY on PIT-97-C.Heyward, Defensive Offside, 6 yards, enforced at PIT 47 - No Play.
+P	2021	2021_11_WAS_CAR	1619	one yard	4 1 39 5 O	next 4 6 44	next 4 5 43	(1:19) (Run formation) PENALTY on WAS-71-W.Schweitzer, False Start, 4 yards, enforced at CAR 39 - No Play.
+P	2021	2021_12_ATL_JAX	3721	one yard	4 3 46 5 O	next 4 8 51	next 4 9 52	(2:29) (Punt formation) PENALTY on ATL, Delay of Game, 6 yards, enforced at JAX 46 - No Play.
+D	2021	2021_12_MIN_SF	3483	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(9:09) 8-K.Cousins pass incomplete short middle to 18-J.Jefferson [56-S.Ebukam].
+D	2021	2021_12_NYJ_HOU	3592	one yard	4 2 61 0	opp 1 10 39	opp 1 10 38	(2:10) (Shotgun) 5-T.Taylor pass incomplete short right to 12-N.Collins (37-B.Hall).
+D	2021	2021_12_PHI_NYG	1895	one yard	4 2 40 0	opp 1 10 60	opp 1 10 59	(12:51) (Shotgun) 1-J.Hurts pass incomplete short left to 18-J.Reagor (33-A.Robinson).
+D	2021	2021_12_PHI_NYG	3666	one yard	4 10 27 0	opp 1 10 73	opp 1 10 72	(:25) (Shotgun) 1-J.Hurts pass incomplete deep middle to 18-J.Reagor.
+D	2021	2021_12_SEA_WAS	3666	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(2:25) (Shotgun) 4-T.Heinicke pass short middle to 82-L.Thomas for 3 yards, TOUCHDOWN. The Replay Official reviewed the pass completion ruling, and the play was REVERSED. (Shotgun) 4-T.Heinicke pass incomplete short middle to 82-L.Thomas (33-J.Adams).
+D	2021	2021_13_IND_HOU	2687	one yard	4 6 40 0	opp 1 10 60	opp 1 10 59	(14:19) (Shotgun) 10-D.Mills pass incomplete short left to 12-N.Collins.
+D	2021	2021_13_JAX_LA	2565	one yard	4 1 37 0	opp 1 10 63	opp 1 10 62	(8:39) (Shotgun) 16-T.Lawrence pass incomplete short right to 80-J.O'Shaughnessy (5-J.Ramsey).
+D	2021	2021_13_NE_BUF	3244	one yard	4 14 18 0	opp 1 10 82	opp 1 10 81	(2:00) (Shotgun) 17-J.Allen pass incomplete deep middle to 13-G.Davis (41-M.Bryant).
+D	2021	2021_14_DET_DEN	2985	one yard	4 4 4 0	opp 1 10 96	opp 1 10 95	(13:17) (Shotgun) 16-J.Goff pass incomplete short left to 84-S.Zylstra (22-K.Jackson) [55-B.Chubb].
+P	2021	2021_14_NYG_LAC	1529	one yard	4 1 5 5 O	next 4 6 10	next 4 5 9	(4:19) (Run formation) PENALTY on LAC-71-M.Feiler, False Start, 4 yards, enforced at NYG 5 - No Play.
+D	2021	2021_14_NYG_LAC	2524	one yard	4 9 62 0	opp 1 10 38	opp 1 10 37	(8:05) (Punt formation) 9-R.Dixon pass incomplete short right to 31-K.Crossen.
+D	2021	2021_15_ATL_SF	252	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(12:32) (Shotgun) 2-M.Ryan pass incomplete short right to 8-K.Pitts [91-A.Armstead].
+D	2021	2021_15_ATL_SF	3082	one yard	4 1 8 0	opp 1 10 92	opp 1 10 91	(10:42) 84-C.Patterson left end to SF 8 for no gain (1-J.Ward).
+D	2021	2021_15_ATL_SF	3447	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(5:12) (Shotgun) 2-M.Ryan pass incomplete short middle to 13-C.Blake.
+D	2021	2021_15_CAR_BUF	3331	one yard	4 5 10 0	opp 1 10 90	opp 1 10 89	(15:00) (Shotgun) 1-C.Newton pass incomplete short right to 2-Dj.Moore (55-J.Hughes). Pass batted at line.
+P	2021	2021_15_DAL_NYG	3356	one yard	4 1 72 5 O	next 4 6 77	next 4 5 76	(8:41) (Shotgun) PENALTY on NYG-74-M.Peart, False Start, 4 yards, enforced at NYG 28 - No Play.
+D	2021	2021_15_KC_LAC	2853	one yard	4 1 2 0	opp 1 10 98	opp 1 10 99	(1:50) (Shotgun) 15-P.Mahomes pass incomplete short left to 17-M.Hardman.
+P	2021	2021_15_MIN_CHI	1602	one yard	3 1 25 5 O	next 3 6 30	next 3 5 29	(3:23) PENALTY on CHI-76-T.Jenkins, False Start, 4 yards, enforced at MIN 25 - No Play.
+D	2021	2021_15_MIN_CHI	4052	one yard	4 4 14 0	opp 1 10 86	opp 1 10 85	(4:19) (Shotgun) 1-J.Fields pass incomplete short right to 10-D.Byrd [90-S.Richardson].
+D	2021	2021_15_NO_TB	2609	one yard	4 1 36 0	opp 1 10 64	opp 1 10 63	(5:59) (Shotgun) 12-T.Brady pass incomplete deep right to 87-R.Gronkowski.
+P	2021	2021_15_NYJ_MIA	1569	one yard	2 5 18 5 O	next 2 10 23	next 2 9 22	(3:53) (No Huddle, Shotgun) PENALTY on MIA-77-J.Davis, False Start, 4 yards, enforced at NYJ 18 - No Play.
+D	2021	2021_15_NYJ_MIA	3932	one yard	4 10 63 9	opp 1 10 46	opp 1 10 45	(1:16) (Shotgun) 2-Z.Wilson pass short left to 88-K.Cole to NYJ 46 for 9 yards (24-By.Jones).
+P	2021	2021_15_SEA_LA	3237	one yard	3 1 45 5 O	next 3 6 50	next 3 5 49	(4:12) PENALTY on SEA-20-R.Penny, False Start, 4 yards, enforced at LA 45 - No Play.
+P	2021	2021_16_CHI_SEA	3980	one yard	4 1 64 5 O	next 4 6 69	next 4 5 68	(:31) (Shotgun) PENALTY on SEA-81-G.Everett, False Start, 4 yards, enforced at SEA 36 - No Play.
+P	2021	2021_16_IND_ARI	1155	one yard	4 1 29 5 O	next 4 6 34	next 4 5 33	(10:37) (No Huddle) PENALTY on ARI-79-J.Jones, False Start, 4 yards, enforced at IND 29 - No Play.
+D	2021	2021_16_IND_ARI	1178	one yard	4 5 33 0	opp 1 10 67	opp 1 10 66	(10:14) (Shotgun) 1-K.Murray pass deep left to 86-Z.Ertz ran ob at IND 17 for 16 yards. Indianapolis challenged the pass completion ruling, and the play was REVERSED. (Shotgun) 1-K.Murray pass incomplete deep left to 86-Z.Ertz.
+D	2021	2021_16_IND_ARI	3592	one yard	4 6 57 0	opp 1 10 43	opp 1 10 42	(5:25) (Shotgun) 1-K.Murray pass incomplete deep middle to 18-A.Green.
+P	2021	2021_16_NYG_PHI	483	first-down edge	3 5 54 5 D	next 1 10 49	next 3 1 50	(9:35) (Shotgun) PENALTY on PHI-91-F.Cox, Neutral Zone Infraction, 4 yards, enforced at NYG 46 - No Play.
+D	2021	2021_16_SF_TEN	2497	one yard	4 6 40 0	opp 1 10 60	opp 1 10 59	(1:57) (Shotgun) 10-J.Garoppolo pass incomplete short right to 11-B.Aiyuk.
+P	2021	2021_16_TB_CAR	369	one yard	2 8 9 5 D	next 2 4 5	next 2 3 4	(8:20) (Shotgun) PENALTY on TB-58-S.Barrett, Neutral Zone Infraction, 5 yards, enforced at TB 9 - No Play.
+D	2021	2021_16_TB_CAR	3186	one yard	4 11 24 0	opp 1 10 76	opp 1 10 75	(11:56) (Shotgun) 14-S.Darnold pass incomplete short right to 2-Dj.Moore.
+P	2021	2021_17_ARI_DAL	2290	first-down edge	3 5 43 5 D	next 1 10 38	next 3 1 39	(:17) (Shotgun) PENALTY on DAL-90-D.Lawrence, Defensive Offside, 4 yards, enforced at DAL 43 - No Play.
+D	2021	2021_17_DEN_LAC	1500	one yard	4 2 2 1	opp 1 10 99	opp 1 10 98	(5:25) (Shotgun) 9-K.Hinton pass short right to 3-D.Lock to LAC 1 for 1 yard (25-C.Harris; 97-J.Bosa) [24-N.Adderley].
+D	2021	2021_17_DEN_LAC	3226	one yard	4 3 47 0	opp 1 10 53	opp 1 10 52	(11:26) (Shotgun) 3-D.Lock pass incomplete short right to 87-N.Fant.
+D	2021	2021_17_NYG_CHI	3567	one yard	4 10 44 0	opp 1 10 56	opp 1 10 55	(7:26) (Shotgun) 2-M.Glennon pass incomplete deep middle to 80-K.Rudolph.
+P	2021	2021_17_TB_NYJ	742	one yard	1 10 39 5 O	next 1 15 44	next 1 14 43	(2:57) (Shotgun) PENALTY on NYJ-72-L.Duvernay-Tardif, False Start, 4 yards, enforced at TB 39 - No Play.
+D	2021	2021_18_CAR_TB	1351	one yard	4 1 2 0	opp 1 10 98	opp 1 10 99	(4:58) 14-S.Darnold up the middle to TB 2 for no gain (96-S.McLendon). Carolina challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #3.)
+D	2021	2021_18_CAR_TB	3548	one yard	4 7 72 6	opp 1 10 34	opp 1 10 33	(4:23) (Shotgun) 14-S.Darnold pass short middle to 11-R.Anderson to CAR 34 for 6 yards (52-K.Britt).
+D	2021	2021_18_GB_DET	949	one yard	4 4 43 1	opp 1 10 58	opp 1 10 57	(12:50) (Shotgun) 12-A.Rodgers pass short right to 81-J.Deguara to DET 42 for 1 yard (21-T.Walker).
+P	2021	2021_18_NE_MIA	1833	one yard	4 1 50 5 O	next 4 6 55	next 4 5 54	(1:08) (Run formation) PENALTY on NE-10-M.Jones, False Start, 4 yards, enforced at 50 - No Play.
+P	2021	2021_18_NE_MIA	2578	first-down edge	2 5 33 5 D	next 1 10 28	next 2 1 29	(6:03) (No Huddle, Shotgun) 1-T.Tagovailoa pass incomplete short middle to 81-D.Smythe (58-J.Collins). PENALTY on NE-91-D.Wise, Defensive Offside, 4 yards, enforced at NE 33 - No Play.
+D	2021	2021_18_NYJ_BUF	1003	one yard	4 4 29 0	opp 1 10 71	opp 1 10 70	(13:30) (Shotgun) 17-J.Allen pass incomplete short right to 13-G.Davis.
+P	2021	2021_18_WAS_NYG	480	one yard	4 1 47 5 D	next 1 10 42	next 1 10 41	(5:02) (Run formation) PENALTY on WAS-98-M.Ioannidis, Neutral Zone Infraction, 6 yards, enforced at WAS 47 - No Play.
+P	2021	2021_19_LV_CIN	225	one yard	2 1 26 5 O	next 2 6 31	next 2 5 30	(10:39) PENALTY on LV-83-D.Waller, False Start, 4 yards, enforced at CIN 26 - No Play.
+P	2021	2021_19_SF_DAL	4372	one yard	4 1 38 5 O	next 4 6 43	next 4 5 42	(:40) (Run formation) PENALTY on SF-71-T.Williams, False Start, 4 yards, enforced at DAL 38 - No Play.
+D	2021	2021_20_SF_GB	3010	one yard	4 1 19 -1	opp 1 10 80	opp 1 10 79	(6:14) 71-T.Williams reported in as eligible. 25-E.Mitchell up the middle to GB 20 for -1 yards (52-R.Gary, 59-D.Campbell).
+P	2021	2021_21_CIN_KC	2154	one yard	2 8 37 5 O	next 2 13 42	next 2 14 43	(11:13) (Shotgun) PENALTY on CIN, Delay of Game, 6 yards, enforced at KC 37 - No Play.
+D	2021	2021_21_SF_LA	2311	one yard	4 1 43 0	opp 1 10 57	opp 1 10 58	(8:03) 9-M.Stafford up the middle to SF 43 for no gain (93-D.Jones; 54-F.Warner). Los Angeles Rams challenged the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands. (Timeout #1.)
+D	2021	2021_22_LA_CIN	263	one yard	4 1 49 0	opp 1 10 51	opp 1 10 50	(10:00) (Shotgun) 9-J.Burrow pass incomplete short right to 1-J.Chase (50-E.Jones).
+D	2022	2022_01_BAL_NYJ	3647	one yard	4 6 6 0	opp 1 10 94	opp 1 10 93	(4:22) (Shotgun) 19-J.Flacco pass incomplete short left to 32-Mi.Carter.
+P	2022	2022_01_JAX_WAS	816	one yard	3 11 61 5 D	next 3 6 56	next 3 5 55	(2:04) (Shotgun) PENALTY on JAX-44-T.Walker, Neutral Zone Infraction, 6 yards, enforced at WAS 39 - No Play.
+D	2022	2022_01_PHI_DET	558	one yard	4 5 40 0	opp 1 10 60	opp 1 10 59	(7:13) (Shotgun) 1-J.Hurts pass incomplete short right to 11-A.Brown (24-A.Oruwariye).
+D	2022	2022_01_SF_CHI	3921	one yard	4 8 54 0	opp 1 10 46	opp 1 10 45	(3:43) (Shotgun) 5-T.Lance pass incomplete short right to 44-K.Juszczyk.
+D	2022	2022_01_SF_CHI	4166	one yard	4 9 79 0	opp 1 10 21	opp 1 10 20	(1:36) (No Huddle, Shotgun) 5-T.Lance pass incomplete deep middle to 11-B.Aiyuk.
+D	2022	2022_01_TB_DAL	3971	one yard	4 12 59 10	opp 1 10 51	opp 1 10 50	(:56) (No Huddle, Shotgun) 10-C.Rush pass short middle to 20-T.Pollard to TB 49 for 10 yards (45-D.White) [50-V.Vea].
+P	2022	2022_02_HOU_DEN	1189	first-down edge	3 5 70 5 D	next 1 10 65	next 3 1 66	(1:39) (Shotgun) 3-R.Wilson sacked at DEN 26 for -4 yards (93-K.Hinish). PENALTY on HOU-45-O.Okoronkwo, Defensive Offside, 4 yards, enforced at DEN 30 - No Play.
+D	2022	2022_02_HOU_DEN	3987	one yard	4 15 37 0	opp 1 10 63	opp 1 10 62	(1:27) (Shotgun) 10-D.Mills pass incomplete short right to 12-N.Collins.
+D	2022	2022_02_IND_JAX	3082	one yard	4 7 8 0	opp 1 10 92	opp 1 10 91	(6:23) (Shotgun) 2-M.Ryan pass incomplete short right to 10-D.Patmon (2-R.Jenkins) [23-F.Oluokun].
+P	2022	2022_02_TB_NO	1151	one yard	3 8 48 5 O	next 3 13 53	next 3 12 52	(9:23) (Shotgun) PENALTY on TB-78-T.Wirfs, False Start, 4 yards, enforced at NO 48 - No Play.
+P	2022	2022_03_DAL_NYG	3027	one yard	3 1 80 5 D	next 1 10 75	next 1 10 74	(13:30) 10-C.Rush right guard to DAL 22 for 2 yards (96-H.Mondeaux). PENALTY on NYG-98-D.Davidson, Defensive Offside, 6 yards, enforced at DAL 20 - No Play.
+D	2022	2022_03_JAX_LAC	191	one yard	4 5 39 0	opp 1 10 61	opp 1 10 60	(12:13) (Shotgun) 16-T.Lawrence pass incomplete short left to 11-M.Jones [56-M.Fox].
+P	2022	2022_03_LV_TEN	1013	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(10:14) PENALTY on LV-72-J.Eluemunor, False Start, 4 yards, enforced at TEN 1 - No Play.
+D	2022	2022_03_PHI_WAS	1422	one yard	4 1 8 0	opp 1 10 92	opp 1 10 91	(7:11) 3-Z.Pascal right end to WAS 8 for no gain (58-S.Toney; 55-C.Holcomb).
+D	2022	2022_03_PHI_WAS	3604	one yard	4 22 26 -5	opp 1 10 69	opp 1 10 68	(9:01) (Shotgun) 11-C.Wentz sacked at PHI 31 for -5 yards (94-J.Sweat).
+D	2022	2022_03_PIT_CLE	1823	one yard	4 2 31 0	opp 1 10 69	opp 1 10 68	(:34) (Shotgun) 7-J.Brissett pass short middle to 2-A.Cooper to PIT 28 for 3 yards (55-D.Bush). The Replay Official reviewed the pass completion ruling, and the play was REVERSED. (Shotgun) 7-J.Brissett pass incomplete short middle to 2-A.Cooper.
+P	2022	2022_04_MIN_NO	229	one yard	3 1 33 5 D	next 1 10 28	next 1 10 27	(11:17) 8-K.Cousins up the middle to NO 33 for no gain (96-C.Granderson). PENALTY on NO-99-S.Tuttle, Defensive Offside, 6 yards, enforced at NO 33 - No Play.
+P	2022	2022_05_CIN_BAL	3232	one yard	4 1 3 5 O	next 4 6 8	next 4 5 7	(9:46) (Shotgun) PENALTY on BAL, Delay of Game, 4 yards, enforced at CIN 3 - No Play.
+P	2022	2022_05_DET_NE	632	one yard	2 8 29 5 O	next 2 13 34	next 2 14 35	(2:23) (Shotgun) PENALTY on NE-84-K.Bourne, False Start, 6 yards, enforced at DET 29 - No Play.
+D	2022	2022_05_DET_NE	2793	one yard	4 5 5 0	opp 1 10 95	opp 1 10 94	(13:17) (Shotgun) 16-J.Goff pass incomplete short right to 14-A.St. Brown (27-M.Bryant).
+P	2022	2022_05_IND_DEN	4152	first-down edge	2 5 38 5 D	next 1 10 33	next 2 1 34	(:51) (No Huddle, Shotgun) 2-M.Ryan pass short left to 83-K.Granson ran ob at DEN 34 for 4 yards. PENALTY on DEN-90-J.Kongbo, Defensive Offside, 4 yards, enforced at DEN 38 - No Play.
+D	2022	2022_05_LAC_CLE	3994	one yard	4 1 54 0	opp 1 10 46	opp 1 10 45	(1:14) (Shotgun) 10-J.Herbert pass incomplete short right to 81-M.Williams (23-M.Emerson).
+D	2022	2022_05_LV_KC	4126	one yard	4 1 54 0	opp 1 10 46	opp 1 10 45	(:47) 4-D.Carr pass incomplete deep middle to 17-D.Adams [32-N.Bolton].
+D	2022	2022_05_MIA_NYJ	2588	one yard	4 1 44 0	opp 1 10 56	opp 1 10 55	(5:30) (Shotgun) 2-Z.Wilson pass incomplete deep left to 84-C.Davis.
+D	2022	2022_05_MIA_NYJ	3871	one yard	4 7 14 0	opp 1 10 86	opp 1 10 85	(1:06) (Shotgun) 19-S.Thompson pass incomplete short right to 3-M.Gaskin (30-M.Carter). Penalty on MIA, Illegal Formation, declined.
+D	2022	2022_05_NYG_GB	3667	one yard	4 1 6 0	opp 1 10 94	opp 1 10 93	(1:05) (Shotgun) 12-A.Rodgers pass incomplete short right to 13-A.Lazard (29-X.McKinney).
+P	2022	2022_05_SF_CAR	3325	one yard	3 14 79 5 D	next 3 9 74	next 3 10 75	(11:02) (Shotgun) PENALTY on SF-94-C.Omenihu, Neutral Zone Infraction, 4 yards, enforced at CAR 21 - No Play.
+D	2022	2022_05_TEN_WAS	2243	one yard	4 4 40 0	opp 1 10 60	opp 1 10 59	(9:32) (Shotgun) 11-C.Wentz pass incomplete short middle to 10-C.Samuel (99-R.Weaver).
+P	2022	2022_06_ARI_SEA	1913	one yard	1 10 11 5 O	next 1 15 16	next 1 14 15	(:14) (Shotgun) PENALTY on SEA-60-P.Haynes, False Start, 4 yards, enforced at ARI 11 - No Play.
+D	2022	2022_06_ARI_SEA	2322	one yard	4 2 27 0	opp 1 10 73	opp 1 10 72	(9:19) (Shotgun) 1-K.Murray pass incomplete deep right to 18-A.Green.
+P	2022	2022_06_DEN_LAC	2751	first-down edge	3 5 65 5 D	next 1 10 60	next 3 1 61	(4:31) (Shotgun) PENALTY on DEN-56-B.Browning, Neutral Zone Infraction, 4 yards, enforced at LAC 35 - No Play.
+D	2022	2022_06_MIN_MIA	2202	one yard	4 1 66 0	opp 1 10 34	opp 1 10 33	(13:31) (Punt formation) Direct snap to 42-C.Fejedelem. 42-C.Fejedelem right end pushed ob at MIA 34 for no gain (44-J.Metellus).
+P	2022	2022_06_NYJ_GB	3766	one yard	4 1 1 5 O	next 4 6 6	next 4 5 5	(2:37) (Run formation) PENALTY on NYJ, Delay of Game, 4 yards, enforced at GB 1 - No Play.
+D	2022	2022_06_NYJ_GB	3901	one yard	4 2 67 0	opp 1 10 33	opp 1 10 32	(2:00) (Shotgun) 10-J.Love pass incomplete short middle to 13-A.Lazard.
+P	2022	2022_07_ATL_CIN	536	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(6:45) (Shotgun) PENALTY on CIN-67-C.Volson, False Start, 4 yards, enforced at ATL 1 - No Play.
+P	2022	2022_07_HOU_LV	2733	one yard	4 1 67 5 O	next 4 6 72	next 4 5 71	(11:29) (Run formation) PENALTY on HOU-59-K.Green, False Start, 4 yards, enforced at HOU 33 - No Play.
+D	2022	2022_07_NYG_JAX	2769	one yard	4 2 3 0	opp 1 10 97	opp 1 10 96	(6:22) (Shotgun) 8-D.Jones pass incomplete short right to 84-M.Johnson (31-D.Williams).
+D	2022	2022_07_NYG_JAX	3401	one yard	4 1 20 0	opp 1 10 80	opp 1 10 79	(11:30) 16-T.Lawrence up the middle to NYG 20 for no gain (54-J.Smith; 20-J.Love).
+D	2022	2022_07_PIT_MIA	2309	one yard	4 3 14 0	opp 1 10 86	opp 1 10 85	(8:43) (No Huddle, Shotgun) 2-C.Edmonds left guard to PIT 14 for no gain (51-M.Jack).
+P	2022	2022_07_SEA_LAC	2752	one yard	3 5 42 5 O	next 3 10 47	next 3 11 48	(6:48) (Shotgun) SEA-60-P.Haynes was injured during the play. PENALTY on SEA-63-A.Blythe, False Start, 6 yards, enforced at LAC 42 - No Play.
+P	2022	2022_07_SEA_LAC	2887	one yard	2 12 20 5 D	next 2 7 15	next 2 6 14	(3:48) (No Huddle, Shotgun) 7-G.Smith pass incomplete deep right to 87-N.Fant (24-N.Adderley) [99-J.Tillery]. PENALTY on LAC-99-J.Tillery, Defensive Offside, 6 yards, enforced at LAC 20 - No Play.
+P	2022	2022_07_SEA_LAC	4106	one yard	4 3 3 5 D	next 4 2 2	next 4 1 1	(3:34) (Shotgun) 10-J.Herbert pass short left intended for 1-D.Carter INTERCEPTED by 8-C.Bryant at SEA -4. Touchback. PENALTY on SEA-10-U.Nwosu, Defensive Offside, 2 yards, enforced at SEA 3 - No Play.
+D	2022	2022_08_ARI_MIN	760	one yard	4 2 38 0	opp 1 10 62	opp 1 10 61	(3:13) (Shotgun) 8-K.Cousins pass incomplete deep right to 19-A.Thielen.
+D	2022	2022_08_BAL_TB	1724	one yard	4 2 9 0	opp 1 10 91	opp 1 10 90	(2:00) (Shotgun) 8-L.Jackson pass incomplete short middle to 10-D.Robinson (35-J.Dean).
+P	2022	2022_08_CAR_ATL	1281	one yard	2 10 32 5 O	next 2 15 37	next 2 14 36	(7:08) (Shotgun) PENALTY on CAR-72-T.Moton, False Start, 4 yards, enforced at ATL 32 - No Play.
+P	2022	2022_08_DEN_JAX	1194	one yard	4 1 71 5 O	next 4 6 76	next 4 5 75	(11:13) (Punt formation) PENALTY on DEN, Delay of Game, 4 yards, enforced at DEN 29 - No Play.
+D	2022	2022_08_GB_BUF	360	one yard	4 3 38 0	opp 1 10 62	opp 1 10 61	(8:51) (Shotgun) 12-A.Rodgers pass incomplete short left to 87-R.Doubs [91-E.Oliver].
+D	2022	2022_08_MIA_DET	3732	one yard	4 1 35 0	opp 1 10 65	opp 1 10 64	(2:59) (Shotgun) 16-J.Goff pass incomplete deep right to 8-J.Reynolds.
+D	2022	2022_09_GB_DET	1442	one yard	4 3 38 0	opp 1 10 62	opp 1 10 61	(2:39) (Shotgun) 12-A.Rodgers pass deep right to 13-A.Lazard to DET 12 for 26 yards (25-W.Harris). Detroit challenged the pass completion ruling, and the play was REVERSED. (Shotgun) 12-A.Rodgers pass incomplete deep right to 13-A.Lazard (25-W.Harris).
+D	2022	2022_09_LA_TB	3913	one yard	4 6 6 0	opp 1 10 94	opp 1 10 93	(1:57) (Shotgun) 12-T.Brady pass incomplete short middle to 13-M.Evans (5-J.Ramsey).
+D	2022	2022_09_MIA_CHI	3188	one yard	4 1 14 0	opp 1 10 86	opp 1 10 85	(7:55) 1-T.Tagovailoa pass incomplete short right to 81-D.Smythe.
+P	2022	2022_09_TEN_KC	897	one yard	3 1 3 5 O	next 3 6 8	next 3 5 7	(15:00) PENALTY on KC-62-J.Thuney, False Start, 4 yards, enforced at TEN 3 - No Play.
+P	2022	2022_10_ARI_LA	2776	one yard	3 9 9 5 D	next 3 5 5	next 3 4 4	(4:29) (Shotgun) PENALTY on ARI-99-J.Watt, Neutral Zone Infraction, 5 yards, enforced at ARI 9 - No Play.
+P	2022	2022_10_CLE_MIA	137	one yard	3 4 9 5 D	next 1 5 5	next 1 4 4	(12:45) (Shotgun) PENALTY on MIA-91-E.Ogbah, Neutral Zone Infraction, 5 yards, enforced at MIA 9 - No Play.
+P	2022	2022_10_HOU_NYG	904	one yard	4 1 36 5 O	next 4 6 41	next 4 5 40	(15:00) (Run formation) PENALTY on NYG-77-J.Anderson, False Start, 4 yards, enforced at HOU 36 - No Play.
+P	2022	2022_10_HOU_NYG	1506	one yard	1 10 97 5 O	next 1 11 98	next 1 12 99	(2:10) PENALTY on NYG-79-T.Phillips, False Start, 2 yards, enforced at NYG 3 - No Play.
+P	2022	2022_10_IND_LV	3168	one yard	2 4 69 5 D	next 1 10 64	next 1 10 65	(11:03) 28-J.Taylor right guard to IND 32 for 1 yard (93-K.Peko; 98-M.Crosby). PENALTY on LV-91-B.Nichols, Defensive Offside, 4 yards, enforced at IND 31 - No Play.
+D	2022	2022_10_MIN_BUF	1799	one yard	4 1 28 0	opp 1 10 72	opp 1 10 71	(1:54) (Shotgun) 8-K.Cousins pass incomplete short left to 17-K.Osborn (47-C.Benford).
+P	2022	2022_11_CHI_ATL	102	one yard	3 1 66 5 D	next 1 10 61	next 1 10 60	(14:31) (Shotgun) PENALTY on CHI-93-Ju.Jones, Neutral Zone Infraction, 6 yards, enforced at ATL 34 - No Play.
+P	2022	2022_11_CLE_BUF	4147	one yard	2 5 5 5 D	next 2 3 3	next 2 2 2	(:30) (Shotgun) 7-J.Brissett pass incomplete short right [55-C.Basham]. Ball thrown away. PENALTY on BUF-90-S.Lawson, Defensive Offside, 3 yards, enforced at BUF 5 - No Play.
+D	2022	2022_11_LA_NO	1403	one yard	4 2 34 -1	opp 1 10 65	opp 1 10 64	(5:29) (Shotgun) 23-K.Williams right guard to NO 35 for -1 yards (98-P.Turner, 56-D.Davis). NO-98-P.Turner was injured during the play. His return is Doubtful. LA-68-T.Nsekhe was injured during the play. His return is Questionable. INJURY UPDATE - LA 94-A.Robinson, knee, QUESTIONABLE to return.
+P	2022	2022_11_PHI_IND	2843	one yard	3 1 51 5 D	next 1 10 46	next 1 10 45	(14:38) (No Huddle) 1-J.Hurts up the middle to IND 49 for 2 yards (44-Z.Franklin). PENALTY on IND-54-D.Odeyingbo, Defensive Offside, 6 yards, enforced at PHI 49 - No Play.
+D	2022	2022_11_SF_ARI	2444	one yard	4 3 41 0	opp 1 10 59	opp 1 10 58	(7:55) (Shotgun) 12-C.McCoy pass incomplete short right to 83-G.Dortch.
+D	2022	2022_11_TEN_GB	3297	one yard	4 3 37 0	opp 1 10 63	opp 1 10 62	(5:26) (Shotgun) 12-A.Rodgers pass incomplete deep left to 13-A.Lazard.
+P	2022	2022_12_ATL_WAS	3291	one yard	3 1 5 5 D	next 1 3 3	next 1 2 2	(1:15) 74-G.Ifedi reported in as eligible. 25-T.Allgeier right tackle to WAS 5 for no gain (93-J.Allen; 59-J.Bostic). PENALTY on WAS-90-M.Sweat, Defensive Offside, 3 yards, enforced at WAS 5 - No Play.
+P	2022	2022_12_BAL_JAX	2335	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(6:22) (Shotgun) PENALTY on JAX, Delay of Game, 4 yards, enforced at JAX 34 - No Play.
+P	2022	2022_12_BUF_DET	543	one yard	4 1 5 5 D	next 1 3 3	next 1 2 2	(6:56) 67-M.Nelson reported in as eligible. 16-J.Goff up the middle to BUF 4 for 1 yard (55-C.Basham). PENALTY on BUF-99-T.Settle, Defensive Offside, 3 yards, enforced at BUF 5 - No Play.
+D	2022	2022_12_NYG_DAL	255	one yard	4 2 60 1	opp 1 10 41	opp 1 10 40	(11:40) 21-E.Elliott left tackle to DAL 41 for 1 yard (54-J.Smith).
+D	2022	2022_12_NYG_DAL	2703	one yard	4 1 55 0	opp 1 10 45	opp 1 10 44	(4:11) (Shotgun) 8-D.Jones pass incomplete short right to 26-S.Barkley [6-D.Wilson].
+P	2022	2022_12_PIT_IND	2535	one yard	4 1 13 5 D	next 1 8 8	next 1 9 9	(5:24) 7-C.McLaughlin 32 yard field goal is GOOD, NULLIFIED by Penalty, Center-46-L.Rhodes, Holder-6-M.Haack. PENALTY on PIT-20-C.Sutton, Defensive Offside, 4 yards, enforced at PIT 13 - No Play.
+D	2022	2022_12_PIT_IND	3798	one yard	4 3 26 0	opp 1 10 74	opp 1 10 73	(:30) (Shotgun) 2-M.Ryan pass incomplete short left to 1-P.Campbell (20-C.Sutton) [97-C.Heyward].
+D	2022	2022_12_TB_CLE	3011	one yard	4 9 44 0	opp 1 10 56	opp 1 10 55	(8:26) (Shotgun) 7-J.Brissett pass incomplete deep right to 2-A.Cooper.
+D	2022	2022_13_GB_CHI	1295	one yard	4 7 36 0	opp 1 10 64	opp 1 10 63	(7:13) (Shotgun) 12-A.Rodgers pass incomplete deep left to 18-R.Cobb.
+P	2022	2022_13_JAX_DET	3768	one yard	3 1 68 5 O	next 3 6 73	next 3 5 72	(1:12) (Shotgun) PENALTY on JAX, Delay of Game, 4 yards, enforced at JAX 32 - No Play.
+D	2022	2022_13_NYJ_MIN	4169	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(1:46) (Shotgun) 5-M.White pass incomplete short middle to 10-B.Berrios (58-J.Hicks).
+P	2022	2022_13_PIT_ATL	3347	one yard	2 18 18 5 O	next 2 23 23	next 2 22 22	(6:20) (No Huddle, Shotgun) PENALTY on ATL-70-J.Matthews, False Start, 4 yards, enforced at PIT 18 - No Play.
+P	2022	2022_13_SEA_LA	1745	one yard	2 1 36 5 D	next 1 10 31	next 1 10 30	(1:57) PENALTY on SEA-51-B.Irvin, Neutral Zone Infraction, 6 yards, enforced at SEA 36 - No Play.
+P	2022	2022_14_CAR_SEA	1530	one yard	1 10 11 5 O	next 1 15 16	next 1 14 15	(3:52) (Shotgun) PENALTY on CAR-2-D.Moore, False Start, 4 yards, enforced at SEA 11 - No Play.
+D	2022	2022_14_CAR_SEA	2745	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(:40) (Shotgun) 14-S.Darnold pass incomplete short middle to 82-T.Tremble (6-Q.Diggs) [10-U.Nwosu].
+D	2022	2022_14_CLE_CIN	310	one yard	4 1 25 0	opp 1 10 75	opp 1 10 74	(9:55) 66-J.Hudson reported in as eligible. 7-J.Brissett pass incomplete deep right to 11-D.Peoples-Jones.
+P	2022	2022_14_KC_DEN	3049	one yard	2 5 5 5 D	next 2 3 3	next 2 2 2	(1:37) (Shotgun) PENALTY on DEN-56-B.Browning, Neutral Zone Infraction, 3 yards, enforced at DEN 5 - No Play.
+P	2022	2022_14_NYJ_BUF	1804	one yard	4 1 61 5 D	next 1 10 56	next 1 10 55	(1:17) (Run formation) PENALTY on NYJ-57-C.Mosley, Encroachment, 6 yards, enforced at BUF 39 - No Play.
+D	2022	2022_14_PHI_NYG	3245	one yard	4 8 23 0	opp 1 10 77	opp 1 10 76	(10:02) (Shotgun) 8-D.Jones pass incomplete short middle to 80-R.James [94-J.Sweat].
+P	2022	2022_15_CIN_TB	3659	other	4 1 20 5 D	next 1 10 15	next 1 10 13	(2:32) (Run formation) 77-H.Adeniji reported in as eligible. PENALTY on TB-56-R.Nunez-Roches, Encroachment, 7 yards, enforced at TB 20 - No Play.
+P	2022	2022_15_PHI_CHI	114	one yard	2 7 72 5 O	next 2 12 77	next 2 11 76	(14:16) PENALTY on CHI-84-R.Griffin, False Start, 4 yards, enforced at CHI 28 - No Play.
+D	2022	2022_16_BUF_CHI	695	one yard	4 3 33 0	opp 1 10 67	opp 1 10 66	(2:47) (Shotgun) 1-J.Fields pass incomplete short left to 18-D.Pettis (91-E.Oliver).
+P	2022	2022_16_BUF_CHI	1355	one yard	3 10 25 5 D	next 3 5 20	next 3 4 19	(3:56) (Shotgun) 1-J.Fields pass short left to 18-D.Pettis to BUF 29 for -4 yards (7-T.Johnson). PENALTY on BUF-59-K.Jonathan, Defensive Offside, 6 yards, enforced at BUF 25 - No Play.
+D	2022	2022_16_BUF_CHI	3564	one yard	4 14 79 0	opp 1 10 21	opp 1 10 20	(2:18) (No Huddle, Shotgun) 1-J.Fields pass incomplete short left to 12-V.Jones (27-T.White) [58-M.Milano].
+P	2022	2022_16_CIN_NE	2547	one yard	4 1 42 5 O	next 4 6 47	next 4 7 48	(10:02) (Run formation) PENALTY on CIN, Delay of Game, 6 yards, enforced at NE 42 - No Play.
+D	2022	2022_16_GB_MIA	1039	one yard	4 1 37 0	opp 1 10 63	opp 1 10 62	(13:30) (Shotgun) 12-A.Rodgers pass incomplete deep left to 9-C.Watson.
+D	2022	2022_16_HOU_TEN	2044	one yard	4 1 47 0	opp 1 10 53	opp 1 10 52	(12:30) (Shotgun) 6-J.Driskel left end to TEN 47 for no gain (28-J.Kalu; 96-D.Autry).
+P	2022	2022_16_JAX_NYJ	1222	one yard	2 17 51 5 O	next 2 22 56	next 2 21 55	(8:47) PENALTY on NYJ-76-G.Fant, False Start, 4 yards, enforced at NYJ 49 - No Play.
+D	2022	2022_16_LAC_IND	3166	one yard	4 4 51 0	opp 1 10 49	opp 1 10 48	(6:10) (No Huddle, Shotgun) 9-N.Foles pass incomplete short right to 11-M.Pittman (43-M.Davis).
+D	2022	2022_16_LAC_IND	3371	one yard	3 21 66 13	next 4 8 53	next 4 9 54	(2:38) (Shotgun) 9-N.Foles pass short right to 35-D.Jackson to IND 46 for 12 yards (49-D.Tranquill, 9-K.Murray).
+D	2022	2022_16_NYG_MIN	3254	one yard	4 2 44 0	opp 1 10 56	opp 1 10 55	(9:01) (Shotgun) 8-K.Cousins pass incomplete deep right to 18-J.Jefferson (30-D.Holmes).
+P	2022	2022_16_WAS_SF	1560	one yard	3 1 22 5 O	next 3 6 27	next 3 5 26	(2:00) (Shotgun) PENALTY on WAS-53-T.Turner, False Start, 4 yards, enforced at SF 22 - No Play.
+D	2022	2022_17_ARI_ATL	1527	one yard	4 2 9 0	opp 1 10 91	opp 1 10 90	(2:58) (Shotgun) 4-D.Ridder pass incomplete short right to 5-D.London.
+D	2022	2022_17_ARI_ATL	3130	one yard	4 1 44 0	opp 1 10 56	opp 1 10 55	(13:34) (No Huddle, Shotgun) 23-C.Clement left guard to ATL 44 for no gain (26-I.Oliver; 97-G.Jarrett).
+D	2022	2022_17_CHI_DET	3095	one yard	4 2 39 0	opp 1 10 61	opp 1 10 60	(8:05) (Shotgun) 16-J.Goff pass incomplete short left to 89-B.Wright.
+D	2022	2022_17_CHI_DET	3328	one yard	4 2 29 0	opp 1 10 71	opp 1 10 70	(5:13) (Shotgun) 1-J.Fields pass incomplete short left to 84-R.Griffin (26-I.Melifonwu).
+D	2022	2022_17_CLE_WAS	663	one yard	4 1 40 -1	opp 1 10 59	opp 1 10 58	(3:56) 41-J.Williams left end to CLE 41 for -1 yards (90-J.Clowney, 95-M.Garrett).
+P	2022	2022_17_CLE_WAS	803	one yard	4 7 7 5 D	next 4 4 4	next 4 3 3	(:26) 3-C.York 25 yard field goal is GOOD, NULLIFIED by Penalty, Center-47-C.Hughlett, Holder-13-C.Bojorquez. PENALTY on WAS-47-K.Hudson, Defensive Offside, 4 yards, enforced at WAS 7 - No Play.
+D	2022	2022_17_CLE_WAS	3498	one yard	4 10 64 0	opp 1 10 36	opp 1 10 35	(2:08) (Shotgun) 11-C.Wentz pass incomplete short right to 17-T.McLaurin (23-M.Emerson).
+P	2022	2022_17_DEN_KC	2554	first-down edge	2 5 29 5 D	next 1 10 24	next 2 1 25	(7:09) PENALTY on KC-95-C.Jones, Neutral Zone Infraction, 4 yards, enforced at KC 29 - No Play.
+D	2022	2022_17_JAX_HOU	3036	one yard	4 3 51 0	opp 1 10 49	opp 1 10 48	(11:42) (Shotgun) 10-D.Mills pass incomplete short left to 4-P.Dorsett [48-C.Muma].
+D	2022	2022_17_NYJ_SEA	1506	one yard	4 4 38 0	opp 1 10 62	opp 1 10 61	(3:47) (Shotgun) 5-M.White pass incomplete short middle to 17-G.Wilson [10-U.Nwosu].
+D	2022	2022_17_NYJ_SEA	3697	one yard	4 14 64 0	opp 1 10 36	opp 1 10 35	(4:01) (Shotgun) 5-M.White pass incomplete short left to 25-T.Johnson [77-Q.Jefferson].
+D	2022	2022_18_CAR_NO	1246	one yard	4 1 20 -3	opp 1 10 77	opp 1 10 76	(7:21) 66-L.Kidd reported in as eligible. 41-A.Kamara right guard to CAR 23 for -3 yards (49-F.Luvu).
+P	2022	2022_18_TEN_JAX	253	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(11:37) (Run formation) PENALTY on JAX, Delay of Game, 4 yards, enforced at JAX 34 - No Play.
+D	2022	2022_19_DAL_TB	3772	one yard	4 11 11 0	opp 1 10 89	opp 1 10 88	(6:25) (No Huddle, Shotgun) 12-T.Brady pass incomplete short middle [99-C.Golston].
+P	2022	2022_19_MIA_BUF	4685	one yard	4 1 52 5 O	next 4 6 57	next 4 5 56	(2:29) (Shotgun) PENALTY on MIA, Delay of Game, 4 yards, enforced at MIA 48 - No Play.
+D	2022	2022_19_MIA_BUF	4708	one yard	4 5 56 0	opp 1 10 44	opp 1 10 43	(2:29) (Shotgun) 19-S.Thompson pass incomplete short right to 88-M.Gesicki (24-K.Elam). BUF-24-K.Elam was injured during the play. K.Elam walks off.
+P	2022	2022_19_NYG_MIN	2839	one yard	4 1 16 5 O	next 4 6 21	next 4 5 20	(12:41) (Run formation) 64-B.Brandel reported in as eligible. PENALTY on MIN-71-C.Darrisaw, False Start, 4 yards, enforced at NYG 16 - No Play.
+P	2022	2022_20_CIN_BUF	3882	one yard	4 1 51 5 O	next 4 6 56	next 4 5 55	(2:39) (Run formation) PENALTY on CIN-67-C.Volson, False Start, 4 yards, enforced at CIN 49 - No Play.
+P	2022	2022_22_KC_PHI	1259	one yard	3 1 47 5 O	next 3 6 52	next 3 5 51	(10:12) PENALTY on PHI-56-I.Seumalo, False Start, 4 yards, enforced at KC 47 - No Play.
+D	2023	2023_01_ARI_WAS	4271	one yard	4 10 63 0	opp 1 10 37	opp 1 10 36	(1:15) (Shotgun) 9-J.Dobbs pass incomplete short right to 14-Mi.Wilson (13-E.Forbes).
+P	2023	2023_01_CAR_ATL	615	one yard	1 17 93 5 O	next 1 20 96	next 1 21 97	(2:13) (Shotgun) PENALTY on CAR, Delay of Game, 4 yards, enforced at CAR 7 - No Play.
+D	2023	2023_01_JAX_IND	1528	one yard	4 4 42 0	opp 1 10 58	opp 1 10 57	(8:55) (Shotgun) 5-A.Richardson pass incomplete short right to 11-M.Pittman (96-A.Gotsis).
+D	2023	2023_02_CLE_PIT	4528	one yard	4 9 49 0	opp 1 10 51	opp 1 10 50	(1:05) (Shotgun) 4-D.Watson pass incomplete deep right to 11-D.Peoples-Jones.
+P	2023	2023_02_GB_ATL	3731	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(6:18) (No Huddle) PENALTY on GB-10-J.Love, False Start, 4 yards, enforced at GB 34 - No Play.
+D	2023	2023_02_LV_BUF	1543	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(3:01) (Shotgun) 17-J.Allen pass incomplete short left to 88-D.Knox (39-N.Hobbs).
+P	2023	2023_02_NO_CAR	2745	one yard	4 1 32 5 O	next 4 6 37	next 4 5 36	(9:26) (Run formation) PENALTY on CAR-68-C.Mays, False Start, 4 yards, enforced at NO 32 - No Play.
+P	2023	2023_02_SEA_DET	331	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(8:55) (No Huddle, Shotgun) PENALTY on SEA-60-P.Haynes, False Start, 4 yards, enforced at DET 1 - No Play.
+D	2023	2023_03_ATL_DET	3360	one yard	4 4 37 0	opp 1 10 63	opp 1 10 62	(13:46) (Shotgun) 9-D.Ridder pass incomplete short right to 5-D.London.
+P	2023	2023_03_DAL_ARI	1579	one yard	1 10 11 5 O	next 1 15 16	next 1 14 15	(6:10) (Shotgun) PENALTY on DAL-78-T.Steele, False Start, 4 yards, enforced at ARI 11 - No Play.
+D	2023	2023_03_DAL_ARI	3272	one yard	4 3 4 0	opp 1 10 96	opp 1 10 95	(3:03) (Shotgun) 4-D.Prescott pass incomplete short right to 88-C.Lamb.
+D	2023	2023_03_DEN_MIA	1582	one yard	4 1 66 0	opp 1 10 34	opp 1 10 33	(4:52) 30-A.Ingold up the middle to MIA 34 for no gain (49-A.Singleton, 42-N.Bonitto).
+P	2023	2023_03_DEN_MIA	1889	one yard	2 1 26 5 D	next 1 10 21	next 1 10 20	(1:55) (Shotgun) PENALTY on DEN-5-R.Gregory, Neutral Zone Infraction, 6 yards, enforced at DEN 26 - No Play.
+P	2023	2023_03_LAC_MIN	2583	one yard	2 7 91 5 O	next 2 11 95	next 2 12 96	(13:05) (Shotgun) PENALTY on LAC-89-D.Parham, False Start, 5 yards, enforced at LAC 9 - No Play.
+D	2023	2023_03_NE_NYJ	4157	one yard	4 10 55 2	opp 1 10 47	opp 1 10 46	(1:26) (Shotgun) 2-Z.Wilson pass short right to 83-T.Conklin to NYJ 47 for 2 yards (23-K.Dugger).
+P	2023	2023_03_PIT_LV	3885	one yard	4 1 25 5 O	next 4 6 30	next 4 5 29	(3:15) (No Huddle) PENALTY on LV-68-A.James, False Start, 4 yards, enforced at PIT 25 - No Play.
+P	2023	2023_04_DEN_CHI	3002	one yard	3 1 45 5 O	next 3 6 50	next 3 5 49	(12:38) PENALTY on DEN-72-G.Bolles, False Start, 4 yards, enforced at CHI 45 - No Play.
+D	2023	2023_04_DEN_CHI	3697	one yard	4 1 18 0	opp 1 10 82	opp 1 10 81	(2:57) (Shotgun) 24-K.Herbert left tackle to DEN 18 for no gain (49-A.Singleton).
+P	2023	2023_04_PIT_HOU	267	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(10:25) PENALTY on HOU-69-S.Mason, False Start, 4 yards, enforced at PIT 1 - No Play.
+P	2023	2023_04_SEA_NYG	685	one yard	1 20 78 5 O	next 1 25 83	next 1 24 82	(4:02) (Shotgun) PENALTY on SEA-63-E.Brown, False Start, 4 yards, enforced at SEA 22 - No Play.
+D	2023	2023_04_SEA_NYG	2615	one yard	4 1 15 0	opp 1 10 85	opp 1 10 84	(9:07) 7-G.Smith pass incomplete short right to 26-Z.Charbonnet (41-M.McFadden).
+D	2023	2023_04_SEA_NYG	4183	one yard	4 3 28 0	opp 1 10 72	opp 1 10 71	(1:15) (Shotgun) 2-D.Lock pass incomplete short right to 19-J.Bobo (98-D.Davidson).
+P	2023	2023_04_TB_NO	2788	one yard	4 1 68 5 O	next 4 6 73	next 4 5 72	(8:12) (Run formation) PENALTY on TB-6-B.Mayfield, Delay of Game, 4 yards, enforced at TB 32 - No Play.
+D	2023	2023_05_CIN_ARI	4289	one yard	4 5 32 0	opp 1 10 68	opp 1 10 67	(:23) (Shotgun) 9-J.Burrow pass incomplete short middle.
+P	2023	2023_05_JAX_BUF	3580	one yard	3 1 64 5 O	next 3 6 69	next 3 5 68	(11:00) (Shotgun) PENALTY on JAX-85-B.Strange, False Start, 4 yards, enforced at JAX 36 - No Play.
+D	2023	2023_05_KC_MIN	3950	one yard	4 12 24 0	opp 1 10 76	opp 1 10 75	(4:54) (Shotgun) 8-K.Cousins pass incomplete deep right to 3-J.Addison (22-T.McDuffie) [22-T.McDuffie].
+D	2023	2023_05_TEN_IND	3225	one yard	4 1 5 0	opp 1 10 95	opp 1 10 94	(8:09) (Shotgun) 22-D.Henry right tackle to IND 5 for no gain (99-D.Buckner; 44-Z.Franklin).
+D	2023	2023_06_ARI_LA	1481	one yard	4 5 40 0	opp 1 10 60	opp 1 10 59	(7:16) (Shotgun) 9-J.Dobbs pass incomplete deep right to 2-M.Brown.
+P	2023	2023_06_ARI_LA	2740	one yard	3 1 2 5 O	next 3 6 7	next 3 5 6	(3:15) (Shotgun) PENALTY on LA-23-K.Williams, False Start, 4 yards, enforced at ARI 2 - No Play.
+D	2023	2023_06_CAR_MIA	1329	one yard	4 8 51 7	opp 1 10 56	opp 1 10 57	(8:27) (Punt formation) 10-J.Hekker pass short right to 5-L.Shenault pushed ob at MIA 44 for 7 yards (45-D.Riley; 22-E.Campbell). The Replay Official reviewed the short of the line to gain ruling, and the play was Upheld. The ruling on the field stands.
+D	2023	2023_06_CAR_MIA	3731	one yard	4 10 60 0	opp 1 10 40	opp 1 10 39	(4:57) (Shotgun) 9-B.Young pass incomplete short right to 88-T.Marshall [15-J.Phillips].
+D	2023	2023_06_IND_JAX	4117	one yard	4 17 82 0	opp 1 10 18	opp 1 10 19	(3:27) (Shotgun) 10-G.Minshew pass incomplete deep middle to 86-W.Mallory [95-R.Robertson-Harris].
+P	2023	2023_06_MIN_CHI	637	one yard	3 1 56 5 O	next 3 6 61	next 3 5 60	(3:44) (No Huddle) PENALTY on CHI-65-C.Whitehair, False Start, 4 yards, enforced at CHI 44 - No Play.
+P	2023	2023_06_MIN_CHI	2508	one yard	3 12 97 5 O	next 3 13 98	next 3 14 99	(9:00) (Shotgun) PENALTY on MIN, Delay of Game, 2 yards, enforced at MIN 3 - No Play.
+D	2023	2023_06_NYG_BUF	3967	one yard	4 8 62 0	opp 1 10 38	opp 1 10 37	(1:52) (Shotgun) 2-T.Taylor pass incomplete deep left to 86-D.Slayton (47-C.Benford).
+P	2023	2023_06_SEA_CIN	552	one yard	4 2 46 5 D	next 1 10 41	next 1 10 42	(6:12) (Shotgun) PENALTY on SEA-90-Ja.Reed, Neutral Zone Infraction, 4 yards, enforced at SEA 46 - No Play.
+P	2023	2023_06_WAS_ATL	3059	one yard	2 5 5 5 D	next 2 3 3	next 2 2 2	(12:53) (Shotgun) PENALTY on WAS-99-C.Young, Neutral Zone Infraction, 3 yards, enforced at WAS 5 - No Play.
+D	2023	2023_07_ATL_TB	302	one yard	4 5 41 0	opp 1 10 59	opp 1 10 58	(10:46) (Shotgun) 6-B.Mayfield pass incomplete short right.
+P	2023	2023_07_BUF_NE	1056	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(13:14) (Punt formation) PENALTY on NE-41-B.Schooler, False Start, 4 yards, enforced at NE 34 - No Play.
+D	2023	2023_07_BUF_NE	2866	one yard	4 2 33 0	opp 1 10 67	opp 1 10 66	(13:50) (Shotgun) 17-J.Allen pass incomplete short right to 88-D.Knox (8-J.Bentley).
+D	2023	2023_07_JAX_NO	1300	one yard	4 2 44 0	opp 1 10 56	opp 1 10 55	(10:47) (Shotgun) 4-D.Carr pass incomplete short left to 12-C.Olave (33-D.Lloyd). Penalty on NO-13-M.Thomas, Offensive Pass Interference, declined.
+D	2023	2023_07_JAX_NO	4616	one yard	4 6 6 0	opp 1 10 94	opp 1 10 93	(:25) (Shotgun) 4-D.Carr pass incomplete short left to 12-C.Olave (30-M.Brown).
+D	2023	2023_08_BAL_ARI	954	one yard	4 1 44 0	opp 1 10 56	opp 1 10 55	(15:00) (Shotgun) 9-J.Dobbs pass incomplete short middle to 2-M.Brown (58-M.Pierce).
+P	2023	2023_08_BAL_ARI	4187	one yard	4 1 3 5 D	next 1 2 2	next 1 1 1	(1:20) (No Huddle, Shotgun) PENALTY on BAL-99-O.Oweh, Defensive Offside, 2 yards, enforced at BAL 3 - No Play.
+D	2023	2023_08_CHI_LAC	3227	one yard	4 2 26 0	opp 1 10 74	opp 1 10 73	(15:00) (Shotgun) 17-T.Bagent pass short right intended for 25-D.Evans INTERCEPTED by 26-A.Samuel at LAC 24. 26-A.Samuel pushed ob at LAC 27 for 3 yards (85-C.Kmet). The Replay Official reviewed the interception ruling, and the play was REVERSED. (Shotgun) 17-T.Bagent pass incomplete short right to 25-D.Evans (26-A.Samuel).
+P	2023	2023_08_CLE_SEA	3595	one yard	2 5 35 5 O	next 2 10 40	next 2 11 41	(6:43) PENALTY on SEA-89-W.Dissly, False Start, 6 yards, enforced at CLE 35 - No Play.
+D	2023	2023_08_CLE_SEA	4174	one yard	4 19 84 0	opp 1 10 16	opp 1 10 15	(:22) (Shotgun) 10-P.Walker pass incomplete deep left to 85-D.Njoku.
+P	2023	2023_08_HOU_CAR	1700	one yard	2 1 9 5 D	next 1 5 5	next 1 4 4	(2:01) PENALTY on HOU-93-K.Hinish, Encroachment, 5 yards, enforced at HOU 9 - No Play.
+D	2023	2023_08_KC_DEN	3714	one yard	4 2 26 0	opp 1 10 74	opp 1 10 73	(7:40) (Shotgun) 15-P.Mahomes pass incomplete deep left to 24-S.Moore.
+P	2023	2023_08_LV_DET	3365	one yard	4 1 42 5 D	next 1 10 37	next 1 10 36	(11:22) 16-J.Goff up the middle to LV 40 for 2 yards (69-A.Butler). PENALTY on LV-98-M.Crosby, Defensive Offside, 6 yards, enforced at LV 42 - No Play.
+P	2023	2023_08_MIN_GB	150	first-down edge	3 5 76 5 D	next 1 10 71	next 3 1 72	(13:37) (Shotgun) 10-J.Love pass incomplete deep right to 11-J.Reed. PENALTY on MIN-58-J.Hicks, Defensive Offside, 4 yards, enforced at GB 24 - No Play.
+P	2023	2023_08_NO_IND	3518	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(11:12) (Shotgun) 67-L.Young, 70-T.Penning and 99-K.Saunders reported in as eligible. PENALTY on NO-78-E.McCoy, False Start, 4 yards, enforced at IND 1 - No Play.
+P	2023	2023_08_NYJ_NYG	2199	one yard	4 8 39 5 O	next 4 13 44	next 4 14 45	(1:17) (Shotgun) PENALTY on NYG, Delay of Game, 6 yards, enforced at NYJ 39 - No Play.
+D	2023	2023_09_ARI_CLE	701	one yard	4 3 36 0	opp 1 10 64	opp 1 10 63	(3:46) (Shotgun) 4-D.Watson pass incomplete short right to 84-J.Akins.
+P	2023	2023_09_BUF_CIN	1423	one yard	3 1 23 5 O	next 3 6 28	next 3 5 27	(7:31) 61-C.Ford reported in as eligible. PENALTY on CIN, Delay of Game, 4 yards, enforced at BUF 23 - No Play.
+P	2023	2023_09_IND_CAR	99	one yard	3 1 66 5 O	next 3 6 71	next 3 5 70	(14:03) (No Huddle, Shotgun) PENALTY on CAR-56-B.Bozeman, False Start, 4 yards, enforced at CAR 34 - No Play.
+D	2023	2023_09_LA_GB	3218	one yard	4 2 47 0	opp 1 10 53	opp 1 10 52	(15:00) 24-R.Freeman left tackle to GB 47 for no gain (96-C.Wooden, 52-R.Gary).
+P	2023	2023_09_MIN_ATL	510	one yard	1 10 57 5 O	next 1 15 62	next 1 14 61	(6:34) PENALTY on MIN-66-D.Risner, False Start, 4 yards, enforced at MIN 43 - No Play.
+P	2023	2023_09_NYG_LV	133	one yard	4 1 71 5 O	next 4 6 76	next 4 5 75	(14:03) (Run formation) PENALTY on NYG-73-E.Neal, False Start, 4 yards, enforced at NYG 29 - No Play.
+P	2023	2023_09_NYG_LV	2715	one yard	4 1 26 5 O	next 4 6 31	next 4 5 30	(1:44) (Shotgun) PENALTY on NYG-82-D.Bellinger, False Start, 4 yards, enforced at LV 26 - No Play.
+D	2023	2023_09_NYG_LV	3083	one yard	4 4 71 0	opp 1 10 29	opp 1 10 28	(10:30) (Shotgun) 15-T.DeVito pass incomplete short left to 18-I.Hodgins (21-A.Robertson).
+D	2023	2023_09_NYG_LV	3675	one yard	4 9 59 0	opp 1 10 41	opp 1 10 40	(2:26) (No Huddle, Shotgun) 15-T.DeVito pass incomplete short middle to 31-M.Breida.
+P	2023	2023_09_SEA_BAL	2630	one yard	4 1 52 5 D	next 1 10 47	next 1 10 46	(9:27) (No Huddle) PENALTY on SEA-55-D.Jones, Neutral Zone Infraction, 6 yards, enforced at BAL 48 - No Play.
+D	2023	2023_09_SEA_BAL	3405	one yard	4 7 21 0	opp 1 10 79	opp 1 10 78	(12:17) (Shotgun) 7-G.Smith pass incomplete deep middle to 14-D.Metcalf (26-G.Stone).
+D	2023	2023_09_TEN_PIT	3896	one yard	4 4 46 0	opp 1 10 54	opp 1 10 53	(2:13) (Shotgun) 8-W.Levis pass incomplete deep left to 16-T.Burks (29-L.Wallace). TEN-16-T.Burks was injured during the play.
+D	2023	2023_10_DEN_BUF	2605	one yard	4 1 52 0	opp 1 10 48	opp 1 10 47	(11:28) (No Huddle, Shotgun) 17-J.Allen pass incomplete deep right to 10-K.Shakir [99-Z.Allen].
+D	2023	2023_10_DET_LAC	1123	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(13:14) 16-J.Goff pass incomplete short right [98-A.Johnson].
+P	2023	2023_10_IND_NE	2622	one yard	3 1 68 5 O	next 3 6 73	next 3 5 72	(3:29) PENALTY on NE-75-C.McDermott, False Start, 4 yards, enforced at NE 32 - No Play.
+P	2023	2023_10_IND_NE	3474	one yard	3 1 86 5 O	next 3 6 91	next 3 5 90	(2:52) (Shotgun) PENALTY on IND-62-W.French, False Start, 4 yards, enforced at IND 14 - No Play.
+P	2023	2023_10_NO_MIN	2302	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(13:14) (Shotgun) 67-L.Young reported in as eligible. PENALTY on NO-70-T.Penning, False Start, 4 yards, enforced at NO 34 - No Play.
+P	2023	2023_10_WAS_SEA	652	one yard	3 9 57 5 O	next 3 14 62	next 3 13 61	(6:34) (Shotgun) PENALTY on WAS-72-C.Leno, False Start, 4 yards, enforced at WAS 43 - No Play.
+D	2023	2023_11_ARI_HOU	3032	one yard	4 3 23 2	opp 1 10 79	opp 1 10 78	(12:54) (Shotgun) 1-K.Murray pass short right to 83-G.Dortch to HOU 21 for 2 yards (4-T.Thomas; 24-D.Stingley).
+D	2023	2023_11_NYG_WAS	1278	one yard	4 2 34 0	opp 1 10 66	opp 1 10 65	(10:18) (Shotgun) 15-T.DeVito pass incomplete short left to 18-I.Hodgins. WAS-13-E.Forbes was injured during the play. His return is Questionable. WAS 13 - Elbow injury
+P	2023	2023_11_TB_SF	836	first-down edge	2 5 65 5 D	next 1 10 60	next 2 1 61	(1:13) (Shotgun) 6-B.Mayfield pass short left to 83-D.Thompkins to TB 39 for 4 yards (57-D.Greenlaw). PENALTY on SF-29-T.Hufanga, Defensive Offside, 4 yards, enforced at TB 35 - No Play.
+P	2023	2023_11_TEN_JAX	889	first-down edge	4 5 58 5 D	next 1 10 53	next 4 1 54	(14:05) 4-R.Stonehouse punts 48 yards to JAX 10, Center-46-M.Cox, fair catch by 11-P.Washington. PENALTY on JAX-4-T.Bigsby, Defensive Offside, 4 yards, enforced at TEN 42 - No Play.
+P	2023	2023_12_BAL_LAC	1655	one yard	2 1 25 5 D	next 1 10 20	next 1 10 19	(3:00) (Shotgun) PENALTY on LAC-98-A.Johnson, Neutral Zone Infraction, 6 yards, enforced at LAC 25 - No Play.
+P	2023	2023_12_CLE_DEN	610	one yard	3 1 51 5 O	next 3 6 56	next 3 5 55	(5:34) (Shotgun) PENALTY on CLE-55-E.Pocic, False Start, 4 yards, enforced at CLE 49 - No Play.
+P	2023	2023_12_CLE_DEN	1249	one yard	2 5 5 5 D	next 2 3 3	next 2 2 2	(11:21) 3-R.Wilson pass incomplete short right [91-A.Wright]. PENALTY on CLE-91-A.Wright, Defensive Offside, 3 yards, enforced at CLE 5 - No Play.
+D	2023	2023_12_CLE_DEN	4312	one yard	4 8 58 0	opp 1 10 42	opp 1 10 41	(2:56) (No Huddle, Shotgun) 10-P.Walker pass incomplete short middle to 34-J.Ford [0-J.Cooper].
+P	2023	2023_12_JAX_HOU	149	one yard	4 4 53 5 O	next 4 9 58	next 4 10 59	(12:09) (Punt formation) PENALTY on HOU, Delay of Game, 6 yards, enforced at HOU 47 - No Play.
+D	2023	2023_12_MIA_NYJ	582	one yard	4 2 4 0	opp 1 10 96	opp 1 10 95	(6:37) (Shotgun) 1-T.Tagovailoa pass incomplete short right to 10-T.Hill (1-A.Gardner).
+P	2023	2023_12_SF_SEA	1611	one yard	3 6 68 5 O	next 3 11 73	next 3 10 72	(4:19) (Shotgun) PENALTY on SEA-70-J.Peters, False Start, 4 yards, enforced at SEA 32 - No Play.
+D	2023	2023_12_SF_SEA	3829	one yard	4 1 21 -1	opp 1 10 78	opp 1 10 77	(4:19) (No Huddle, Shotgun) 26-Z.Charbonnet right end to SF 22 for -1 yards (97-N.Bosa, 2-D.Lenoir).
+P	2023	2023_12_TB_IND	370	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(8:39) (Shotgun) PENALTY on TB-64-A.Stinnie, False Start, 4 yards, enforced at IND 1 - No Play. 2-K.Trask in at QB for TB.
+P	2023	2023_13_CLE_LA	4205	one yard	3 1 66 5 O	next 3 6 71	next 3 5 70	(2:37) 66-J.Hudson and 68-M.Dunn reported in as eligible. PENALTY on CLE-55-E.Pocic, False Start, 4 yards, enforced at CLE 34 - No Play.
+P	2023	2023_13_DEN_HOU	290	first-down edge	2 5 15 5 D	next 1 10 10	next 2 1 11	(11:05) 26-D.Singletary right guard to DEN 13 for 2 yards (98-M.Purcell). PENALTY on DEN-56-B.Browning, Defensive Offside, 4 yards, enforced at DEN 15 - No Play.
+P	2023	2023_13_KC_GB	2864	one yard	1 10 53 5 O	next 1 15 58	next 1 16 59	(12:01) (Shotgun) PENALTY on GB, Delay of Game, 6 yards, enforced at GB 47 - No Play.
+P	2023	2023_13_SEA_DAL	992	one yard	4 5 18 5 O	next 4 10 23	next 4 11 24	(1:01) (Field Goal formation) PENALTY on SEA, Delay of Game, 6 yards, enforced at DAL 18 - No Play.
+P	2023	2023_13_SF_PHI	3715	one yard	1 10 48 5 O	next 1 15 53	next 1 14 52	(5:32) PENALTY on SF-71-T.Williams, False Start, 4 yards, enforced at PHI 48 - No Play.
+D	2023	2023_14_DEN_LAC	1561	one yard	4 2 29 0	opp 1 10 71	opp 1 10 70	(3:18) (Shotgun) 10-J.Herbert pass incomplete deep right to 82-A.Erickson. LAC-10-J.Herbert was injured during the play. Penalty on LAC, Illegal Shift, declined.
+P	2023	2023_14_DEN_LAC	2339	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(12:51) (Shotgun) PENALTY on DEN, Delay of Game, 4 yards, enforced at DEN 34 - No Play.
+D	2023	2023_14_DET_CHI	1159	one yard	4 1 38 0	opp 1 10 62	opp 1 10 61	(11:43) (No Huddle) 2-D.Moore left end to DET 38 for no gain (6-I.Melifonwu, 93-J.Paschal).
+D	2023	2023_14_HOU_NYJ	3442	one yard	4 2 67 0	opp 1 10 33	opp 1 10 32	(8:16) (Shotgun) 7-C.Stroud pass incomplete deep middle to 85-N.Brown.
+D	2023	2023_14_HOU_NYJ	3671	one yard	4 4 69 0	opp 1 10 31	opp 1 10 30	(6:17) (Shotgun) 10-D.Mills pass incomplete short left to 85-N.Brown (4-D.Reed).
+D	2023	2023_14_HOU_NYJ	3907	one yard	4 9 74 0	opp 1 10 26	opp 1 10 25	(3:22) (Shotgun) 10-D.Mills pass incomplete short left to 8-J.Metchie (4-D.Reed).
+D	2023	2023_14_JAX_CLE	4758	one yard	4 3 62 0	opp 1 10 38	opp 1 10 37	(3:34) (Shotgun) 16-T.Lawrence pass incomplete short right to 7-Z.Jones (33-R.Hickman) [94-D.Tomlinson].
+P	2023	2023_14_MIN_LV	3792	one yard	3 7 19 5 O	next 3 12 24	next 3 13 25	(2:13) (Shotgun) PENALTY on MIN, Delay of Game, 6 yards, enforced at LV 19 - No Play.
+D	2023	2023_14_NE_PIT	3817	one yard	4 2 51 0	opp 1 10 49	opp 1 10 48	(2:01) (Shotgun) 10-M.Trubisky pass incomplete deep left to 18-D.Johnson.
+D	2023	2023_15_ATL_CAR	270	one yard	4 3 34 -1	opp 1 10 65	opp 1 10 64	(9:28) (No Huddle, Shotgun) 7-B.Robinson left tackle to CAR 35 for -1 yards (97-Y.Gross-Matos, 49-F.Luvu).
+D	2023	2023_15_ATL_CAR	395	one yard	4 1 33 0	opp 1 10 67	opp 1 10 66	(6:47) (Shotgun) 30-C.Hubbard up the middle to ATL 33 for no gain (93-C.Campbell).
+P	2023	2023_15_BAL_JAX	2214	one yard	2 10 52 5 O	next 2 15 57	next 2 14 56	(11:48) (Shotgun) PENALTY on BAL-78-M.Moses, False Start, 4 yards, enforced at BAL 48 - No Play.
+P	2023	2023_15_CHI_CLE	1406	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(11:30) PENALTY on CHI-85-C.Kmet, False Start, 4 yards, enforced at CLE 1 - No Play.
+D	2023	2023_15_KC_NE	3913	one yard	4 4 93 0	opp 1 7 7	opp 1 6 6	(2:39) (Shotgun) 4-B.Zappe pass incomplete short right to 83-J.Reagor (38-L.Sneed).
+D	2023	2023_15_NYG_NO	3383	one yard	4 8 44 0	opp 1 10 56	opp 1 10 55	(6:53) (Shotgun) 15-T.DeVito pass incomplete short right to 13-J.Hyatt.
+D	2023	2023_15_NYG_NO	3834	one yard	4 10 31 0	opp 1 10 69	opp 1 10 68	(2:04) (Shotgun) 15-T.DeVito pass incomplete short left to 20-E.Gray.
+D	2023	2023_15_PIT_IND	1808	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(3:27) (Shotgun) 10-G.Minshew pass incomplete short right to 2-D.Montgomery.
+D	2023	2023_16_BAL_SF	3363	one yard	4 11 45 -1	opp 1 10 54	opp 1 10 53	(14:57) (Shotgun) 13-B.Purdy pass short right to 23-C.McCaffrey to BAL 46 for -1 yards (32-M.Williams) [0-R.Smith].
+P	2023	2023_16_BUF_LAC	3572	one yard	3 1 23 5 O	next 3 6 28	next 3 5 27	(6:13) PENALTY on LAC-64-B.Jaimes, False Start, 4 yards, enforced at BUF 23 - No Play.
+D	2023	2023_16_CLE_HOU	4802	one yard	4 5 48 0	opp 1 10 52	opp 1 10 51	(:32) (Shotgun) 10-D.Mills pass incomplete short right to 9-B.Jordan (6-J.Owusu-Koramoah).
+P	2023	2023_16_DAL_MIA	527	one yard	3 4 92 5 O	next 3 8 96	next 3 9 97	(6:32) (Shotgun) PENALTY on MIA, Delay of Game, 5 yards, enforced at MIA 8 - No Play.
+D	2023	2023_16_DAL_MIA	1191	one yard	4 5 5 0	opp 1 10 95	opp 1 10 94	(11:06) (Shotgun) 1-T.Tagovailoa pass incomplete short left to 11-C.Wilson.
+P	2023	2023_16_IND_ATL	1716	first-down edge	4 5 31 5 D	next 1 10 26	next 4 1 27	(6:09) 6-Y.Koo 49 yard field goal is No Good, Hit Right Upright, Center-49-L.McCullough, Holder-13-B.Pinion. PENALTY on IND-37-A.Speed, Defensive Offside, 4 yards, enforced at IND 31 - No Play.
+D	2023	2023_16_JAX_TB	3377	one yard	4 2 26 0	opp 1 10 74	opp 1 10 73	(11:38) (Shotgun) 6-B.Mayfield pass incomplete deep left to 14-C.Godwin.
+D	2023	2023_16_NE_DEN	220	one yard	4 2 2 1	opp 1 10 99	opp 1 10 98	(13:23) (Shotgun) 33-J.Williams right guard to NE 1 for 1 yard (33-A.Jennings).
+P	2023	2023_16_NO_LA	4009	first-down edge	3 5 25 5 D	next 1 10 20	next 3 1 21	(1:16) PENALTY on NO-94-C.Jordan, Neutral Zone Infraction, 4 yards, enforced at NO 25 - No Play.
+P	2023	2023_16_NYG_PHI	1695	first-down edge	4 5 58 5 D	next 1 10 53	next 4 1 54	(7:36) 6-J.Gillan punts 39 yards to PHI 19, Center-59-C.Kreiter. 18-B.Covey to PHI 24 for 5 yards (59-C.Kreiter). PENALTY on PHI-98-J.Carter, Defensive Offside, 4 yards, enforced at NYG 42 - No Play.
+P	2023	2023_17_ARI_PHI	695	one yard	4 1 20 5 D	next 1 10 15	next 1 10 14	(1:38) (No Huddle) 1-J.Hurts up the middle to ARI 18 for 2 yards (18-B.Ojulari). PENALTY on ARI-92-K.Strong, Defensive Offside, 6 yards, enforced at ARI 20 - No Play.
+D	2023	2023_17_ATL_CHI	2790	one yard	4 6 38 0	opp 1 10 62	opp 1 10 61	(4:22) (Shotgun) 1-J.Fields pass incomplete deep right.
+P	2023	2023_17_CAR_JAX	2694	one yard	3 2 55 5 O	next 3 7 60	next 3 6 59	(:18) (Shotgun) PENALTY on CAR-79-I.Ekwonu, False Start, 4 yards, enforced at CAR 45 - No Play.
+D	2023	2023_17_CAR_JAX	3007	one yard	4 7 29 0	opp 1 10 71	opp 1 10 70	(10:00) (Shotgun) 9-B.Young pass incomplete deep right to 17-D.Chark.
+D	2023	2023_17_DET_DAL	1521	one yard	4 4 4 0	opp 1 10 96	opp 1 10 95	(5:45) (Shotgun) 16-J.Goff pass incomplete short middle to 87-S.LaPorta.
+D	2023	2023_17_GB_MIN	2470	one yard	4 4 9 0	opp 1 10 91	opp 1 10 90	(8:54) (Shotgun) 12-N.Mullens pass incomplete short middle to 18-J.Jefferson [7-Q.Walker].
+P	2023	2023_17_GB_MIN	2898	one yard	3 1 74 5 O	next 3 6 79	next 3 5 78	(:05) PENALTY on MIN, Delay of Game, 4 yards, enforced at MIN 26 - No Play.
+P	2023	2023_17_LV_IND	1017	one yard	4 1 38 5 O	next 4 6 43	next 4 5 42	(:02) (Run formation) PENALTY on LV-72-J.Eluemunor, False Start, 4 yards, enforced at IND 38 - No Play.
+P	2023	2023_17_LV_IND	3814	first-down edge	4 5 31 5 D	next 1 10 26	next 4 1 27	(3:20) 7-M.Gay 50 yard field goal is No Good, Hit Right Upright, Center-46-L.Rhodes, Holder-8-R.Sanchez. PENALTY on LV-18-J.Jones, Defensive Offside, 4 yards, enforced at LV 31 - No Play.
+P	2023	2023_17_MIA_BAL	4121	one yard	4 1 66 5 O	next 4 6 71	next 4 5 70	(:38) (Shotgun) PENALTY on MIA-71-Ki.Smith, False Start, 4 yards, enforced at MIA 34 - No Play.
+P	2023	2023_17_NYJ_CLE	4391	one yard	3 2 70 5 O	next 3 7 75	next 3 6 74	(2:23) (Shotgun) PENALTY on NYJ-77-M.Becton, False Start, 4 yards, enforced at NYJ 30 - No Play.
+D	2023	2023_17_TEN_HOU	2715	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(1:01) (Shotgun) 17-R.Tannehill pass incomplete short right to 85-C.Okonkwo (48-C.Harris).
+P	2023	2023_18_ATL_NO	1683	one yard	2 8 36 5 D	next 2 3 31	next 2 2 30	(2:01) (No Huddle, Shotgun) PENALTY on ATL-72-L.London, Neutral Zone Infraction, 6 yards, enforced at ATL 36 - No Play.
+P	2023	2023_18_BUF_MIA	1487	one yard	2 1 66 5 D	next 1 10 61	next 1 10 60	(4:07) PENALTY on BUF-92-D.Jones, Encroachment, 6 yards, enforced at MIA 34 - No Play.
+P	2023	2023_18_DAL_WAS	1396	one yard	3 1 16 5 O	next 3 6 21	next 3 5 20	(7:52) 61-J.Good-Jones reported in as eligible. PENALTY on WAS-87-J.Bates, False Start, 4 yards, enforced at DAL 16 - No Play.
+D	2023	2023_18_DEN_LV	2833	one yard	4 3 36 0	opp 1 10 64	opp 1 10 63	(3:30) (Shotgun) 4-J.Stidham pass incomplete deep middle to 89-B.Johnson.
+D	2023	2023_18_JAX_TEN	4013	one yard	4 2 67 0	opp 1 10 33	opp 1 10 32	(1:50) (Shotgun) 16-T.Lawrence pass incomplete short left to 17-E.Engram.
+D	2023	2023_18_KC_LAC	4330	one yard	4 2 67 0	opp 1 10 33	opp 1 10 32	(:19) (Shotgun) 2-E.Stick pass incomplete short left to 1-Q.Johnston.
+P	2023	2023_18_PHI_NYG	905	one yard	3 1 77 5 D	next 1 10 72	next 1 10 71	(:35) (No Huddle) PENALTY on NYG-58-B.Okereke, Encroachment, 6 yards, enforced at PHI 23 - No Play.
+D	2023	2023_19_GB_DAL	3421	one yard	4 5 59 0	opp 1 10 41	opp 1 10 40	(:03) (Shotgun) 4-D.Prescott pass incomplete deep left to 18-J.Tolbert.
+P	2023	2023_19_LA_DET	1242	one yard	1 10 11 5 D	next 1 5 6	next 1 4 5	(9:41) PENALTY on LA-99-A.Donald, Neutral Zone Infraction, 6 yards, enforced at LA 11 - No Play.
+P	2023	2023_19_LA_DET	1822	one yard	4 5 41 5 O	next 4 10 46	next 4 9 45	(1:06) (Shotgun) PENALTY on DET-68-T.Decker, False Start, 4 yards, enforced at LA 41 - No Play.
+D	2023	2023_19_MIA_KC	1726	one yard	4 1 44 0	opp 1 10 56	opp 1 10 55	(4:35) (Shotgun) 1-T.Tagovailoa pass incomplete short left to 10-T.Hill (22-T.McDuffie).
+P	2024	2024_01_DAL_CLE	1656	one yard	1 7 7 5 D	next 1 4 4	next 1 3 3	(5:41) (Shotgun) 4-D.Prescott sacked at CLE 7 for 0 yards (95-M.Garrett). PENALTY on CLE-95-M.Garrett, Defensive Offside, 4 yards, enforced at CLE 7 - No Play.
+P	2024	2024_01_GB_PHI	1171	one yard	4 1 34 5 D	next 1 10 29	next 1 10 28	(14:21) (No Huddle) PENALTY on GB-93-T.Slaton, Encroachment, 6 yards, enforced at GB 34 - No Play.
+D	2024	2024_01_HOU_IND	179	one yard	4 1 46 0	opp 1 10 54	opp 1 10 53	(11:44) (Shotgun) 5-A.Richardson pass incomplete short right to 10-A.Mitchell.
+P	2024	2024_01_JAX_MIA	1469	one yard	3 5 8 5 O	next 3 10 13	next 3 11 14	(6:46) (Shotgun) PENALTY on JAX, Delay of Game, 6 yards, enforced at MIA 8 - No Play.
+P	2024	2024_01_JAX_MIA	1758	one yard	3 1 12 5 O	next 3 6 17	next 3 5 16	(2:46) PENALTY on MIA-81-D.Smythe, False Start, 4 yards, enforced at JAX 12 - No Play.
+D	2024	2024_02_BUF_MIA	3696	one yard	4 2 11 0	opp 1 10 89	opp 1 10 88	(2:08) (Shotgun) 19-S.Thompson pass incomplete short left to 84-R.Chosen (24-C.Bishop) [98-A.Johnson].
+P	2024	2024_02_LV_BAL	3587	first-down edge	3 5 75 5 D	next 1 10 70	next 3 1 71	(7:48) (Shotgun) PENALTY on LV-97-J.Robinson, Neutral Zone Infraction, 4 yards, enforced at BAL 25 - No Play.
+P	2024	2024_02_LV_BAL	3611	one yard	3 1 71 5 O	next 3 6 76	next 3 5 75	(7:46) PENALTY on BAL-22-D.Henry, False Start, 4 yards, enforced at BAL 29 - No Play.
+D	2024	2024_02_NO_DAL	3366	one yard	4 4 16 0	opp 1 10 84	opp 1 10 83	(13:45) (Shotgun) 4-D.Prescott pass incomplete short middle to 89-B.Spann-Ford (5-W.Harris).
+D	2024	2024_02_NYG_WAS	3964	one yard	4 4 22 0	opp 1 10 78	opp 1 10 77	(2:09) (Shotgun) 8-D.Jones pass incomplete short right to 1-M.Nabers.
+D	2024	2024_02_SEA_NE	2517	one yard	4 1 23 -1	opp 1 10 76	opp 1 10 75	(10:26) 26-Z.Charbonnet left guard to NE 24 for -1 yards (23-K.Dugger).
+D	2024	2024_02_TB_DET	4256	one yard	4 10 26 0	opp 1 10 74	opp 1 10 73	(:06) (Shotgun) 16-J.Goff pass incomplete short left to 85-T.Kennedy [0-Y.Diaby].
+P	2024	2024_03_BAL_DAL	181	one yard	3 1 70 5 O	next 3 6 75	next 3 5 74	(13:08) (No Huddle) PENALTY on DAL-89-B.Spann-Ford, False Start, 4 yards, enforced at DAL 30 - No Play.
+D	2024	2024_03_BAL_DAL	3409	one yard	4 14 38 0	opp 1 10 62	opp 1 10 61	(14:52) (Shotgun) 4-D.Prescott pass incomplete deep left to 3-B.Cooks. Penalty on DAL-3-B.Cooks, Offensive Pass Interference, declined.
+P	2024	2024_03_CHI_IND	3719	one yard	1 3 3 5 D	next 1 2 2	next 1 1 1	(8:45) (No Huddle, Shotgun) PENALTY on IND-44-Z.Franklin, Encroachment, 2 yards, enforced at IND 3 - No Play.
+P	2024	2024_03_DEN_TB	612	one yard	1 9 9 5 D	next 1 5 5	next 1 4 4	(5:10) 10-B.Nix sacked at TB 20 for -11 yards (98-A.Nelson). FUMBLES (98-A.Nelson), RECOVERED by TB-90-L.Hall at TB 16. PENALTY on TB-96-G.Gaines, Defensive Offside, 5 yards, enforced at TB 9 - No Play.
+P	2024	2024_03_DEN_TB	1778	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(1:54) PENALTY on TB-62-G.Barton, False Start, 4 yards, enforced at DEN 1 - No Play.
+D	2024	2024_03_DET_ARI	2757	one yard	4 1 34 0	opp 1 10 66	opp 1 10 65	(3:15) 5-D.Montgomery up the middle to ARI 34 for no gain (55-D.Stills, 7-K.White).
+D	2024	2024_03_DET_ARI	3291	one yard	4 6 52 0	opp 1 10 48	opp 1 10 47	(11:12) (Shotgun) 1-K.Murray pass incomplete short middle to 85-T.McBride (31-K.Joseph).
+D	2024	2024_03_GB_TEN	2001	one yard	4 2 63 0	opp 1 10 37	opp 1 10 36	(11:44) 8-W.Levis sacked at TEN 37 for 0 yards (sack split by 7-Q.Walker and 58-I.McDuffie).
+D	2024	2024_03_MIA_SEA	2761	one yard	4 3 53 0	opp 1 10 47	opp 1 10 46	(8:02) (Shotgun) 14-T.Boyle pass incomplete short left to 0-B.Berrios (27-T.Woolen).
+P	2024	2024_03_MIA_SEA	3719	one yard	2 1 65 5 O	next 2 6 70	next 2 5 69	(9:02) (No Huddle, Shotgun) PENALTY on SEA-70-L.Tomlinson, False Start, 4 yards, enforced at SEA 35 - No Play.
+P	2024	2024_04_DEN_NYJ	1233	one yard	4 1 1 5 O	next 4 6 6	next 4 5 5	(14:54) (Shotgun) PENALTY on NYJ-76-J.Simpson, False Start, 4 yards, enforced at DEN 1 - No Play.
+D	2024	2024_04_MIN_GB	3364	one yard	4 8 32 0	opp 1 10 68	opp 1 10 67	(3:12) (No Huddle, Shotgun) 10-J.Love pass incomplete deep right to 13-D.Wicks (1-S.Griffin).
+D	2024	2024_04_NE_SF	3773	one yard	4 4 63 0	opp 1 10 37	opp 1 10 36	(8:26) (Shotgun) 7-J.Brissett pass incomplete deep left to 1-J.Polk (27-J.Brown) [56-L.Floyd].
+D	2024	2024_04_SEA_DET	4360	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(2:16) (Shotgun) 7-G.Smith pass incomplete short left to 16-T.Lockett.
+D	2024	2024_04_TEN_MIA	1048	one yard	4 1 46 0	opp 1 10 54	opp 1 10 53	(12:27) 10-T.Hill left end pushed ob at TEN 46 for no gain (28-Q.Diggs).
+P	2024	2024_04_TEN_MIA	3146	one yard	3 11 31 5 O	next 3 16 36	next 3 15 35	(1:31) (Shotgun) PENALTY on TEN-78-N.Petit-Frere, False Start, 4 yards, enforced at MIA 31 - No Play.
+P	2024	2024_05_BAL_CIN	2505	one yard	3 1 1 5 O	next 3 6 6	next 3 5 5	(9:07) PENALTY on CIN, Delay of Game, 4 yards, enforced at BAL 1 - No Play.
+D	2024	2024_05_CAR_CHI	1913	one yard	4 3 37 0	opp 1 10 63	opp 1 10 62	(1:00) (Shotgun) 14-A.Dalton pass incomplete short right to 5-Di.Johnson (29-T.Stevenson) [99-G.Dexter].
+P	2024	2024_05_CLE_WAS	2389	one yard	1 10 61 5 O	next 1 15 66	next 1 14 65	(:24) (Shotgun) PENALTY on CLE-3-J.Jeudy, False Start, 4 yards, enforced at CLE 39 - No Play.
+P	2024	2024_05_CLE_WAS	3993	one yard	3 1 19 5 D	next 1 10 14	next 1 10 13	(9:21) (No Huddle) 27-D.Foreman up the middle to WAS 15 for 4 yards (52-J.Davis). PENALTY on WAS-95-J.Newton, Defensive Offside, 6 yards, enforced at WAS 19 - No Play.
+D	2024	2024_05_GB_LA	677	one yard	4 4 4 0	opp 1 10 96	opp 1 10 95	(3:28) (Shotgun) 9-M.Stafford pass incomplete short middle to 86-C.Parkinson.
+P	2024	2024_05_IND_JAX	1295	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(7:37) (Shotgun) PENALTY on IND-75-W.Fries, False Start, 4 yards, enforced at IND 39 - No Play.
+P	2024	2024_05_LV_DEN	1889	one yard	1 16 93 5 O	next 1 19 96	next 1 20 97	(1:27) (Shotgun) PENALTY on LV-58-J.Powers-Johnson, False Start, 4 yards, enforced at LV 7 - No Play.
+D	2024	2024_05_LV_DEN	4473	one yard	4 17 85 0	opp 1 10 15	opp 1 10 14	(2:00) (Shotgun) 12-A.O'Connell pass incomplete deep middle to 19-D.Turner.
+P	2024	2024_05_MIA_NE	972	one yard	3 1 60 5 O	next 3 6 65	next 3 5 64	(13:27) (No Huddle, Shotgun) PENALTY on NE-51-N.Leverett, False Start, 4 yards, enforced at NE 40 - No Play.
+D	2024	2024_05_NO_KC	3746	one yard	4 8 41 0	opp 1 10 59	opp 1 10 58	(9:38) (Shotgun) 4-D.Carr pass incomplete deep left to 84-M.Tipton [27-C.Conner].
+D	2024	2024_05_NYJ_MIN	1237	one yard	4 2 33 0	opp 1 10 67	opp 1 10 66	(12:20) (Shotgun) 14-S.Darnold pass incomplete deep left to 3-J.Addison.
+D	2024	2024_06_ATL_CAR	4097	one yard	4 4 63 0	opp 1 10 37	opp 1 10 36	(4:14) (Shotgun) 14-A.Dalton pass incomplete short left to 5-Di.Johnson [17-A.Ebiketie].
+P	2024	2024_06_BUF_NYJ	3933	one yard	4 7 7 5 D	next 4 4 4	next 4 3 3	(3:46) (Field Goal formation) PENALTY on NYJ-54-J.Kinlaw, Neutral Zone Infraction, 4 yards, enforced at NYJ 7 - No Play.
+P	2024	2024_06_JAX_CHI	468	one yard	3 1 18 5 O	next 3 6 23	next 3 5 22	(6:58) 72-W.Little reported in as eligible. PENALTY on JAX-72-W.Little, False Start, 4 yards, enforced at CHI 18 - No Play.
+P	2024	2024_06_SF_SEA	824	one yard	4 2 68 5 O	next 4 7 73	next 4 6 72	(:19) (Punt formation) PENALTY on SF-50-J.Graham, False Start, 4 yards, enforced at SF 32 - No Play.
+P	2024	2024_07_DET_MIN	798	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(4:12) (Run formation) PENALTY on DET-74-K.Awosika, False Start, 4 yards, enforced at DET 39 - No Play.
+P	2024	2024_07_HOU_GB	3420	first-down edge	3 5 40 5 D	next 1 10 35	next 3 1 36	(6:12) (Shotgun) 7-C.Stroud pass incomplete short left to 3-T.Dell. PENALTY on GB-55-K.Enagbare, Defensive Offside, 4 yards, enforced at GB 40 - No Play.
+P	2024	2024_07_KC_SF	990	one yard	2 10 19 5 D	next 2 5 14	next 2 4 13	(13:45) (Shotgun) 15-P.Mahomes pass short right to 29-K.Hunt to SF 22 for -3 yards (53-D.Winters). PENALTY on SF-91-S.Okuayinonu, Defensive Offside, 6 yards, enforced at SF 19 - No Play.
+D	2024	2024_08_BAL_CLE	356	one yard	4 1 7 -2	opp 1 10 91	opp 1 10 90	(8:48) (Shotgun) Direct snap to 22-D.Henry. 22-D.Henry right guard to CLE 9 for -2 yards (6-J.Owusu-Koramoah, 90-M.Hurst).
+D	2024	2024_08_CAR_DEN	2676	one yard	4 6 76 0	opp 1 10 24	opp 1 10 23	(8:28) (Punt formation) 10-J.Hekker pass incomplete short left to 42-S.Franklin.
+D	2024	2024_09_DEN_BAL	482	one yard	4 1 44 0	opp 1 10 56	opp 1 10 57	(6:21) 79-M.Peart reported in as eligible. 33-J.Williams right end to BAL 43 for 1 yard (21-B.Stephens; 0-R.Smith). Baltimore challenged the first down ruling, and the play was REVERSED. 79-M.Peart reported in as eligible. 33-J.Williams right end to BAL 44 for no gain (21-B.Stephens; 0-R.Smith).
+D	2024	2024_09_DEN_BAL	3557	one yard	4 14 14 0	opp 1 10 86	opp 1 10 85	(8:15) (Shotgun) 10-B.Nix pass incomplete short left to 14-C.Sutton.
+D	2024	2024_09_LA_SEA	5113	one yard	4 1 16 0	opp 1 10 84	opp 1 10 83	(7:25) 51-O.Oluwatimi reported in as eligible. 9-K.Walker left tackle to LA 16 for no gain (95-B.Brown; 48-O.Speights).
+P	2024	2024_09_NE_TEN	547	one yard	4 7 38 5 O	next 4 12 43	next 4 11 42	(4:57) (Shotgun) PENALTY on TEN, Delay of Game, 4 yards, enforced at NE 38 - No Play.
+P	2024	2024_09_NO_CAR	3718	one yard	4 1 54 5 O	next 4 6 59	next 4 5 58	(5:48) (Run formation) PENALTY on NO, Delay of Game, 4 yards, enforced at NO 46 - No Play.
+D	2024	2024_09_NO_CAR	4339	one yard	4 4 54 0	opp 1 10 46	opp 1 10 45	(1:09) (Shotgun) 4-D.Carr pass incomplete deep left to 11-C.Wilson (2-M.Jackson).
+P	2024	2024_09_WAS_NYG	852	first-down edge	3 5 34 5 D	next 1 10 29	next 3 1 30	(:02) (Shotgun) PENALTY on WAS-4-F.Luvu, Neutral Zone Infraction, 4 yards, enforced at WAS 34 - No Play.
+D	2024	2024_10_CIN_BAL	3653	one yard	4 2 34 0	opp 1 10 66	opp 1 10 65	(9:29) (Shotgun) 9-J.Burrow pass incomplete deep left to 81-J.Burton.
+D	2024	2024_10_PIT_WAS	717	one yard	4 15 84 0	opp 1 10 16	opp 1 10 15	(5:20) (Punt formation) 28-M.Killebrew pass incomplete short left to 42-J.Pierre.
+P	2024	2024_11_CLE_NO	1382	one yard	2 5 58 5 O	next 2 10 63	next 2 9 62	(10:42) (Shotgun) PENALTY on CLE-79-D.Jones, False Start, 4 yards, enforced at CLE 42 - No Play.
+D	2024	2024_11_GB_CHI	2894	one yard	4 6 6 5	opp 1 10 99	opp 1 10 98	(11:29) (Shotgun) 10-J.Love scrambles right end to CHI 1 for 5 yards (53-T.Edwards, 29-T.Stevenson).
+P	2024	2024_11_HOU_DAL	1332	one yard	2 1 83 5 O	next 2 6 88	next 2 5 87	(14:15) (No Huddle) PENALTY on HOU-28-J.Mixon, False Start, 4 yards, enforced at HOU 17 - No Play.
+P	2024	2024_11_IND_NYJ	3029	one yard	1 10 11 5 O	next 1 15 16	next 1 14 15	(13:36) (Shotgun) PENALTY on NYJ-75-A.Vera-Tucker, False Start, 4 yards, enforced at IND 11 - No Play.
+D	2024	2024_11_JAX_DET	3403	one yard	4 7 31 -9	opp 1 10 60	opp 1 10 59	(9:57) (Shotgun) 10-M.Jones sacked at DET 40 for -9 yards (sack split by 99-Z.Smith and 46-J.Campbell).
+P	2024	2024_11_LA_NE	3874	one yard	4 1 19 5 O	next 4 6 24	next 4 5 23	(4:57) (Shotgun) PENALTY on NE-1-J.Polk, False Start, 4 yards, enforced at LA 19 - No Play.
+P	2024	2024_12_DEN_LV	1975	one yard	2 1 61 5 D	next 1 10 56	next 1 10 55	(:43) (Shotgun) 15-G.Minshew pass incomplete deep right to 16-J.Meyers (2-P.Surtain). PENALTY on DEN-15-N.Bonitto, Defensive Offside, 6 yards, enforced at LV 39 - No Play.
+P	2024	2024_12_KC_CAR	1342	one yard	1 10 11 5 O	next 1 15 16	next 1 14 15	(10:14) (Shotgun) PENALTY on KC-65-T.Smith, False Start, 4 yards, enforced at CAR 11 - No Play.
+D	2024	2024_12_MIN_CHI	2462	one yard	4 4 27 0	opp 1 10 73	opp 1 10 72	(10:11) (Shotgun) 18-C.Williams pass incomplete short left to 13-K.Allen.
+D	2024	2024_12_NE_MIA	3684	one yard	4 4 62 0	opp 1 10 38	opp 1 10 37	(11:06) (Shotgun) 10-D.Maye pass incomplete deep left to 84-K.Bourne.
+P	2024	2024_12_PHI_LA	4015	one yard	4 1 82 5 D	next 1 10 77	next 1 10 76	(4:19) (Run formation) PENALTY on LA-90-T.Davis, Defensive Offside, 6 yards, enforced at PHI 18 - No Play.
+D	2024	2024_12_SF_GB	2243	one yard	4 2 39 0	opp 1 10 61	opp 1 10 60	(10:51) (Shotgun) 17-B.Allen pass incomplete short left to 23-C.McCaffrey (29-X.McKinney).
+P	2024	2024_12_TEN_HOU	2567	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(7:16) (Punt formation) PENALTY on HOU, Delay of Game, 4 yards, enforced at HOU 39 - No Play.
+P	2024	2024_13_HOU_JAX	1612	one yard	3 1 35 5 D	next 1 10 30	next 1 10 29	(2:09) PENALTY on HOU-72-T.Togiai, Encroachment, 6 yards, enforced at HOU 35 - No Play.
+P	2024	2024_13_HOU_JAX	3846	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(6:12) (Punt formation) PENALTY on HOU-29-M.Stewart, False Start, 4 yards, enforced at HOU 39 - No Play.
+P	2024	2024_13_LAC_ATL	2400	one yard	2 8 68 5 O	next 2 13 73	next 2 12 72	(6:41) (Shotgun) PENALTY on LAC-77-Z.Johnson, False Start, 4 yards, enforced at LAC 32 - No Play.
+D	2024	2024_13_MIA_GB	2167	one yard	4 5 38 0	opp 1 10 62	opp 1 10 61	(:27) (Shotgun) 1-T.Tagovailoa pass incomplete short left to 28-D.Achane.
+P	2024	2024_13_PIT_CIN	1618	one yard	2 4 19 5 O	next 2 9 24	next 2 10 25	(8:09) (No Huddle, Shotgun) PENALTY on PIT-73-I.Seumalo, False Start, 6 yards, enforced at CIN 19 - No Play.
+P	2024	2024_13_PIT_CIN	2109	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(2:05) (Shotgun) PENALTY on CIN-65-A.Cappa, False Start, 4 yards, enforced at CIN 39 - No Play.
+P	2024	2024_13_SF_BUF	1973	one yard	1 9 9 5 D	next 1 5 5	next 1 4 4	(12:15) PENALTY on BUF-40-V.Miller, Encroachment, 5 yards, enforced at BUF 9 - No Play.
+D	2024	2024_14_ATL_MIN	4599	one yard	4 3 13 0	opp 1 10 87	opp 1 10 86	(:48) (Shotgun) 18-K.Cousins pass incomplete short middle to 8-K.Pitts.
+D	2024	2024_14_CAR_PHI	3340	one yard	4 2 27 0	opp 1 10 73	opp 1 10 72	(8:39) (Shotgun) 9-B.Young pass incomplete short right to 17-X.Legette.
+D	2024	2024_15_BAL_NYG	2958	one yard	4 2 2 0	opp 1 10 98	opp 1 10 97	(15:00) (Shotgun) 12-T.Boyle pass incomplete short right to 17-W.Robinson.
+P	2024	2024_15_CIN_TEN	2011	one yard	3 4 32 5 O	next 3 9 37	next 3 10 38	(1:18) (Shotgun) PENALTY on CIN-80-A.Iosivas, False Start, 6 yards, enforced at TEN 32 - No Play.
+P	2024	2024_15_CIN_TEN	4452	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(2:25) PENALTY on CIN, Delay of Game, 4 yards, enforced at TEN 1 - No Play.
+D	2024	2024_15_KC_CLE	1842	one yard	4 1 40 0	opp 1 10 60	opp 1 10 59	(3:28) (Shotgun) 5-J.Winston pass incomplete deep left to 8-E.Moore (13-N.Johnson).
+D	2024	2024_16_LA_NYJ	2214	one yard	4 4 13 0	opp 1 10 87	opp 1 10 86	(5:19) (Shotgun) 8-A.Rodgers pass incomplete short left to 17-D.Adams (4-A.Witherspoon).
+D	2024	2024_16_LA_NYJ	3018	one yard	4 4 53 0	opp 1 10 47	opp 1 10 46	(8:27) (Shotgun) 8-A.Rodgers pass incomplete deep middle to 83-T.Conklin (24-D.Williams).
+P	2024	2024_16_NE_BUF	3527	one yard	3 1 50 5 O	next 3 6 55	next 3 5 54	(8:37) 61-L.Cotton reported in as eligible. PENALTY on NE, Delay of Game, 4 yards, enforced at 50 - No Play.
+D	2024	2024_16_NYG_ATL	4031	one yard	4 21 21 0	opp 1 10 79	opp 1 10 78	(1:22) 2-D.Lock pass incomplete deep right to 86-D.Slayton.
+P	2024	2024_16_PIT_BAL	3367	one yard	2 14 52 5 O	next 2 19 57	next 2 18 56	(10:40) (Shotgun) PENALTY on PIT-77-B.Jones, False Start, 4 yards, enforced at PIT 48 - No Play.
+D	2024	2024_17_ARI_LA	1249	one yard	4 1 14 0	opp 1 10 86	opp 1 10 85	(11:10) 6-J.Conner right guard to LA 14 for no gain (8-J.Verse, 48-O.Speights).
+D	2024	2024_17_DEN_CIN	582	one yard	4 1 22 0	opp 1 10 78	opp 1 10 77	(4:32) 30-C.Brown right guard to DEN 22 for no gain (15-N.Bonitto).
+P	2024	2024_17_DEN_CIN	2244	one yard	1 7 7 5 D	next 1 4 4	next 1 3 3	(9:50) (Shotgun) 9-J.Burrow sacked at DEN 15 for -8 yards (sack split by 99-Z.Allen and 15-N.Bonitto). PENALTY on DEN-15-N.Bonitto, Defensive Offside, 4 yards, enforced at DEN 7 - No Play.
+D	2024	2024_17_GB_MIN	1363	one yard	4 2 23 0	opp 1 10 77	opp 1 10 76	(7:33) (No Huddle, Shotgun) 10-J.Love pass incomplete short middle to 11-J.Reed.
+P	2024	2024_17_IND_NYG	1633	one yard	3 1 1 5 O	next 3 6 6	next 3 5 5	(6:02) PENALTY on NYG-63-J.Kubas, False Start, 4 yards, enforced at IND 1 - No Play.
+D	2024	2024_17_IND_NYG	2727	one yard	4 1 23 0	opp 1 10 77	opp 1 10 78	(4:41) 28-J.Taylor up the middle to NYG 23 for no gain (94-E.Chatman; 90-E.Garcia).
+D	2024	2024_17_IND_NYG	2964	one yard	4 1 58 0	opp 1 10 42	opp 1 10 41	(:18) 29-T.Tracy left end to NYG 42 for no gain (45-E.Speed; 40-J.Jones).
+P	2024	2024_17_NYJ_BUF	2617	one yard	2 11 33 5 O	next 2 16 38	next 2 15 37	(8:34) (Shotgun) PENALTY on NYJ-76-Jo.Simpson, False Start, 4 yards, enforced at BUF 33 - No Play.
+P	2024	2024_17_SEA_CHI	3377	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(2:14) (Run formation) PENALTY on CHI-73-J.Curhan, False Start, 4 yards, enforced at CHI 39 - No Play.
+P	2024	2024_17_TEN_JAX	2519	one yard	3 8 68 5 O	next 3 13 73	next 3 14 74	(5:59) (Shotgun) PENALTY on JAX-70-C.Van Lanen, False Start, 6 yards, enforced at JAX 32 - No Play.
+D	2024	2024_18_CIN_PIT	1345	one yard	4 1 37 0	opp 1 10 63	opp 1 10 62	(6:37) (Shotgun) 9-J.Burrow pass incomplete short left to 88-M.Gesicki (97-Ca.Heyward).
+P	2024	2024_18_HOU_TEN	290	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(9:16) PENALTY on HOU, Delay of Game, 4 yards, enforced at TEN 1 - No Play.
+P	2024	2024_18_HOU_TEN	1454	one yard	3 1 65 5 O	next 3 6 70	next 3 5 69	(7:48) PENALTY on HOU-31-D.Pierce, False Start, 4 yards, enforced at HOU 35 - No Play.
+D	2024	2024_18_LAC_LV	3304	one yard	4 10 18 0	opp 1 10 82	opp 1 10 81	(10:55) (Shotgun) 12-A.O'Connell pass incomplete deep middle to 89-B.Bowers (3-D.James).
+D	2024	2024_18_MIA_NYJ	1834	one yard	4 5 38 -7	opp 1 10 55	opp 1 10 54	(3:20) (Shotgun) 8-A.Rodgers sacked at MIA 45 for -7 yards (sack split by 92-Z.Sieler and 91-E.Ogbah).
+P	2024	2024_18_MIN_DET	2736	one yard	2 15 54 5 O	next 2 20 59	next 2 19 58	(7:20) (Shotgun) PENALTY on DET-68-T.Decker, False Start, 4 yards, enforced at DET 46 - No Play.
+P	2024	2024_18_MIN_DET	3702	one yard	4 2 6 5 D	next 1 3 3	next 1 4 4	(5:43) (Run formation) PENALTY on MIN-22-H.Smith, Neutral Zone Infraction, 2 yards, enforced at MIN 6 - No Play.
+D	2024	2024_18_NYG_PHI	1227	one yard	4 2 34 0	opp 1 10 66	opp 1 10 65	(6:58) (Shotgun) 2-D.Lock pass incomplete deep right to 1-M.Nabers (34-I.Rodgers).
+D	2024	2024_18_SEA_LA	3965	one yard	4 3 9 0	opp 1 10 91	opp 1 10 90	(:21) (Shotgun) 11-J.Garoppolo pass incomplete short left to 88-J.Whittington.
+P	2024	2024_18_SF_ARI	2038	one yard	1 5 5 5 D	next 1 3 3	next 1 2 2	(1:55) (Shotgun) PENALTY on SF-92-J.Elliott, Encroachment, 3 yards, enforced at SF 5 - No Play.
+P	2024	2024_18_WAS_DAL	212	one yard	3 2 83 5 O	next 3 7 88	next 3 6 87	(11:47) (No Huddle) PENALTY on DAL-78-T.Steele, False Start, 4 yards, enforced at DAL 17 - No Play.
+D	2024	2024_19_LAC_HOU	2499	one yard	4 2 34 0	opp 1 10 66	opp 1 10 65	(10:16) 10-J.Herbert pass short right to 1-Q.Johnston to HOU 33 for 1 yard (24-D.Stingley). The Replay Official reviewed the pass completion ruling, and the play was REVERSED. 10-J.Herbert pass incomplete short right to 1-Q.Johnston (24-D.Stingley).
+D	2024	2024_19_WAS_TB	3039	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(14:05) (Shotgun) 5-J.Daniels pass incomplete short middle to 86-Z.Ertz.
+P	2024	2024_20_LA_PHI	3096	one yard	4 1 1 5 O	next 4 6 6	next 4 5 5	(13:26) (Run formation) PENALTY on PHI-65-L.Johnson, False Start, 4 yards, enforced at LA 1 - No Play.
+P	2024	2024_21_WAS_PHI	4586	one yard	2 5 5 5 D	next 2 3 3	next 2 2 2	(3:11) (Shotgun) 28-W.Shipley right tackle to WAS 6 for -1 yards (4-F.Luvu, 90-J.Jean-Baptiste). PENALTY on WAS-4-F.Luvu, Defensive Offside, 3 yards, enforced at WAS 5 - No Play.
+D	2024	2024_22_KC_PHI	2834	one yard	4 4 53 0	opp 1 10 47	opp 1 10 46	(2:50) (Shotgun) 15-P.Mahomes pass incomplete short right to 8-D.Hopkins (29-A.Maddox).
+P	2024	2024_22_KC_PHI	3745	first-down edge	3 5 36 5 D	next 1 10 31	next 3 1 32	(5:26) (Shotgun) 15-P.Mahomes pass deep left intended for 8-D.Hopkins INTERCEPTED by 8-C.Gardner-Johnson [58-J.Hunt] at PHI 2. 8-C.Gardner-Johnson for 98 yards, TOUCHDOWN NULLIFIED by Penalty. PENALTY on PHI-98-J.Carter, Defensive Offside, 4 yards, enforced at PHI 36 - No Play.
+D	2025	2025_01_CAR_JAX	2432	one yard	4 1 5 0	opp 1 10 95	opp 1 10 94	(9:51) (Shotgun) 9-B.Young pass incomplete short left to 17-X.Legette.
+D	2025	2025_01_DAL_PHI	3772	one yard	4 3 55 0	opp 1 10 45	opp 1 10 44	(2:00) (Shotgun) 4-D.Prescott pass incomplete deep left to 88-C.Lamb.
+D	2025	2025_01_MIN_CHI	1166	one yard	4 3 24 0	opp 1 10 76	opp 1 10 75	(8:59) (Shotgun) 18-C.Williams pass incomplete short middle to 2-D.Moore.
+P	2025	2025_01_NYG_WAS	1740	first-down edge	3 5 74 5 D	next 1 10 69	next 3 1 70	(5:19) (Shotgun) 3-R.Wilson pass incomplete deep left to 17-W.Robinson [94-D.Payne]. PENALTY on WAS-24-V.Miller, Defensive Offside, 4 yards, enforced at NYG 26 - No Play.
+D	2025	2025_01_PIT_NYJ	3975	one yard	4 3 62 0	opp 1 10 38	opp 1 10 37	(:25) (Shotgun) 7-J.Fields pass incomplete short left to 5-G.Wilson (5-J.Ramsey). NYJ-5-G.Wilson was injured during the play.
+D	2025	2025_01_TB_ATL	1313	one yard	4 1 47 0	opp 1 10 53	opp 1 10 52	(9:03) (Shotgun) 7-B.Robinson right tackle to TB 47 for no gain (0-Y.Diaby).
+P	2025	2025_02_ATL_MIN	808	one yard	1 10 44 5 O	next 1 15 49	next 1 14 48	(2:00) (Shotgun) PENALTY on ATL-8-K.Pitts, False Start, 4 yards, enforced at MIN 44 - No Play.
+P	2025	2025_02_CLE_BAL	1769	one yard	4 1 87 5 O	next 4 6 92	next 4 5 91	(2:00) (Run formation) PENALTY on BAL, Delay of Game, 4 yards, enforced at BAL 13 - No Play.
+P	2025	2025_02_CLE_BAL	2294	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(13:16) PENALTY on BAL-84-Z.Mitchell-Paden, False Start, 4 yards, enforced at CLE 1 - No Play.
+D	2025	2025_02_JAX_CIN	3954	one yard	4 5 7 0	opp 1 10 93	opp 1 10 92	(3:47) (Shotgun) 16-T.Lawrence pass incomplete short middle to 7-B.Thomas.
+P	2025	2025_02_LA_TEN	247	one yard	2 7 69 5 D	next 2 2 64	next 2 3 65	(11:24) (Shotgun) 9-M.Stafford pass incomplete short left to 5-T.Atwell (25-X.Woods). PENALTY on TEN-45-D.Jones, Defensive Offside, 4 yards, enforced at LA 31 - No Play.
+P	2025	2025_02_PHI_KC	1934	one yard	4 1 35 5 O	next 4 6 40	next 4 5 39	(:02) (Field Goal formation) PENALTY on PHI-47-C.Hughlett, False Start, 4 yards, enforced at KC 35 - No Play.
+D	2025	2025_02_WAS_GB	3707	one yard	4 4 59 0	opp 1 10 41	opp 1 10 40	(7:45) (No Huddle, Shotgun) 5-J.Daniels pass incomplete short right to 83-J.Lane (25-K.Nixon).
+D	2025	2025_03_ARI_SF	2905	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(:20) (Shotgun) 10-M.Jones pass incomplete short left to 23-C.McCaffrey (2-Ma.Wilson).
+P	2025	2025_03_DET_BAL	2183	one yard	3 1 64 5 D	next 1 10 59	next 1 10 58	(13:38) PENALTY on DET-51-R.Lopez, Neutral Zone Infraction, 6 yards, enforced at BAL 36 - No Play.
+P	2025	2025_03_GB_CLE	1423	one yard	3 6 52 5 D	next 3 1 47	next 3 2 48	(5:45) (No Huddle, Shotgun) 10-J.Love pass incomplete short left to 87-R.Doubs. PENALTY on CLE-95-M.Garrett, Defensive Offside, 4 yards, enforced at GB 48 - No Play.
+D	2025	2025_03_IND_TEN	4112	one yard	4 11 67 0	opp 1 10 33	opp 1 10 32	(4:45) (Shotgun) 1-C.Ward pass incomplete short right [92-N.Gallimore].
+P	2025	2025_03_NO_SEA	481	one yard	4 1 62 5 O	next 4 6 67	next 4 5 66	(8:03) (Run formation) PENALTY on NO-68-T.Simpkins, False Start, 4 yards, enforced at NO 38 - No Play.
+P	2025	2025_03_NO_SEA	2165	one yard	3 1 49 5 D	next 1 10 44	next 1 10 43	(2:00) Direct snap to 88-A.Barner. 88-A.Barner up the middle to NO 47 for 2 yards (20-P.Werner; 58-C.Rumph). PENALTY on NO-40-F.Diggs, Defensive Offside, 6 yards, enforced at NO 49 - No Play.
+D	2025	2025_03_NYJ_TB	3305	one yard	4 12 47 9	opp 1 10 62	opp 1 10 61	(:35) (Shotgun) 2-T.Taylor pass short right to 10-A.Lazard to TB 38 for 9 yards (23-T.Smith; 25-J.Parrish).
+P	2025	2025_03_PIT_NE	2036	one yard	1 5 5 5 D	next 1 3 3	next 1 2 2	(:22) PENALTY on PIT-95-K.Benton, Encroachment, 3 yards, enforced at PIT 5 - No Play.
+D	2025	2025_04_BAL_KC	1681	one yard	4 1 59 0	opp 1 10 41	opp 1 10 40	(3:01) (Shotgun) 8-L.Jackson pass incomplete deep right [56-G.Karlaftis].
+P	2025	2025_04_CHI_LV	730	one yard	2 1 57 5 D	next 1 10 52	next 1 10 51	(3:32) PENALTY on CHI-97-A.Billings, Neutral Zone Infraction, 6 yards, enforced at LV 43 - No Play.
+P	2025	2025_04_CHI_LV	3527	one yard	2 3 37 5 O	next 2 8 42	next 2 7 41	(4:08) PENALTY on CHI-85-C.Kmet, False Start, 4 yards, enforced at LV 37 - No Play.
+P	2025	2025_04_GB_DAL	215	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(11:08) (No Huddle) PENALTY on GB-75-S.Rhyan, False Start, 4 yards, enforced at DAL 1 - No Play.
+P	2025	2025_04_GB_DAL	2589	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(8:49) PENALTY on GB-74-E.Jenkins, False Start, 4 yards, enforced at DAL 1 - No Play.
+P	2025	2025_04_JAX_SF	2083	one yard	1 10 34 5 O	next 1 15 39	next 1 16 40	(1:30) (No Huddle, Shotgun) PENALTY on SF-64-J.Brendel, False Start, 6 yards, enforced at JAX 34 - No Play.
+P	2025	2025_04_LAC_NYG	4075	one yard	3 1 10 5 D	next 1 5 5	next 1 4 4	(8:18) (Shotgun) 6-J.Dart right tackle to LAC 8 for 2 yards (43-T.Dye). PENALTY on LAC-3-D.James, Defensive Offside, 6 yards, enforced at LAC 10 - No Play.
+D	2025	2025_04_LAC_NYG	4177	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(5:44) (Shotgun) 6-J.Dart pass incomplete short right to 17-W.Robinson (32-A.Gilman).
+P	2025	2025_04_MIN_PIT	953	one yard	3 7 44 5 O	next 3 12 49	next 3 13 50	(13:42) (Shotgun) PENALTY on MIN-71-C.Darrisaw, False Start, 6 yards, enforced at PIT 44 - No Play.
+D	2025	2025_04_NO_BUF	3077	one yard	4 1 49 -1	opp 1 10 50	opp 1 10 49	(12:56) 17-J.Allen pass short middle to 10-K.Shakir to 50 for -1 yards (96-C.Granderson).
+P	2025	2025_04_NYJ_MIA	580	one yard	1 10 11 5 O	next 1 15 16	next 1 14 15	(4:13) PENALTY on NYJ, Delay of Game, 4 yards, enforced at MIA 11 - No Play.
+D	2025	2025_04_PHI_TB	2393	one yard	4 3 33 0	opp 1 10 67	opp 1 10 66	(11:02) (Shotgun) 6-B.Mayfield pass incomplete short left to 17-S.Shepard (7-K.Ringo).
+P	2025	2025_05_LV_IND	1784	one yard	3 1 65 5 D	next 1 10 60	next 1 10 59	(1:36) (No Huddle) 17-D.Jones up the middle to IND 34 for -1 yards (69-A.Butler). PENALTY on LV-69-A.Butler, Defensive Offside, 6 yards, enforced at IND 35 - No Play.
+P	2025	2025_05_MIA_CAR	1864	one yard	1 10 24 5 O	next 1 15 29	next 1 16 30	(:28) (Shotgun) PENALTY on CAR-82-T.Tremble, False Start, 6 yards, enforced at MIA 24 - No Play.
+P	2025	2025_05_NE_BUF	3770	one yard	3 1 67 5 O	next 3 6 72	next 3 5 71	(6:22) 59-V.Lowe reported in as eligible. PENALTY on NE-59-V.Lowe, False Start, 4 yards, enforced at NE 33 - No Play.
+P	2025	2025_05_WAS_LAC	671	one yard	2 1 27 5 O	next 2 6 32	next 2 5 31	(4:31) PENALTY on LAC-79-T.Pipkins, False Start, 4 yards, enforced at WAS 27 - No Play.
+D	2025	2025_06_BUF_ATL	1825	one yard	4 3 33 0	opp 1 10 67	opp 1 10 66	(2:00) (Shotgun) 9-M.Penix pass incomplete short middle to 82-C.Washington (7-Ta.Johnson).
+D	2025	2025_06_BUF_ATL	3096	one yard	4 2 46 0	opp 1 10 54	opp 1 10 53	(1:04) (Shotgun) 17-J.Allen pass incomplete short left to 26-Ty.Johnson.
+P	2025	2025_06_CIN_GB	2453	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(7:37) (No Huddle, Shotgun) PENALTY on CIN-86-N.Fant, False Start, 4 yards, enforced at GB 1 - No Play.
+P	2025	2025_06_CLE_PIT	2288	first-down edge	2 5 73 5 D	next 1 10 68	next 2 1 69	(14:16) (Shotgun) 8-D.Gabriel sacked at CLE 20 for -7 yards (90-T.Watt). FUMBLES (90-T.Watt) [90-T.Watt], recovered by CLE-85-D.Njoku at CLE 30. 85-D.Njoku to CLE 30 for no gain (40-J.Peppers). FUMBLES (40-J.Peppers), RECOVERED by PIT-40-J.Peppers at CLE 27. 40-J.Peppers to CLE 22 for 5 yards (77-W.Teller). PENALTY on PIT-90-T.Watt, Defensive Offside, 4 yards, enforced at CLE 27 - No Play.
+P	2025	2025_06_CLE_PIT	2350	one yard	2 1 69 5 O	next 2 6 74	next 2 5 73	(14:12) 72-K.Leveston reported in as eligible. PENALTY on CLE-68-C.Robinson, False Start, 4 yards, enforced at CLE 31 - No Play.
+P	2025	2025_06_DEN_NYJ	1589	one yard	3 1 39 5 O	next 3 6 44	next 3 5 43	(5:04) PENALTY on DEN-13-P.Bryant, False Start, 4 yards, enforced at NYJ 39 - No Play.
+D	2025	2025_06_DET_KC	1235	one yard	4 1 19 0	opp 1 10 81	opp 1 10 80	(7:01) (Shotgun) 15-P.Mahomes pass incomplete short right to 1-X.Worthy (12-T.Harper) [34-A.Anzalone].
+D	2025	2025_06_DET_KC	1443	one yard	4 2 44 0	opp 1 10 56	opp 1 10 55	(2:46) (Shotgun) 16-J.Goff pass incomplete short left to 14-A.St. Brown [51-M.Danna].
+P	2025	2025_06_SF_TB	3661	one yard	4 1 29 5 O	next 4 6 34	next 4 5 33	(5:52) (Shotgun) PENALTY on SF-77-D.Puni, False Start, 4 yards, enforced at TB 29 - No Play.
+D	2025	2025_06_SF_TB	4057	one yard	4 6 62 3	opp 1 10 41	opp 1 10 40	(:40) (No Huddle, Shotgun) 10-M.Jones pass short right to 83-M.Valdes-Scantling pushed ob at SF 41 for 3 yards (25-J.Parrish).
+P	2025	2025_06_TEN_LV	2603	one yard	1 10 24 5 D	next 1 5 19	next 1 6 20	(4:07) (Shotgun) 1-C.Ward pass short right to 17-C.Dike to LV 21 for 3 yards (52-E.Roberts). PENALTY on LV-98-M.Crosby, Defensive Offside, 4 yards, enforced at LV 24 - No Play.
+D	2025	2025_07_ATL_SF	3331	one yard	4 1 35 0	opp 1 10 65	opp 1 10 64	(8:20) (Shotgun) 9-M.Penix pass incomplete short right to 5-D.London (26-C.Lucas). ** Injury Update: ATL-25-T.Allgeier has returned to the game.
+D	2025	2025_07_ATL_SF	3942	one yard	4 10 54 0	opp 1 10 46	opp 1 10 45	(1:31) (Shotgun) 9-M.Penix pass incomplete short right to 5-D.London.
+D	2025	2025_07_CAR_NYJ	180	one yard	4 5 33 0	opp 1 10 67	opp 1 10 66	(12:19) (Shotgun) 7-J.Fields pass incomplete short right to 83-J.Reynolds.
+D	2025	2025_07_GB_ARI	719	one yard	4 5 38 0	opp 1 10 62	opp 1 10 61	(1:24) (No Huddle, Shotgun) 10-J.Love pass incomplete deep middle to 87-R.Doubs.
+P	2025	2025_07_HOU_SEA	4589	one yard	4 1 1 5 O	next 4 6 6	next 4 5 5	(5:08) (Run formation) 57-B.Fisher reported in as eligible. PENALTY on HOU-57-B.Fisher, False Start, 4 yards, enforced at SEA 1 - No Play.
+D	2025	2025_07_HOU_SEA	4631	one yard	4 5 5 0	opp 1 10 95	opp 1 10 94	(5:08) (Shotgun) 7-C.Stroud pass incomplete short right to 81-J.Higgins.
+P	2025	2025_07_LA_JAX	3692	first-down edge	4 5 35 5 D	next 1 10 30	next 4 1 31	(11:19) (Shotgun) PENALTY on JAX-41-J.Hines-Allen, Neutral Zone Infraction, 4 yards, enforced at JAX 35 - No Play.
+D	2025	2025_07_LV_KC	2854	one yard	4 3 58 0	opp 1 10 42	opp 1 10 41	(:12) (Shotgun) 7-G.Smith pass incomplete short right to 10-D.Thornton.
+P	2025	2025_07_MIA_CLE	3191	one yard	2 8 93 5 O	next 2 11 96	next 2 12 97	(11:50) PENALTY on MIA-28-D.Achane, False Start, 4 yards, enforced at MIA 7 - No Play.
+D	2025	2025_07_NYG_DEN	1886	one yard	4 2 2 1	opp 1 10 99	opp 1 10 98	(3:39) (Shotgun) 10-B.Nix pass short right to 14-C.Sutton to NYG 1 for 1 yard (24-D.Belton).
+P	2025	2025_07_PIT_CIN	1269	one yard	4 1 18 5 O	next 4 6 23	next 4 5 22	(10:39) (Run formation) PENALTY on PIT-66-M.McCormick, False Start, 4 yards, enforced at CIN 18 - No Play.
+D	2025	2025_07_TB_DET	4162	one yard	4 8 12 0	opp 1 10 88	opp 1 10 87	(4:29) (Shotgun) 6-B.Mayfield pass incomplete short left to 2-E.Egbuka (38-N.Whiteside).
+P	2025	2025_08_CLE_NE	1421	one yard	3 1 57 5 O	next 3 6 62	next 3 5 61	(4:50) PENALTY on NE-71-M.Onwenu, False Start, 4 yards, enforced at NE 43 - No Play.
+D	2025	2025_08_CLE_NE	3155	one yard	4 11 12 0	opp 1 10 88	opp 1 10 87	(12:18) (Shotgun) 8-D.Gabriel pass incomplete short left to 3-J.Jeudy (0-C.Gonzalez).
+D	2025	2025_08_MIN_LAC	3751	one yard	4 8 63 0	opp 1 10 37	opp 1 10 36	(6:23) (Shotgun) 11-C.Wentz pass incomplete short left to 18-J.Jefferson [20-C.Hart].
+D	2025	2025_09_ARI_DAL	3114	one yard	4 3 21 0	opp 1 10 79	opp 1 10 78	(15:00) (Shotgun) 4-D.Prescott pass incomplete short right to 88-C.Lamb (29-D.Burke) [10-J.Sweat].
+D	2025	2025_09_ARI_DAL	4080	one yard	4 8 36 0	opp 1 10 64	opp 1 10 63	(2:35) (Shotgun) 7-J.Brissett pass incomplete short right to 18-M.Harrison.
+P	2025	2025_09_CAR_GB	1010	one yard	2 6 14 5 O	next 2 11 19	next 2 10 18	(9:30) PENALTY on GB-74-E.Jenkins, False Start, 4 yards, enforced at CAR 14 - No Play.
+P	2025	2025_09_CHI_CIN	2888	one yard	3 1 1 5 O	next 3 6 6	next 3 5 5	(8:36) PENALTY on CHI, Delay of Game, 4 yards, enforced at CIN 1 - No Play.
+P	2025	2025_09_DEN_HOU	823	one yard	4 1 1 5 O	next 4 6 6	next 4 5 5	(:21) (Run formation) 57-B.Fisher reported in as eligible. PENALTY on HOU-79-A.Ersery, False Start, 4 yards, enforced at DEN 1 - No Play.
+D	2025	2025_09_IND_PIT	715	one yard	4 3 4 0	opp 1 10 96	opp 1 10 95	(4:20) (Shotgun) 8-A.Rodgers pass incomplete short left to 80-D.Washington.
+P	2025	2025_09_IND_PIT	2202	one yard	2 15 17 5 O	next 2 20 22	next 2 19 21	(:10) (Shotgun) PENALTY on PIT-19-C.Austin, False Start, 4 yards, enforced at IND 17 - No Play.
+D	2025	2025_09_KC_BUF	1634	one yard	4 3 39 0	opp 1 10 61	opp 1 10 60	(4:15) (Shotgun) 15-P.Mahomes pass incomplete short right to 4-R.Rice (24-C.Bishop).
+P	2025	2025_09_SEA_WAS	575	one yard	3 1 23 5 O	next 3 6 28	next 3 5 27	(4:48) PENALTY on SEA-67-C.Cross, False Start, 4 yards, enforced at WAS 23 - No Play.
+D	2025	2025_09_SEA_WAS	2772	one yard	4 15 46 7	opp 1 10 61	opp 1 10 60	(5:49) (No Huddle, Shotgun) 5-J.Daniels scrambles right guard to SEA 39 for 7 yards (99-L.Williams).
+D	2025	2025_10_ATL_IND	247	one yard	4 2 27 0	opp 1 10 73	opp 1 10 72	(11:01) (Shotgun) 17-D.Jones pass incomplete short right to 2-J.Downs (20-D.Alford).
+D	2025	2025_10_BAL_MIN	3653	one yard	4 3 13 0	opp 1 10 87	opp 1 10 86	(7:19) (Shotgun) 9-J.McCarthy pass incomplete short right to 18-J.Jefferson (2-N.Wiggins).
+P	2025	2025_10_LV_DEN	2290	one yard	1 10 91 5 O	next 1 14 95	next 1 15 96	(14:54) PENALTY on DEN-89-M.Lewis, False Start, 5 yards, enforced at DEN 9 - No Play.
+D	2025	2025_10_NYG_CHI	199	one yard	4 4 30 0	opp 1 10 70	opp 1 10 69	(12:21) (Shotgun) 18-C.Williams pass incomplete deep right to 2-D.Moore.
+P	2025	2025_10_PHI_GB	850	one yard	4 1 55 5 O	next 4 6 60	next 4 5 59	(15:00) (Run formation) 70-D.Kinnard reported in as eligible. PENALTY on GB-65-A.Banks, False Start, 4 yards, enforced at GB 45 - No Play.
+D	2025	2025_10_PHI_GB	4109	one yard	4 6 35 0	opp 1 10 65	opp 1 10 64	(:33) (Shotgun) 1-J.Hurts pass incomplete deep left to 11-A.Brown (24-C.Valentine).
+P	2025	2025_11_BAL_CLE	1429	one yard	3 3 3 5 D	next 3 2 2	next 3 1 1	(4:45) (Shotgun) PENALTY on CLE-96-M.Collins, Neutral Zone Infraction, 2 yards, enforced at CLE 3 - No Play.
+D	2025	2025_11_BAL_CLE	3828	one yard	4 5 25 0	opp 1 10 75	opp 1 10 74	(1:02) (Shotgun) 12-S.Sanders pass incomplete short right to 85-D.Njoku (0-R.Smith) [41-D.Jones].
+P	2025	2025_11_DAL_LV	2967	one yard	3 1 53 5 O	next 3 6 58	next 3 5 57	(4:49) PENALTY on LV-70-S.Forsythe, False Start, 4 yards, enforced at LV 47 - No Play.
+D	2025	2025_11_DAL_LV	3812	one yard	4 1 4 0	opp 1 10 96	opp 1 10 95	(3:59) (Shotgun) 4-D.Prescott pass incomplete short left to 88-C.Lamb.
+P	2025	2025_11_DET_PHI	2397	one yard	3 1 59 5 O	next 3 6 64	next 3 5 63	(11:06) PENALTY on PHI-56-T.Steen, False Start, 4 yards, enforced at PHI 41 - No Play.
+D	2025	2025_11_DET_PHI	2681	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(5:14) (Shotgun) 16-J.Goff pass incomplete short middle to 14-A.St. Brown [50-J.Phillips].
+P	2025	2025_11_DET_PHI	3657	one yard	4 1 59 5 O	next 4 6 64	next 4 5 63	(6:25) (Run formation) PENALTY on PHI-80-D.Cooper, False Start, 4 yards, enforced at PHI 41 - No Play.
+D	2025	2025_11_LAC_JAX	381	one yard	4 3 41 0	opp 1 10 59	opp 1 10 58	(8:17) (Shotgun) 16-T.Lawrence pass incomplete deep right to 3-J.Meyers.
+D	2025	2025_11_LAC_JAX	3208	one yard	4 3 30 0	opp 1 10 70	opp 1 10 69	(8:07) (Shotgun) 16-T.Lawrence sacked at LAC 34 for -4 yards (43-T.Dye). FUMBLES (43-T.Dye), touched at LAC 37, RECOVERED by LAC-48-B.Dupree at JAX 49. 48-B.Dupree to JAX 47 for 2 yards (76-E.Cleveland). FUMBLES (76-E.Cleveland), ball out of bounds at JAX 47. The Replay Official reviewed the fumble ruling, and the play was REVERSED. (Shotgun) 16-T.Lawrence pass incomplete short left to 80-Q.Morris (43-T.Dye).
+D	2025	2025_11_WAS_MIA	3233	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(6:06) (Shotgun) 8-M.Mariota pass incomplete short left to 86-Z.Ertz. ** Injury Update: WAS-76-S.Cosmi has returned to the game.
+P	2025	2025_12_ATL_NO	512	one yard	3 1 46 5 O	next 3 6 51	next 3 5 50	(6:41) PENALTY on ATL-85-T.Quitoriano, False Start, 4 yards, enforced at NO 46 - No Play.
+D	2025	2025_12_ATL_NO	2788	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(7:38) (Shotgun) Direct snap to 7-T.Hill. 7-T.Hill pass incomplete short right to 14-D.Vele (36-R.Harrison).
+D	2025	2025_12_ATL_NO	3985	one yard	4 15 71 14	opp 1 10 43	opp 1 10 42	(3:34) (Shotgun) 6-T.Shough pass short left to 11-D.Pettis to NO 43 for 14 yards (20-D.Alford).
+P	2025	2025_12_JAX_ARI	1835	one yard	4 1 66 5 D	next 1 10 61	next 1 10 60	(2:00) (Run formation) 78-J.Fryar reported in as eligible. PENALTY on JAX-94-M.Smith, Neutral Zone Infraction, 6 yards, enforced at ARI 34 - No Play.
+D	2025	2025_12_JAX_ARI	4307	one yard	4 1 19 0	opp 1 10 81	opp 1 10 80	(1:44) 64-W.Milum reported in as eligible. 16-T.Lawrence pass incomplete deep right to 17-T.Patrick. Penalty on JAX, Illegal Formation, declined.
+D	2025	2025_12_NE_CIN	2651	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(7:54) (Shotgun) 38-R.Stevenson left guard to CIN 1 for no gain (99-M.Murphy; 58-J.Ossai).
+P	2025	2025_12_PHI_DAL	1755	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(5:16) PENALTY on DAL-60-T.Guyton, False Start, 4 yards, enforced at PHI 1 - No Play.
+D	2025	2025_12_PHI_DAL	4252	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(3:46) (Shotgun) 4-D.Prescott pass incomplete short right to 87-J.Ferguson [3-N.Smith].
+D	2025	2025_12_PIT_CHI	4578	one yard	4 6 47 0	opp 1 10 53	opp 1 10 52	(:21) (No Huddle, Shotgun) 2-M.Rudolph pass incomplete short left to 4-D.Metcalf (9-J.Brisker).
+P	2025	2025_12_SEA_TEN	589	one yard	3 5 43 5 O	next 3 10 48	next 3 9 47	(4:41) (Shotgun) PENALTY on SEA-67-C.Cross, False Start, 4 yards, enforced at TEN 43 - No Play.
+P	2025	2025_12_SEA_TEN	1406	one yard	3 1 5 5 D	next 1 3 3	next 1 2 2	(5:57) PENALTY on TEN-53-J.Ward, Neutral Zone Infraction, 3 yards, enforced at TEN 5 - No Play.
+D	2025	2025_13_ARI_TB	3880	one yard	4 2 83 0	opp 1 10 17	opp 1 10 16	(:55) (Shotgun) 7-J.Brissett pass incomplete short middle to 14-M.Wilson (8-S.Dennis).
+P	2025	2025_13_CHI_PHI	4085	first-down edge	3 5 31 5 D	next 1 10 26	next 3 1 27	(2:00) PENALTY on PHI-98-J.Carter, Encroachment, 4 yards, enforced at PHI 31 - No Play.
+D	2025	2025_13_CIN_BAL	4092	one yard	4 8 51 0	opp 1 10 49	opp 1 10 48	(8:01) (Shotgun) 8-L.Jackson pass incomplete short right to 4-Z.Flowers (28-J.Newton).
+D	2025	2025_13_GB_DET	3316	one yard	4 3 21 0	opp 1 10 79	opp 1 10 78	(10:55) (Shotgun) 16-J.Goff pass incomplete short right to 1-J.Williams.
+D	2025	2025_13_HOU_IND	4000	one yard	4 9 31 0	opp 1 10 69	opp 1 10 68	(1:49) (Shotgun) 17-D.Jones pass incomplete short right to 11-M.Pittman [51-W.Anderson].
+P	2025	2025_13_LV_LAC	1060	one yard	3 4 48 5 O	next 3 9 53	next 3 10 54	(11:55) (Shotgun) ** Injury Update: LAC-10-J.Herbert has returned to the game. PENALTY on LAC-68-J.Salyer, False Start, 6 yards, enforced at LV 48 - No Play.
+D	2025	2025_13_NO_MIA	3798	one yard	4 1 43 -1	opp 1 10 56	opp 1 10 55	(3:05) 64-D.Brunskill reported in as eligible. 31-O.Gordon left guard to NO 44 for -1 yards (4-K.McKinstry).
+D	2025	2025_13_NO_MIA	4236	one yard	4 1 36 0	opp 1 10 64	opp 1 10 65	(:35) 6-T.Shough up the middle to MIA 36 for no gain (44-C.Robinson).
+D	2025	2025_13_NYG_NE	3906	one yard	4 8 41 0	opp 1 10 59	opp 1 10 58	(1:12) (Shotgun) 6-J.Dart pass incomplete short middle to 84-T.Johnson (53-C.Elliss) [51-J.Gibbens].
+D	2025	2025_14_CIN_BUF	1720	one yard	4 3 43 0	opp 1 10 57	opp 1 10 56	(1:16) (Shotgun) 17-J.Allen pass incomplete short right to 10-K.Shakir [52-C.Johnson].
+D	2025	2025_14_NO_TB	1931	one yard	4 1 42 -2	opp 1 10 56	opp 1 10 55	(:57) 24-D.Neal left guard to TB 44 for -2 yards (5-H.Reddick). TB-5-H.Reddick was injured during the play.
+D	2025	2025_14_NO_TB	3218	one yard	4 2 46 0	opp 1 10 54	opp 1 10 53	(12:56) (Shotgun) 6-B.Mayfield pass incomplete short right to 14-C.Godwin (4-K.McKinstry).
+P	2025	2025_14_SEA_ATL	724	one yard	4 1 22 5 D	next 1 10 17	next 1 10 16	(2:56) (Run formation) PENALTY on ATL-90-D.Onyemata, Neutral Zone Infraction, 6 yards, enforced at ATL 22 - No Play.
+D	2025	2025_14_SEA_ATL	3801	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(5:13) (Shotgun) 18-K.Cousins pass incomplete short right to 1-D.Mooney (39-T.Okada).
+P	2025	2025_15_IND_SEA	1358	one yard	4 1 32 5 O	next 4 6 37	next 4 5 36	(8:43) (Run formation) PENALTY on IND-71-M.Goncalves, False Start, 4 yards, enforced at SEA 32 - No Play.
+P	2025	2025_15_MIA_PIT	887	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(11:25) (Punt formation) PENALTY on MIA, Delay of Game, 4 yards, enforced at MIA 39 - No Play.
+D	2025	2025_16_ATL_ARI	4121	one yard	4 1 39 0	opp 1 10 61	opp 1 10 60	(2:14) 69-J.Nelson reported in as eligible. 25-T.Allgeier up the middle to ARI 39 for no gain (94-D.Tomlinson; 56-D.Robinson).
+D	2025	2025_16_BUF_CLE	3039	one yard	4 4 33 0	opp 1 10 67	opp 1 10 66	(13:35) (Shotgun) 17-J.Allen pass incomplete deep middle to 14-T.Shavers.
+D	2025	2025_16_BUF_CLE	3463	one yard	4 2 56 -13	opp 1 10 31	opp 1 10 30	(5:08) (Shotgun) 12-S.Sanders sacked at CLE 31 for -13 yards (50-G.Rousseau).
+D	2025	2025_16_BUF_CLE	3614	one yard	4 1 11 0	opp 1 10 89	opp 1 10 88	(2:53) 17-J.Allen pass incomplete short right to 88-D.Knox.
+D	2025	2025_16_GB_CHI	310	one yard	4 1 7 0	opp 1 10 93	opp 1 10 92	(9:51) (Shotgun) 10-J.Love pass incomplete short right to 9-C.Watson.
+D	2025	2025_16_KC_TEN	308	one yard	4 1 44 0	opp 1 10 56	opp 1 10 55	(10:18) 1-C.Ward pass incomplete short right to 84-G.Helm.
+P	2025	2025_16_LAC_DAL	3198	one yard	3 1 4 5 O	next 3 6 9	next 3 5 8	(9:08) 64-T.Penning reported in as eligible. PENALTY on LAC-64-T.Penning, False Start, 4 yards, enforced at DAL 4 - No Play.
+P	2025	2025_16_NE_BAL	2572	one yard	3 1 56 5 O	next 3 6 61	next 3 5 60	(6:17) PENALTY on BAL-80-I.Likely, False Start, 4 yards, enforced at BAL 44 - No Play.
+P	2025	2025_16_NE_BAL	3082	one yard	2 1 35 5 O	next 2 6 40	next 2 5 39	(1:12) PENALTY on BAL-70-R.Rosengarten, False Start, 4 yards, enforced at NE 35 - No Play.
+P	2025	2025_16_PHI_WAS	847	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(3:04) PENALTY on PHI-74-F.Johnson, False Start, 4 yards, enforced at WAS 1 - No Play.
+D	2025	2025_16_SF_IND	4138	one yard	4 1 56 0	opp 1 10 44	opp 1 10 43	(2:00) (Shotgun) 15-R.Leonard pass incomplete short left to 9-C.Owen.
+P	2025	2025_17_BAL_GB	3632	one yard	4 1 42 5 D	next 1 10 37	next 1 10 36	(3:43) (Run formation) PENALTY on GB-94-K.Brooks, Neutral Zone Infraction, 6 yards, enforced at GB 42 - No Play.
+P	2025	2025_17_DEN_KC	3259	one yard	4 2 9 5 D	next 1 5 5	next 1 4 4	(2:00) (Shotgun) 73-F.Crum reported in as eligible. PENALTY on KC-95-C.Jones, Neutral Zone Infraction, 5 yards, enforced at KC 9 - No Play.
+D	2025	2025_17_JAX_IND	3767	one yard	4 11 51 0	opp 1 10 49	opp 1 10 48	(3:11) (Shotgun) 17-P.Rivers pass incomplete short left to 14-A.Pierce (6-G.Newsome).
+D	2025	2025_17_NE_NYJ	3633	one yard	4 8 8 0	opp 1 10 92	opp 1 10 91	(4:03) (Shotgun) 4-B.Cook pass incomplete short left to 89-J.Ruckert.
+P	2025	2025_17_NYG_LV	1798	one yard	4 1 26 5 D	next 1 10 21	next 1 10 20	(:48) (Run formation) PENALTY on LV-99-T.Booker, Neutral Zone Infraction, 6 yards, enforced at LV 26 - No Play.
+D	2025	2025_17_PIT_CLE	1134	one yard	4 6 33 0	opp 1 10 67	opp 1 10 66	(10:18) (Shotgun) 12-S.Sanders pass incomplete short left to 87-S.Cannella.
+P	2025	2025_17_PIT_CLE	2962	one yard	3 1 42 5 O	next 3 6 47	next 3 5 46	(9:55) (No Huddle) PENALTY on PIT-60-D.Cook, False Start, 4 yards, enforced at CLE 42 - No Play.
+D	2025	2025_18_DAL_NYG	1687	one yard	4 2 3 0	opp 1 10 97	opp 1 10 96	(2:54) (Shotgun) 4-D.Prescott pass incomplete short right to 3-G.Pickens (36-R.Payton). Penalty on DAL-78-T.Steele, Offensive Holding, declined.
+D	2025	2025_18_MIA_NE	1370	one yard	4 1 60 0	opp 1 10 40	opp 1 10 39	(5:04) 74-T.Munford reported in as eligible. 32-T.Henderson left tackle to NE 40 for no gain (25-T.Dodson; 20-J.Brooks).
+D	2025	2025_18_SEA_SF	369	one yard	4 4 4 0	opp 1 10 96	opp 1 10 95	(7:27) (Shotgun) 14-S.Darnold pass incomplete short left to 10-C.Kupp.
+D	2025	2025_18_SEA_SF	1181	one yard	4 1 39 0	opp 1 10 61	opp 1 10 60	(9:41) 13-B.Purdy pass incomplete short left to 44-K.Juszczyk (27-T.Woolen) [90-J.Reed].
+P	2025	2025_18_WAS_PHI	3188	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(11:15) PENALTY on WAS-82-B.Sinnott, False Start, 4 yards, enforced at PHI 1 - No Play.
+P	2025	2025_19_BUF_JAX	2359	one yard	3 5 30 5 O	next 3 10 35	next 3 9 34	(9:22) (Shotgun) PENALTY on BUF-88-D.Knox, False Start, 4 yards, enforced at JAX 30 - No Play.
+D	2025	2025_20_SF_SEA	2802	one yard	4 3 62 0	opp 1 10 38	opp 1 10 37	(:52) (Shotgun) 13-B.Purdy pass incomplete deep right to 84-K.Bourne (8-C.Bryant).
+P	2026	2026_01_ARI_LAC	994	one yard	2 1 57 5 O	next 2 6 62	next 2 5 61	(12:43) PENALTY on ARI-89-H.Long, False Start, 4 yards, enforced at ARI 43 - No Play.
+P	2026	2026_01_DAL_NYG	132	one yard	4 1 63 5 O	next 4 6 68	next 4 5 67	(13:18) (Shotgun) PENALTY on DAL, Delay of Game, 4 yards, enforced at DAL 37 - No Play.
+D	2026	2026_01_DEN_KC	3845	one yard	4 8 71 0	opp 1 10 29	opp 1 10 28	(4:41) (Shotgun) 10-B.Nix pass incomplete deep left to 11-T.Franklin (20-N.Williams) [56-G.Karlaftis].
+D	2026	2026_01_MIA_LV	3787	one yard	4 12 46 0	opp 1 10 54	opp 1 10 53	(4:04) (Shotgun) 2-M.Willis pass incomplete short right to 21-K.Coleman.
+P	2026	2026_01_NYJ_TEN	1486	one yard	3 1 10 5 O	next 3 6 15	next 3 5 14	(5:24) PENALTY on NYJ-85-M.Taylor, False Start, 4 yards, enforced at TEN 10 - No Play.
+D	2026	2026_01_SF_LA	3452	one yard	4 5 49 0	opp 1 10 51	opp 1 10 50	(7:58) (Shotgun) 9-M.Stafford pass incomplete deep right to 18-T.Ferguson [92-O.Odighizuwa].
+P	2026	2026_02_DET_BUF	1859	one yard	3 1 52 5 O	next 3 6 57	next 3 5 56	(1:56) PENALTY on DET-70-J.Scruggs, False Start, 4 yards, enforced at DET 48 - No Play.
+P	2026	2026_02_PIT_NE	454	first-down edge	3 5 44 5 D	next 1 10 39	next 3 1 40	(9:26) (Shotgun) 10-D.Maye sacked at NE 46 for -10 yards (5-J.Ramsey). PENALTY on PIT-56-A.Highsmith, Defensive Offside, 4 yards, enforced at PIT 44 - No Play.
+D	2026	2026_03_ATL_GB	2622	one yard	4 1 7 0	opp 1 10 93	opp 1 10 92	(10:02) 10-J.Love pass incomplete short right to 9-C.Watson.
+P	2026	2026_03_CAR_CLE	4593	one yard	2 10 72 5 O	next 2 15 77	next 2 16 78	(:37) (Shotgun) PENALTY on CAR-57-M.Freeling, False Start, 6 yards, enforced at CAR 28 - No Play.
+D	2026	2026_03_KC_MIA	3368	one yard	4 5 52 0	opp 1 10 48	opp 1 10 47	(6:00) (Shotgun) 2-M.Willis pass incomplete short right to 21-K.Coleman (20-N.Williams).
+D	2026	2026_03_NYJ_DET	3403	one yard	4 1 45 0	opp 1 10 55	opp 1 10 54	(8:37) 0-J.Gibbs left tackle to NYJ 45 for no gain (52-K.Enagbare). Penalty on DET, Illegal Formation, declined.
+P	2026	2026_03_PHI_CHI	3407	one yard	3 1 10 5 O	next 3 6 15	next 3 5 14	(9:14) PENALTY on CHI-15-R.Odunze, False Start, 4 yards, enforced at PHI 10 - No Play.
+P	2026	2026_03_SEA_WAS	3522	one yard	2 1 71 5 O	next 2 6 76	next 2 5 75	(:34) (Shotgun) PENALTY on SEA-11-J.Smith-Njigba, False Start, 4 yards, enforced at SEA 29 - No Play.
+P	2026	2026_03_TEN_NYG	3967	one yard	4 1 24 5 D	next 1 10 19	next 1 10 18	(:50) (Run formation) PENALTY on NYG-49-T.Edmunds, Encroachment, 6 yards, enforced at NYG 24 - No Play.
+P	2026	2026_04_ARI_NYG	3676	one yard	3 12 46 5 O	next 3 17 51	next 3 16 50	(6:18) (Shotgun) PENALTY on NYG-76-J.Runyan, False Start, 4 yards, enforced at ARI 46 - No Play.
+P	2026	2026_04_DEN_SF	1234	one yard	3 1 61 5 O	next 3 6 66	next 3 5 65	(9:06) PENALTY on DEN-72-G.Bolles, False Start, 4 yards, enforced at DEN 39 - No Play.
+P	2026	2026_04_GB_TB	3169	one yard	2 1 59 5 O	next 2 6 64	next 2 5 63	(13:31) PENALTY on GB-85-T.Kraft, False Start, 4 yards, enforced at GB 41 - No Play.
+D	2026	2026_04_KC_LV	265	one yard	4 2 50 1	opp 1 10 51	opp 1 10 50	(10:48) (Shotgun) 9-K.Walker up the middle to LV 49 for 1 yard (17-N.Dean).
+D	2026	2026_04_KC_LV	2326	one yard	4 2 18 0	opp 1 10 82	opp 1 10 81	(11:37) (Shotgun) 8-K.Cousins pass incomplete short left to 2-A.Jeanty (23-D.Tranquill) [56-G.Karlaftis].
+P	2026	2026_04_NYJ_CHI	3921	one yard	4 1 30 5 D	next 1 10 25	next 1 10 24	(3:22) (Run formation) PENALTY on NYJ-99-T.Sweat, Neutral Zone Infraction, 6 yards, enforced at NYJ 30 - No Play.
+D	2026	2026_05_DET_ARI	3683	one yard	4 1 19 -1	opp 1 10 80	opp 1 10 79	(13:03) 7-J.Brissett sacked at DET 20 for -1 yards (sack split by 97-A.Hutchinson and 44-M.Rodriguez).
+P	2026	2026_05_LV_NE	932	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(1:55) 74-C.Lomu reported in as eligible. PENALTY on NE-76-M.Moses, False Start, 4 yards, enforced at LV 1 - No Play.
+P	2026	2026_05_MIN_NO	3064	one yard	4 18 81 5 O	next 4 23 86	next 4 24 87	(13:04) (Punt formation) PENALTY on NO-46-C.Adomitis, False Start, 6 yards, enforced at NO 19 - No Play.
+P	2026	2026_05_PHI_JAX	915	one yard	3 5 73 5 O	next 3 10 78	next 3 9 77	(2:30) (No Huddle, Shotgun) PENALTY on JAX-77-A.Harrison, False Start, 4 yards, enforced at JAX 27 - No Play.
+D	2026	2026_05_PHI_JAX	4189	one yard	4 5 5 0	opp 1 10 95	opp 1 10 94	(6:40) (Shotgun) 16-T.Lawrence pass incomplete short left to 3-J.Meyers [17-A.Ebiketie].
+P	2026	2026_05_SF_SEA	571	one yard	2 9 12 5 D	next 2 4 7	next 2 5 8	(7:18) (Shotgun) 14-S.Darnold pass short middle to 22-R.Shaheed to SF 10 for 2 yards (57-D.Greenlaw; 27-J.Brown). PENALTY on SF-56-K.White, Defensive Offside, 4 yards, enforced at SF 12 - No Play.
+D	2026	2026_05_TB_DAL	3062	one yard	4 3 57 0	opp 1 10 43	opp 1 10 42	(1:49) (Shotgun) 4-D.Prescott pass incomplete short left to 87-J.Ferguson.
+P	2026	2026_06_ARI_LA	2872	one yard	3 1 27 5 D	next 1 10 22	next 1 10 21	(13:03) (No Huddle) 7-J.Brissett left guard to LA 26 for 1 yard (37-Q.Lake). PENALTY on LA-0-B.Young, Defensive Offside, 6 yards, enforced at LA 27 - No Play.
+D	2026	2026_06_ARI_LA	3519	one yard	4 8 44 0	opp 1 10 56	opp 1 10 55	(3:23) (Shotgun) 9-M.Stafford pass incomplete short left to 23-K.Williams.
+P	2026	2026_06_BUF_LV	1565	one yard	4 1 13 5 O	next 4 6 18	next 4 5 17	(2:23) (Shotgun) PENALTY on LV-65-T.Linderbaum, False Start, 4 yards, enforced at BUF 13 - No Play.
+P	2026	2026_06_CAR_PHI	3328	one yard	2 11 93 5 O	next 2 14 96	next 2 15 97	(5:29) (Shotgun) PENALTY on CAR, Delay of Game, 4 yards, enforced at CAR 7 - No Play.
+P	2026	2026_06_CAR_PHI	3640	one yard	4 1 3 5 D	next 1 2 2	next 1 1 1	(14:19) (Run formation) 73-S.Forsythe reported in as eligible. PENALTY on PHI-97-M.Ojomo, Encroachment, 2 yards, enforced at PHI 3 - No Play.
+D	2026	2026_06_CHI_ATL	1220	one yard	4 5 43 0	opp 1 10 57	opp 1 10 56	(9:29) (Shotgun) 9-M.Penix pass incomplete short right to 14-O.Zaccheaus (97-J.Lynch).
+D	2026	2026_06_DAL_GB	3557	one yard	4 2 50 0	opp 1 10 50	opp 1 10 49	(13:33) (Shotgun) 4-D.Prescott pass incomplete short left to 88-C.Lamb (7-J.Bullard).
+D	2026	2026_06_DAL_GB	4415	one yard	4 11 14 0	opp 1 10 86	opp 1 10 85	(5:05) (Shotgun) 4-D.Prescott pass incomplete short middle to 88-C.Lamb.
+D	2026	2026_06_HOU_JAX	443	one yard	4 3 37 0	opp 1 10 63	opp 1 10 62	(8:21) (Shotgun) 16-T.Lawrence pass incomplete short left to 11-P.Washington (11-T.Smith).
+P	2026	2026_06_LAC_KC	1310	one yard	3 7 58 5 O	next 3 12 63	next 3 11 62	(12:45) (Shotgun) PENALTY on LAC-66-J.Slaughter, False Start, 4 yards, enforced at LAC 42 - No Play.
+D	2026	2026_07_DAL_PHI	3933	one yard	4 9 83 0	opp 1 10 17	opp 1 10 16	(4:54) (No Huddle, Shotgun) 16-T.McKee pass incomplete deep left to 0-M.Brown.
+P	2026	2026_07_IND_MIN	3115	one yard	2 6 35 5 O	next 2 11 40	next 2 10 39	(9:29) PENALTY on MIN-71-C.Darrisaw, False Start, 4 yards, enforced at IND 35 - No Play.
+P	2026	2026_07_LA_LV	1253	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(10:21) PENALTY on LA-87-D.Allen, False Start, 4 yards, enforced at LV 1 - No Play.
+P	2026	2026_07_MIA_NYJ	3258	one yard	3 6 69 5 O	next 3 11 74	next 3 10 73	(6:23) (Shotgun) PENALTY on NYJ-71-J.Myers, False Start, 4 yards, enforced at NYJ 31 - No Play.
+P	2026	2026_07_NE_CHI	3832	one yard	3 1 41 5 D	next 1 10 36	next 1 10 35	(1:56) PENALTY on NE-94-C.Durden, Encroachment, 6 yards, enforced at NE 41 - No Play.
+P	2026	2026_07_PIT_NO	3277	one yard	3 10 37 5 O	next 3 15 42	next 3 14 41	(10:15) (Shotgun) PENALTY on NO-72-A.Richards, False Start, 4 yards, enforced at PIT 37 - No Play.
+P	2026	2026_07_SF_ATL	3407	one yard	4 1 64 5 O	next 4 6 69	next 4 5 68	(9:40) (Run formation) 68-K.Hinton and 62-C.Levin reported in as eligible. PENALTY on ATL, Delay of Game, 4 yards, enforced at ATL 36 - No Play.
+D	2026	2026_07_TB_CAR	2889	one yard	4 1 5 0	opp 1 10 95	opp 1 10 94	(1:55) (Shotgun) 9-B.Young pass incomplete short right to 87-B.Tremayne.
+D	2026	2026_07_TB_CAR	3687	one yard	4 6 39 0	opp 1 10 61	opp 1 10 60	(1:22) (Shotgun) 12-K.Pickett pass incomplete short left to 83-D.Moore (25-J.Parrish).
+P	2026	2026_08_ARI_DAL	3515	one yard	3 1 1 5 O	next 3 6 6	next 3 5 5	(10:52) (No Huddle) PENALTY on ARI-73-I.Seumalo, False Start, 4 yards, enforced at DAL 1 - No Play.
+P	2026	2026_08_BAL_BUF	773	one yard	3 1 61 5 O	next 3 6 66	next 3 5 65	(4:43) (Shotgun) PENALTY on BAL-79-R.Stanley, False Start, 4 yards, enforced at BAL 39 - No Play.
+P	2026	2026_08_BAL_BUF	923	one yard	1 5 5 5 D	next 1 3 3	next 1 2 2	(3:38) PENALTY on BUF-96-D.Walker, Encroachment, 3 yards, enforced at BUF 5 - No Play.
+D	2026	2026_08_BAL_BUF	1253	one yard	4 4 37 0	opp 1 10 63	opp 1 10 62	(15:00) (Shotgun) 17-J.Allen pass incomplete deep left to 0-K.Coleman.
+D	2026	2026_08_BAL_BUF	4088	one yard	4 3 56 0	opp 1 10 44	opp 1 10 43	(9:35) (Shotgun) 12-J.Fagnano pass incomplete short right to 7-R.Bateman (47-C.Benford) [91-E.Oliver].
+D	2026	2026_08_CAR_GB	2564	one yard	4 2 50 1	opp 1 10 51	opp 1 10 50	(12:22) 30-C.Hubbard right end to GB 49 for 1 yard (55-C.McClellan).
+P	2026	2026_08_CHI_SEA	3798	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(4:46) 65-L.Newman reported in as eligible. PENALTY on CHI, Delay of Game, 4 yards, enforced at SEA 1 - No Play.
+P	2026	2026_08_IND_JAX	1617	one yard	4 1 53 5 O	next 4 6 58	next 4 5 57	(5:05) (Run formation) PENALTY on IND-71-M.Goncalves, False Start, 4 yards, enforced at IND 47 - No Play.
+D	2026	2026_08_IND_JAX	2444	one yard	4 3 58 -4	opp 1 10 38	opp 1 10 37	(10:37) (Shotgun) 17-D.Jones sacked at IND 38 for -4 yards (sack split by 91-A.Armstead and 41-J.Hines-Allen).
+D	2026	2026_08_IND_JAX	3557	one yard	4 6 62 5	opp 1 10 43	opp 1 10 42	(9:24) (Shotgun) 5-A.Richardson pass short left to 10-K.Allen to IND 43 for 5 yards (1-M.Brown).
+P	2026	2026_08_LV_NYJ	3376	one yard	3 5 71 5 O	next 3 10 76	next 3 9 75	(10:18) (Shotgun) PENALTY on NYJ-74-O.Fashanu, False Start, 4 yards, enforced at NYJ 29 - No Play.
+P	2026	2026_08_NE_MIA	1394	one yard	3 1 39 5 O	next 3 6 44	next 3 5 43	(5:57) 74-C.Lomu reported in as eligible. PENALTY on NE-82-E.Raridon, False Start, 4 yards, enforced at MIA 39 - No Play.
+P	2026	2026_08_TEN_CIN	3431	one yard	2 7 92 5 O	next 2 11 96	next 2 12 97	(1:01) (No Huddle, Shotgun) PENALTY on TEN-59-J.Hudson, False Start, 5 yards, enforced at TEN 8 - No Play.
+P	2026	2026_09_ARI_SEA	1002	one yard	2 4 5 5 D	next 2 2 3	next 2 1 2	(:02) PENALTY on ARI-95-A.Billings, Encroachment, 3 yards, enforced at ARI 5 - No Play.
+D	2026	2026_09_BUF_MIN	3832	one yard	4 4 58 0	opp 1 10 42	opp 1 10 41	(5:41) (Shotgun) 11-C.Wentz pass incomplete short middle to 18-J.Jefferson.
+P	2026	2026_10_BUF_NYJ	1571	one yard	2 20 65 5 O	next 2 25 70	next 2 26 71	(5:44) (Shotgun) PENALTY on NYJ-74-O.Fashanu, False Start, 6 yards, enforced at NYJ 35 - No Play.
+D	2026	2026_10_BUF_NYJ	4184	one yard	4 11 29 0	opp 1 10 71	opp 1 10 70	(1:54) (Shotgun) 10-C.Klubnik pass incomplete short left to 5-G.Wilson [3-D.Hamlin].
+P	2026	2026_10_WAS_NYG	3910	one yard	4 1 89 5 O	next 4 6 94	next 4 5 93	(3:27) (Run formation) PENALTY on NYG, Delay of Game, 4 yards, enforced at NYG 11 - No Play.
+P	2026	2026_11_IND_HOU	412	one yard	2 15 58 5 O	next 2 20 63	next 2 19 62	(8:57) (Shotgun) PENALTY on HOU-79-A.Ersery, False Start, 4 yards, enforced at HOU 42 - No Play.
+D	2026	2026_11_JAX_NYG	3166	one yard	4 1 11 0	opp 1 10 89	opp 1 10 88	(1:06) (Shotgun) 16-T.Lawrence pass incomplete short left to 3-J.Meyers (22-A.Phillips).
+D	2026	2026_11_LV_DEN	3395	one yard	4 2 45 0	opp 1 10 55	opp 1 10 54	(12:16) (Shotgun) 15-F.Mendoza pass incomplete short left to 9-J.Nailor.
+D	2026	2026_11_NO_CHI	3561	one yard	4 2 10 0	opp 1 10 90	opp 1 10 89	(8:51) (Shotgun) 6-T.Shough pass incomplete short left to 87-N.Fant. Penalty on NO, Illegal Shift, declined.
+P	2026	2026_11_TB_DET	2056	one yard	4 1 61 5 O	next 4 6 66	next 4 5 65	(13:30) (Run formation) PENALTY on DET-69-T.Ratledge, False Start, 4 yards, enforced at DET 39 - No Play.
+D	2026	2026_12_BAL_HOU	803	one yard	4 1 46 0	opp 1 10 54	opp 1 10 53	(4:15) 7-C.Stroud pass incomplete short right to 4-W.Marks [93-C.Campbell]. ** Injury Update: HOU-69-E.Ingram has returned to the game.
+P	2026	2026_12_KC_BUF	846	one yard	2 1 1 5 O	next 2 6 6	next 2 5 5	(14:56) PENALTY on BUF-73-D.Dawkins, False Start, 4 yards, enforced at KC 1 - No Play.
+D	2026	2026_12_NE_LAC	3678	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(9:36) 7-D.Uiagalelei pass short left intended for 83-D.Njoku INTERCEPTED by 25-M.Jones at NE -9. Touchback. The Replay Official reviewed the interception ruling, and the play was REVERSED. 7-D.Uiagalelei pass incomplete short left to 83-D.Njoku (25-M.Jones).
+D	2026	2026_12_NO_CIN	789	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(2:26) (Shotgun) 6-T.Shough pass incomplete short right to 4-O.Delp.
+D	2026	2026_12_NO_CIN	1347	one yard	4 3 7 0	opp 1 10 93	opp 1 10 92	(6:21) (Shotgun) 9-J.Burrow pass incomplete short left to 88-M.Gesicki (1-K.McKinstry) [97-K.Boyd].
+P	2026	2026_12_NYJ_MIA	2630	one yard	2 6 62 5 D	next 2 1 57	next 2 2 58	(13:25) (No Huddle) PENALTY on NYJ-91-J.Briggs, Neutral Zone Infraction, 4 yards, enforced at MIA 38 - No Play.
+P	2026	2026_12_SEA_SF	1328	one yard	2 1 43 5 O	next 2 6 48	next 2 5 47	(9:07) PENALTY on SEA-74-J.Jones, False Start, 4 yards, enforced at SF 43 - No Play.
+D	2026	2026_12_TEN_JAX	3585	one yard	4 1 80 0	opp 1 10 20	opp 1 10 19	(10:08) (No Huddle, Shotgun) 1-C.Ward pass incomplete short left to 87-X.Restrepo (41-J.Hines-Allen).
+P	2026	2026_13_DAL_SEA	312	one yard	3 1 9 5 D	next 1 5 5	next 1 4 4	(11:04) 55-O.Oluwatimi and 68-B.Hart reported in as eligible. Direct snap to 88-A.Barner. 88-A.Barner up the middle to DAL 8 for 1 yard (6-D.Ezeiruaku). PENALTY on DAL-91-O.Ogbonnia, Defensive Offside, 5 yards, enforced at DAL 9 - No Play.
+P	2026	2026_13_DAL_SEA	2607	one yard	2 9 92 5 D	next 2 4 87	next 2 5 88	(9:04) (Shotgun) PENALTY on SEA-0-D.Lawrence, Neutral Zone Infraction, 4 yards, enforced at DAL 8 - No Play.
+P	2026	2026_13_DET_ATL	911	one yard	1 10 56 5 D	next 1 5 51	next 1 6 52	(1:54) PENALTY on ATL-92-M.Smith, Encroachment, 4 yards, enforced at DET 44 - No Play.
+P	2026	2026_13_DET_ATL	1324	one yard	4 1 51 5 O	next 4 6 56	next 4 5 55	(9:46) (Run formation) PENALTY on DET-73-C.Mahogany, False Start, 4 yards, enforced at DET 49 - No Play.
+D	2026	2026_13_HOU_PIT	1441	one yard	4 1 1 0	opp 1 10 99	opp 1 10 98	(8:43) (Shotgun) 2-M.Rudolph pass incomplete short left to 80-D.Washington.
+D	2026	2026_13_JAX_CHI	4149	one yard	4 5 35 0	opp 1 10 65	opp 1 10 64	(4:14) (Shotgun) 16-T.Lawrence pass incomplete short right to 3-J.Meyers.
+P	2026	2026_14_ATL_CLE	693	one yard	4 1 44 5 D	next 1 10 39	next 1 10 38	(2:33) (Run formation) PENALTY on ATL-54-B.Dorlus, Neutral Zone Infraction, 6 yards, enforced at ATL 44 - No Play.
+P	2026	2026_14_BUF_GB	3997	one yard	3 1 46 5 D	next 1 10 41	next 1 10 40	(4:08) (No Huddle) 17-J.Allen left guard to GB 44 for 2 yards (7-J.Bullard; 44-Z.Franklin). PENALTY on GB-55-C.McClellan, Defensive Offside, 6 yards, enforced at GB 46 - No Play.
+D	2026	2026_14_CHI_MIA	4003	one yard	4 9 64 0	opp 1 10 36	opp 1 10 35	(2:30) (Shotgun) 14-K.McCord pass incomplete deep middle to 21-K.Coleman.
+P	2026	2026_14_HOU_WAS	3639	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(3:35) (Shotgun) PENALTY on WAS-63-L.Patrick, False Start, 4 yards, enforced at HOU 1 - No Play.
+P	2026	2026_14_LAC_LV	1117	one yard	4 1 25 5 D	next 1 10 20	next 1 10 19	(14:19) Direct snap to 87-M.Mayer. 87-M.Mayer up the middle to LAC 24 for 1 yard (99-J.Caldwell; 45-T.Tuipulotu). PENALTY on LAC-52-K.Mack, Defensive Offside, 6 yards, enforced at LAC 25 - No Play.
+P	2026	2026_14_LAC_LV	1515	one yard	1 1 1 5 O	next 1 6 6	next 1 5 5	(9:11) PENALTY on LAC-69-C.Strange, False Start, 4 yards, enforced at LV 1 - No Play.
+D	2026	2026_14_NYG_SEA	3903	one yard	4 11 21 5	opp 1 10 84	opp 1 10 83	(2:22) (Shotgun) 23-E.Wilson up the middle to NYG 16 for 5 yards (41-M.McFadden).
+D	2026	2026_14_PIT_JAX	3094	one yard	4 3 53 0	opp 1 10 47	opp 1 10 46	(12:46) (Shotgun) 2-M.Rudolph pass incomplete deep left to 4-D.Metcalf (1-M.Brown).
+P	2026	2026_14_TEN_DET	1564	one yard	2 10 44 5 O	next 2 15 49	next 2 14 48	(10:00) (Shotgun) PENALTY on TEN-59-J.Hudson, False Start, 4 yards, enforced at DET 44 - No Play.
+D	2026	2026_14_TEN_DET	4119	one yard	4 3 4 0	opp 1 10 96	opp 1 10 95	(3:57) (Shotgun) 16-J.Goff pass incomplete short left to 14-A.St. Brown (18-C.Flott).
+D	2026	2026_15_ATL_WAS	217	other	3 16 59 11	next 4 5 48	next 4 10 53	(12:24) (Shotgun) 13-A.Dalton pass short middle to 7-Bi.Robinson to WAS 48 for 11 yards (52-S.Styles; 4-F.Luvu).
+D	2026	2026_15_ATL_WAS	1064	one yard	4 3 3 0	opp 1 10 97	opp 1 10 96	(12:02) (Shotgun) 13-A.Dalton pass incomplete short middle to 17-Z.Branch (96-S.Tuttle).
+P	2026	2026_15_BAL_PIT	1223	one yard	3 11 97 5 O	next 3 12 98	next 3 13 99	(13:31) (Shotgun) PENALTY on BAL, Delay of Game, 2 yards, enforced at BAL 3 - No Play.
+P	2026	2026_15_CHI_BUF	1238	one yard	3 1 1 5 O	next 3 6 6	next 3 5 5	(11:44) PENALTY on BUF-10-K.Shakir, False Start, 4 yards, enforced at CHI 1 - No Play.
+D	2026	2026_15_DEN_LV	1263	one yard	4 2 45 0	opp 1 10 55	opp 1 10 54	(10:18) 10-B.Nix pass incomplete short right [98-M.Crosby].
+D	2026	2026_15_IND_TEN	4408	one yard	4 18 19 0	opp 1 10 81	opp 1 10 80	(:27) (Shotgun) 5-A.Richardson pass incomplete deep right to 16-A.Dulin.
+D	2026	2026_15_NE_KC	567	one yard	4 2 37 0	opp 1 10 63	opp 1 10 62	(6:06) (Shotgun) 15-P.Mahomes pass incomplete short left to 13-C.Allen (25-M.Jones).
+D	2026	2026_15_NYJ_ARI	1129	one yard	4 1 67 0	opp 1 10 33	opp 1 10 32	(12:12) (No Huddle) 15-K.Slovis up the middle to ARI 33 for no gain (56-D.Davis).

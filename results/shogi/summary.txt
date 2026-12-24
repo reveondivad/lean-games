@@ -1,0 +1,13 @@
+shogi, archive: floodgate server records of 1 January 2024, reference: python-shogi
+move sequences from the opening position, depth 1 to 4: 30, 900, 25470, 719731 (published 30, 900, 25470, 719731)
+archive: 377 of 377 games identical to python-shogi, 48042 positions, 4065520 legal moves compared, forty pieces throughout in 377
+random: 150 of 150 games identical to python-shogi, 35509 positions, 1871399 legal moves compared, forty pieces throughout in 150
+how the server ended each game, against what the model sees at the last position:
+  abnormal: open: 1
+  illegal kachi: open: 7
+  kachi: open: 2
+  max_moves: open: 3
+  sennichite: fourfold: 22
+  time up: open: 17
+  toryo: checkmate: 201
+  toryo: open: 124

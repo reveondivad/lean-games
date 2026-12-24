@@ -1,0 +1,8 @@
+basketball, archive: ESPN play-by-play and schedules of the NBA, seasons 2021 to 2025
+games 6461
+final score reproduced from the period scores: 6456
+final score reproduced from the values of the scoring plays: 6443
+periods played as the rule requires and as the schedule records: 6457
+scoring plays with a value other than 1, 2 or 3: 1
+overtime periods per game: 0: 6126, 1: 295, 2: 34, 3: 2
+games level after four periods: 331 of 6457

@@ -1,0 +1,3 @@
+final scores          1648 checked: 1648 exact, 0 one yard, 0 first-down edge, 0 other  (100.00% exact)
+down and distance   186007 checked: 185639 exact, 367 one yard, 0 first-down edge, 1 other  (99.80% exact)
+pre-snap fouls        6374 checked: 6011 exact, 330 one yard, 32 first-down edge, 1 other  (94.30% exact)

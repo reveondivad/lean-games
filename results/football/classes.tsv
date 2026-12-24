@@ -1,0 +1,73 @@
+check	season	class	count
+G	2021	exact	285
+G	2021	one yard	0
+G	2021	first-down edge	0
+G	2021	other	0
+G	2022	exact	284
+G	2022	one yard	0
+G	2022	first-down edge	0
+G	2022	other	0
+G	2023	exact	285
+G	2023	one yard	0
+G	2023	first-down edge	0
+G	2023	other	0
+G	2024	exact	285
+G	2024	one yard	0
+G	2024	first-down edge	0
+G	2024	other	0
+G	2025	exact	285
+G	2025	one yard	0
+G	2025	first-down edge	0
+G	2025	other	0
+G	2026	exact	224
+G	2026	one yard	0
+G	2026	first-down edge	0
+G	2026	other	0
+D	2021	exact	32457
+D	2021	one yard	60
+D	2021	first-down edge	0
+D	2021	other	0
+D	2022	exact	32343
+D	2022	one yard	63
+D	2022	first-down edge	0
+D	2022	other	0
+D	2023	exact	32459
+D	2023	one yard	68
+D	2023	first-down edge	0
+D	2023	other	0
+D	2024	exact	31852
+D	2024	one yard	55
+D	2024	first-down edge	0
+D	2024	other	0
+D	2025	exact	31525
+D	2025	one yard	76
+D	2025	first-down edge	0
+D	2025	other	0
+D	2026	exact	25003
+D	2026	one yard	45
+D	2026	first-down edge	0
+D	2026	other	1
+P	2021	exact	989
+P	2021	one yard	48
+P	2021	first-down edge	11
+P	2021	other	0
+P	2022	exact	952
+P	2022	one yard	47
+P	2022	first-down edge	4
+P	2022	other	1
+P	2023	exact	994
+P	2023	one yard	63
+P	2023	first-down edge	8
+P	2023	other	0
+P	2024	exact	1089
+P	2024	one yard	56
+P	2024	first-down edge	4
+P	2024	other	0
+P	2025	exact	1030
+P	2025	one yard	61
+P	2025	first-down edge	4
+P	2025	other	0
+P	2026	exact	957
+P	2026	one yard	55
+P	2026	first-down edge	1
+P	2026	other	0

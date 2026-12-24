@@ -1,0 +1,5 @@
+poker, archive: PHH data set, no-limit hold'em hands (Pluribus sessions and others)
+hands 10011, files of another game or unreadable 77
+finishing stacks identical: 10003
+chips paid out equal chips put in: 10011
+hands with a showdown: 1675, of which the live players had put in unequal amounts: 0

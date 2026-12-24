@@ -1,0 +1,20 @@
+call	kind	lean	count
+fair	bowled	stands	17522
+fair	caught	stands	49018
+fair	caught and bowled	stands	2600
+fair	hit the ball twice	stands	1
+fair	hit wicket	stands	87
+fair	lbw	stands	7957
+fair	obstructing the field	stands	10
+fair	retired hurt	other	121
+fair	retired not out	other	5
+fair	retired out	other	23
+fair	run out	stands	6459
+fair	stumped	stands	2177
+fair	timed out	other	1
+noball	retired hurt	other	1
+noball	run out	stands	34
+wide	hit wicket	stands	3
+wide	retired hurt	other	2
+wide	run out	stands	57
+wide	stumped	stands	158

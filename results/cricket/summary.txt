@@ -1,0 +1,24 @@
+cricket, archive: Cricsheet ball-by-ball records, men's T20 internationals and one-day internationals
+decided under a rain rule or by award: 353
+deliveries bowled after the model closed the innings, first innings: 54
+deliveries bowled after the model closed the innings, second innings: 7
+innings in those matches: 11626
+  innings that end while the model holds them open, with 4 wickets down: 2
+  innings that end while the model holds them open, with 5 wickets down: 1
+  innings that end while the model holds them open, with 6 wickets down: 1
+  innings that end while the model holds them open, with 7 wickets down: 3
+  innings that end while the model holds them open, with 8 wickets down: 10
+  innings that end while the model holds them open, with 9 wickets down: 93
+innings that the model closes at the last ball: 11516
+matches: 6227
+matches with a result and no rain rule: 5815
+matches, odi: 2591
+matches, t20: 3636
+no result, or a result of another kind: 59
+  of those, the model gives the same result: 51
+result and margin reproduced: 5813
+second innings whose recorded target is not the first total plus one: 356
+ties: 58
+skipped: {'fewer than two innings': 130}
+overs with six legal balls: 356131; deliveries needed to bowl them: 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 296457, 7: 49344, 8: 8350, 9: 1551, 10: 332, 11: 69, 12: 16, 13: 5, 14: 6, 15: 1
+overs before the last of an innings with other than six legal balls, by legal balls: 5: 83, 7: 84

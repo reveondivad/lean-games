@@ -1,0 +1,27 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta}
+\definecolor{ink}{HTML}{191919}\definecolor{soft}{HTML}{666666}\definecolor{blue}{HTML}{257DE0}\definecolor{org}{HTML}{F47230}
+\begin{document}
+\begin{tikzpicture}[>=Stealth, font=\footnotesize, text=ink, x=17mm, y=11mm,
+  st/.style={draw=ink, rounded corners=2pt, minimum height=5.5mm, minimum width=11mm, fill=white, inner sep=1pt},
+  win/.style={draw=ink, rounded corners=2pt, minimum height=5.5mm, minimum width=24mm, fill=black!8, inner sep=2pt},
+  ed/.style={->, line width=0.55pt, draw=blue}, cy/.style={->, line width=1.3pt, draw=org}]
+\foreach \a/\la in {0/0, 1/15, 2/30, 3/40} \foreach \b/\lb in {0/0, 1/15, 2/30, 3/40} {
+  \ifnum\a=3 \ifnum\b=3 \node[st, line width=1pt] (n\a\b) at (\a,\b) {deuce}; \else \node[st] (n\a\b) at (\a,\b) {\la--\lb}; \fi
+  \else \node[st] (n\a\b) at (\a,\b) {\la--\lb}; \fi }
+\foreach \a/\an in {0/1, 1/2, 2/3} \foreach \b in {0,1,2,3} { \draw[ed] (n\a\b) -- (n\an\b); }
+\foreach \a in {0,1,2,3} \foreach \b/\bn in {0/1, 1/2, 2/3} { \draw[ed] (n\a\b) -- (n\a\bn); }
+\node[win] (gs) at (4.8,1) {game, server};
+\node[win] (gr) at (1,4.4) {game, receiver};
+\foreach \b in {0,1,2} { \draw[ed] (n3\b) -- (gs); }
+\foreach \a in {0,1,2} { \draw[ed] (n\a3) -- (gr); }
+\node[st, minimum width=22mm] (as) at (4.8,3) {adv.\ server};
+\node[st, minimum width=24mm] (ar) at (3,4.4) {adv.\ receiver};
+\draw[cy] (n33) to[bend left=14] (as); \draw[cy] (as) to[bend left=14] (n33);
+\draw[cy] (n33) to[bend left=14] (ar); \draw[cy] (ar) to[bend left=14] (n33);
+\draw[ed] (as) -- (gs); \draw[ed] (ar) -- (gr);
+\node[font=\scriptsize, text=soft, anchor=west] at (-0.4,-0.75) {An arrow to the right is a point to the server. An arrow upward is a point to the receiver.};
+\node[font=\scriptsize, text=soft, anchor=west] at (-0.4,-1.15) {The thick cycle through deuce is why no clock can fall with every point.};
+\end{tikzpicture}
+\end{document}

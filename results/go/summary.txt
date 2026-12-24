@@ -1,0 +1,9 @@
+go, archive: KGS game records of April 2019 (u-go.net), reference: sgfmill
+games 1255, stones played 234980, files unread 0
+rules named in the records: Chinese 1105, Japanese 139, AGA 11
+final board and area score identical to sgfmill: 1255 of 1255
+stones on board equal stones placed less stones lost: 1255 of 1255
+area margin less territory margin, by the scoring theorem: 0 in 440 games, +1 in 374, -1 in 9, larger in 432 (handicap stones and passes)
+games with a move that only suicide rules allow: 0
+games with an immediate ko recapture: 0
+games with a repeated position, legal by the ko rule and illegal by superko: 0

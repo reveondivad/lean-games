@@ -1,0 +1,13 @@
+rule logic, audit of the Lean source
+rulebook sections audited: 15 (Football, a down, Football, a pass, Chess, Golf, Cricket, Darts, Baseball, Boxing and MMA scoring, Game of Life, Othello, Bridge, Tennis, Soccer, Formula 1, Mahjong)
+tests: 8 (Conflict, Gap, Dead clause, Impossible duty, Circular term, Paying foul, Cliff or reversal, Judgment)
+entries: 37, carried by 51 theorems, each found in the source
+entries by class: clean: 20, repaired: 7, open: 6, measured: 4
+  Conflict: clean: 4, repaired: 4, open: 1
+  Gap: clean: 7, repaired: 1, open: 1
+  Dead clause: clean: 3
+  Impossible duty: clean: 2, repaired: 1
+  Circular term: clean: 1
+  Paying foul: clean: 1, repaired: 1
+  Cliff or reversal: clean: 2, measured: 4
+  Judgment: open: 4

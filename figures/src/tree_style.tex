@@ -1,0 +1,22 @@
+% Shared style for the logic-tree figures. Compile each tree with pdflatex.
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{ink}{HTML}{191919}
+\definecolor{ink2}{HTML}{666666}
+\definecolor{rule}{HTML}{C2C2C2}
+\definecolor{wash}{HTML}{CCE3FD}
+\definecolor{blue}{HTML}{257DE0}
+\definecolor{soft}{HTML}{F4F4F4}
+\tikzset{
+  every node/.style={text=ink, font=\small},
+  given/.style={draw=rule, line width=0.5pt, fill=soft, rounded corners=2pt, align=center, inner sep=5pt},
+  test/.style={draw=ink2, line width=0.5pt, rounded corners=8pt, align=center, inner sep=5pt, minimum width=3.3cm},
+  outcome/.style={fill=wash, rounded corners=2pt, align=center, inner sep=5pt, minimum width=3.6cm},
+  rulecite/.style={font=\scriptsize, text=ink2},
+  flow/.style={-{Stealth[length=4pt]}, draw=ink2, line width=0.6pt},
+  lab/.style={font=\scriptsize, text=ink2, inner sep=2pt},
+  head/.style={font=\small\bfseries, anchor=west},
+}

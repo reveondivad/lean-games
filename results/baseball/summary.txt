@@ -1,0 +1,25 @@
+baseball, archive: Retrosheet game logs 1871 to 2026, one line per team per game
+team lines with every total present: 422387
+balanced under Rule 9.03(c) as written: 419399
+balanced once placed runners are counted: 422117
+lines with a placed runner: 2718
+placed runners per line: 1 on 1950 lines, 2 on 546 lines, 3 on 160 lines, 4 on 50 lines, 5 on 8 lines, 6 on 2 lines, 7 on 2 lines
+games of 2020 to 2026 with a placed runner: 1359 of 15475
+lines with a total missing: 49749
+by decade: complete lines, balanced as written, balanced with placed runners (missing)
+  1870s  0  0  0  (4062)
+  1880s  0  0  0  (17518)
+  1890s  3682  3485  3485  (15254)
+  1900s  9775  9729  9729  (12907)
+  1910s  26646  26637  26637  (2)
+  1920s  24646  24631  24631  (0)
+  1930s  24620  24620  24620  (2)
+  1940s  24752  24752  24752  (0)
+  1950s  24746  24745  24745  (2)
+  1960s  31922  31922  31922  (0)
+  1970s  39610  39610  39610  (2)
+  1980s  40674  40674  40674  (0)
+  1990s  43188  43188  43188  (0)
+  2000s  48582  48582  48582  (0)
+  2010s  48594  48594  48594  (0)
+  2020s  30950  28230  30948  (0)

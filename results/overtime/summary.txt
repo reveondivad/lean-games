@@ -1,0 +1,5 @@
+OVERTIME. seasons 2009 to 2026
+regular season games that went to overtime: 275; of them level at the end: 15 (2012: 1, 2013: 1, 2014: 1, 2016: 2, 2018: 2, 2019: 1, 2020: 1, 2021: 1, 2022: 2, 2025: 1, 2026: 2)
+regular season games with a second overtime period: 0
+postseason games that went to overtime: 17; with a second overtime period: 1 2012_19_BAL_DEN (POST)
+longest clock shown in a regular season overtime, by season: 2009: 900, 2010: 900, 2011: 900, 2012: 900, 2013: 900, 2014: 900, 2015: 900, 2016: 900, 2017: 600, 2018: 600, 2019: 600, 2020: 600, 2021: 600, 2022: 600, 2023: 600, 2024: 600, 2025: 600, 2026: 600

@@ -1,0 +1,7 @@
+connect four, archive: UCI Connect-4 data set (Tromp), 8-ply positions
+archive positions: 67557
+positions the model reaches in 8 plies: 184275, of which nobody has four in a row: 182383
+archive positions that the model also reaches: 67557 of 67557
+reading 'the second player has no immediate win to block': model 155602 positions, 77900 up to left-right reflection, archive holds exactly one of each: False
+reading 'neither player has an immediate win': model 134934 positions, 67557 up to left-right reflection, archive holds exactly one of each: True
+reading 'the first player has no immediate win': model 155241 positions, 77715 up to left-right reflection, archive holds exactly one of each: False

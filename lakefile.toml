@@ -1,0 +1,25 @@
+name = "rulebook"
+version = "0.1.0"
+defaultTargets = ["Rulebook", "Examples", "football-replay", "golf-replay", "chess-replay", "games-replay"]
+
+[[lean_lib]]
+name = "Rulebook"
+
+[[lean_lib]]
+name = "Examples"
+
+[[lean_exe]]
+name = "football-replay"
+root = "Replay.Football"
+
+[[lean_exe]]
+name = "golf-replay"
+root = "Replay.Golf"
+
+[[lean_exe]]
+name = "chess-replay"
+root = "Replay.Chess"
+
+[[lean_exe]]
+name = "games-replay"
+root = "Replay.Games"

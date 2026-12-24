@@ -1,0 +1,42 @@
+ATLAS. Traits read from the Lean source of each rulebook (1 present, 0 absent)
+traits: Play proved to end; Play proved not to end; Play stays legal; Rulings complete or decided; A conflict of clauses proved; Two editions compared; A numeric bound proved; Theorems by evaluation; Theorems by induction; Clauses as a relation; Rules of play as steps; A board and a move generator; A scoring function only
+family A  Shogi              0100000100110
+family A  Checkers           0100000100110
+family A  Xiangqi            0100000100110
+family A  Game of Life       0100000100100
+family A  Tennis             0100000100100
+family A  Go                 0000010100110
+family B  Hex                1010000100110
+family B  Othello            1010000100110
+family B  Drone racing       1010000100100
+family B  Connect Four       1010000100100
+family B  Formula 1          1010010100100
+family B  Dodgeball          1100000100100
+family B  Tag                1110000100100
+family C  Snooker            0000001100100
+family D  Chess              1111111111110
+family D  American football  1111110111100
+family D  Boxing             1111111110100
+family D  Cricket            1111111110100
+family D  Mixed martial arts 1111111110100
+family D  Golf               1011000110100
+family D  Soccer             0110010110100
+family D  Basketball         1110010010100
+family D  Darts              0111001111100
+family D  Baseball           0101000111100
+family E  Mahjong            0000011100001
+family E  Bridge             0000011100001
+family F  Poker              0000000100001
+family A: 6 rulebooks; traits that all members have: Theorems by evaluation; Rules of play as steps
+family A: traits that no member has: Play proved to end; Play stays legal; Rulings complete or decided; A conflict of clauses proved; A numeric bound proved; Theorems by induction; Clauses as a relation; A scoring function only
+family B: 7 rulebooks; traits that all members have: Play proved to end; Theorems by evaluation; Rules of play as steps
+family B: traits that no member has: Rulings complete or decided; A conflict of clauses proved; A numeric bound proved; Theorems by induction; Clauses as a relation; A scoring function only
+family C: 1 rulebooks; traits that all members have: A numeric bound proved; Theorems by evaluation; Rules of play as steps
+family C: traits that no member has: Play proved to end; Play proved not to end; Play stays legal; Rulings complete or decided; A conflict of clauses proved; Two editions compared; Theorems by induction; Clauses as a relation; A board and a move generator; A scoring function only
+family D: 10 rulebooks; traits that all members have: Theorems by induction; Rules of play as steps
+family D: traits that no member has: A scoring function only
+family E: 2 rulebooks; traits that all members have: Two editions compared; A numeric bound proved; Theorems by evaluation; A scoring function only
+family E: traits that no member has: Play proved to end; Play proved not to end; Play stays legal; Rulings complete or decided; A conflict of clauses proved; Theorems by induction; Clauses as a relation; Rules of play as steps; A board and a move generator
+family F: 1 rulebooks; traits that all members have: Theorems by evaluation; A scoring function only
+family F: traits that no member has: Play proved to end; Play proved not to end; Play stays legal; Rulings complete or decided; A conflict of clauses proved; Two editions compared; A numeric bound proved; Theorems by induction; Clauses as a relation; Rules of play as steps; A board and a move generator
+trait counts over the 27 rulebooks: Play proved to end 14; Play proved not to end 16; Play stays legal 15; Rulings complete or decided 8; A conflict of clauses proved 5; Two editions compared 11; A numeric bound proved 8; Theorems by evaluation 26; Theorems by induction 10; Clauses as a relation 4; Rules of play as steps 24; A board and a move generator 7; A scoring function only 3

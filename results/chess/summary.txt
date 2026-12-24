@@ -1,0 +1,11 @@
+perft: 6/6 positions agree three ways (Lean, python-chess, published), 16046250 move sequences counted
+lichess_2013-01_first4000.pgn: 4000/4000 games identical, 262516 positions, 7613202 legal moves compared, mirror test failures 0
+  rulings at the last position: checkmate 1108, fivefold 1, open 2861, stalemate 30
+  archive result where the board decides: 1137/1138
+TCEC_Season_29_Superfinal.pgn: 100/100 games identical, 18554 positions, 551129 legal moves compared, mirror test failures 0
+  rulings at the last position: checkmate 64, open 36
+  archive result where the board decides: 64/64
+random: 300/300 games identical, 135918 positions, 2533129 legal moves compared, mirror test failures 0
+  rulings at the last position: checkmate 55, fivefold 2, seventyfive 217, stalemate 26
+mismatches: 1
+seconds: 184

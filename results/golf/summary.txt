@@ -1,0 +1,5 @@
+hole score names      1928053 checked: 1928053 exact
+Stableford points       39231 checked: 31270 malformed record, 7961 exact
+tournament totals       11227 checked: 11183 exact, 22 playoff holes in to-par, 20 no card, 2 incomplete card
+cut line by event         273 checked: 211 exact, 61 no 36-hole cut, 1 incomplete cards
+cut, player level       28862 checked: 28856 exact, 6 made cut, no round 3

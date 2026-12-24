@@ -1,0 +1,38 @@
+rulebook	test	class	theorems	note
+Football, a down	Conflict	open	FootballGoals.literal_not_consistent, FootballGoals.prioritized_sound	a gain to the goal line is a touchdown and a new series, and no article ranks the two
+Football, a down	Gap	clean	FootballGoals.literal_complete	every gain on every down has a ruling
+Football, a down	Paying foul	clean	FootballGoals.offense_presnap_foul_never_gains	one foul, valued by field position alone
+Football, a pass	Conflict	repaired	Eligibility.articles_alone_conflict, Eligibility.the_word_legally_matters, Eligibility.sound	an end who steps out and returns is eligible under Article 5 and fouls under Article 8, and the word legally separates two items
+Football, a pass	Gap	clean	Eligibility.sound, Eligibility.first_is_rule	all 64 cases of a first touch
+Football, a pass	Dead clause	clean	Eligibility.every_clause_live	each of the five clauses decides a case
+Chess	Conflict	repaired	ChessGoals.literal_not_consistent, ChessGoals.written_sound	mate on the 75th quiet move is a win and a draw without the last sentence of Article 9.6.2
+Chess	Gap	clean	ChessGoals.written_decidedBy	every state has a ruling
+Chess	Impossible duty	clean	ChessLogic.no_deadlock	no legal move is checkmate or stalemate, Articles 5.1.1 and 5.2.1
+Chess	Circular term	clean	ChessLogic.pinned_piece_gives_check	attack does not depend on legality, Articles 3.1.3 and 3.9.1
+Golf	Conflict	clean	GolfGoals.verdict_sound, GolfGoals.cut_sound	match verdict and cut line
+Golf	Gap	clean	GolfGoals.verdict_sound, GolfGoals.cut_sound	match verdict and cut line
+Golf	Cliff or reversal	measured	GolfGoals.cutLine_mono, GolfGoals.madeCut_of_smaller	one stroke at the cut line decides the weekend
+Golf	Judgment	open	Logic.officials_agree_outside_gaps	Rule 20.3 gives uncovered situations to the Committee
+Cricket	Conflict	repaired	CricketLogic.each_law_not_consistent, CricketLogic.bowled_or_caught_settles, CricketLogic.fourteen_pairs_ordered	Laws 32.2, 33.5 and 39.1.2 order 14 of the 28 pairs of dismissals, and 14 have no stated order
+Cricket	Gap	clean	CricketLogic.no_gap, CricketLogic.with_precedence_complete	every combination of the eight Laws has a ruling
+Darts	Conflict	clean	DartsLogic.full_sound	the full bust rule
+Darts	Gap	repaired	DartsLogic.short_not_complete, DartsLogic.full_sound	zero without a double has no ruling in the short bust rule
+Darts	Impossible duty	repaired	DartsLogic.short_strands, DartsLogic.full_can_end	a player left on 1 can never finish, and the full rule never leaves 1
+Baseball	Conflict	clean	BaseballLogic.sound	the third strike, Rules 5.05(a)(2), 5.09(a)(2) and 5.09(a)(3)
+Baseball	Gap	clean	BaseballLogic.sound	the third strike
+Baseball	Dead clause	clean	BaseballLogic.every_clause_live	each clause decides a case
+Baseball	Judgment	open	Logic.officials_agree_outside_gaps	Rule 8.01(c) gives uncovered points to the umpire
+Boxing and MMA scoring	Conflict	repaired	ScorecardLogic.at_least_two_not_consistent, ScorecardLogic.exactly_two_decides	three level cards have two names if two judges means at least two
+Boxing and MMA scoring	Gap	clean	ScorecardLogic.exactly_two_sound	all 27 sets of three cards
+Boxing and MMA scoring	Dead clause	clean	ScorecardLogic.every_result_occurs	each of the six results occurs
+Boxing and MMA scoring	Cliff or reversal	measured	Scorecard.more_rounds_can_lose	a fighter can win more rounds on every card and lose
+Boxing and MMA scoring	Judgment	open	Scorecard.decision_symmetric, Scorecard.decision_ignores_order	the cards are judgments, and the theorems hold for every card
+Game of Life	Conflict	clean	LifeLogic.sentences_no_conflict	the four sentences
+Game of Life	Gap	open	LifeLogic.sentences_gaps, LifeLogic.sentences_not_complete, LifeLogic.default_gives_the_rule	8 of 18 cases have no sentence, and the reader keeps an empty cell empty
+Othello	Impossible duty	clean	OthelloLogic.no_deadlock	a player with no move passes, or the game is over
+Bridge	Paying foul	repaired	Bridge.old_sacrifice, Bridge.new_sacrifice	a sacrifice over a grand slam paid with two tricks before 1987 and needs five since
+Bridge	Cliff or reversal	measured	BridgeLogic.the_line_is_a_cliff, Bridge.every_trick_counts	the trick that makes the contract is worth 120 to 3,380 points, another trick as little as 20
+Tennis	Cliff or reversal	measured	Tennis.fewer_points_can_win	the winner can win fewer points
+Soccer	Judgment	open	Logic.one_offense_punished, Logic.ranking_decides	Law 5 punishes the more serious of two offenses, and the referee ranks them
+Formula 1	Cliff or reversal	clean	FormulaOne.better_place_scores_more	a better place never scores less
+Mahjong	Cliff or reversal	clean	Mahjong.han_monotone	more han never scores less

@@ -1,0 +1,28 @@
+FOOTBALL. What the differences change (check D is down and distance, P is a foul before the snap)
+D one yard: same down: 367
+P first-down edge: model down 1, record down 2: 8
+P first-down edge: model down 1, record down 3: 18
+P first-down edge: model down 1, record down 4: 5
+P first-down edge: model down 2, record down 1: 1
+P one yard: same down: 330
+
+POKER. Hands whose recorded stacks differ from the model
+hands: 9, chips missing from the record per hand: [0, 1], seats that differ per hand: [1, 2]
+model stacks sum to zero net in every hand; largest win among these hands: 3425000 chips
+
+GOLF. The cut at low 65 and ties against low 70 and ties, same 36-hole scores
+events ruled at low 65 and ties: 179, players with two full rounds: 25038, inside the line at 65: 12979
+players inside the line at 70 and outside the line at 65: 706
+per event: mean 3.94, median 0, highest 25 (Cognizant Classic in The Palm Beaches 2025)
+events where both rules draw the same line: 123, one stroke apart: 56, two or more: 0
+
+CHESS. Positions that had occurred three times, or with fifty moves on the clock, from which a move was played
+lichess: games: 4000
+lichess: a draw could be claimed and play went on: 45
+lichess: fifty moves reached and play went on: 1
+lichess: threefold reached and play went on: 45
+lichess:   of those, ended drawn: 24
+lichess:   of those, ended with a winner: 21
+lichess:   of those, the loser had been able to claim: 11
+tcec: games: 100
+

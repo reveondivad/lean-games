@@ -1,0 +1,29 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{helvet}\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning}
+\definecolor{ink}{HTML}{191919}\definecolor{soft}{HTML}{666666}\definecolor{blue}{HTML}{257DE0}\definecolor{org}{HTML}{F47230}
+\begin{document}
+\begin{tikzpicture}[>=Stealth, font=\small, text=ink,
+  st/.style={draw=ink, rounded corners=3pt, minimum height=8mm, minimum width=17mm, fill=white, align=center},
+  cl/.style={draw=ink, circle, minimum size=7mm, inner sep=0pt, fill=white},
+  ed/.style={->, line width=0.7pt, draw=blue}, lab/.style={font=\footnotesize, text=ink}, note/.style={font=\scriptsize, text=soft}]
+\node[st] (free) at (-0.6,-1.5) {free ball};
+\node[st] (red) at (3.6,1.5) {red is on\\[-1pt]{\scriptsize $r$ reds left}};
+\node[st] (col) at (3.6,-1.5) {color is on\\[-1pt]{\scriptsize $r$ reds left}};
+\draw[ed] (free) -- node[lab, above] {pot 1} (col);
+\draw[ed] (red.south west) to[bend right=20] node[lab, left, pos=0.4] {pot 1, $r \to r-1$} (col.north west);
+\draw[ed] (col.north east) to[bend right=20] node[lab, right] {pot 2 to 7, if $r>0$} (red.south east);
+\node[cl] (c6) at (7.4,-1.5) {6};
+\draw[ed] (col) -- node[lab, above] {pot 2 to 7} node[lab, below] {if $r=0$} (c6);
+\foreach \k/\v/\x in {5/2/8.7, 4/3/10.0, 3/4/11.3, 2/5/12.6, 1/6/13.9, 0/7/15.2} {
+  \node[cl] (c\k) at (\x,-1.5) {\k};
+}
+\foreach \a/\b/\v in {6/5/2, 5/4/3, 4/3/4, 3/2/5, 2/1/6, 1/0/7} {
+  \draw[ed] (c\a) -- node[lab, above] {\v} (c\b);
+}
+\node[note] at (11.3,-2.35) {colors still to clear, with the value of the next pot above each arrow};
+\node[note, align=left, anchor=west] at (7.0,1.5) {\textbf{bound} on what can still be scored\\free ball: $8+8r+27$\qquad red on: $8r+27$\\color on: $7+8r+27$\qquad $k$ colors left: $\sum$ of their values};
+\node[note] at (-0.6,-2.2) {start after a foul};
+\node[note] at (3.6,2.25) {start of a normal break, $r=15$};
+\end{tikzpicture}
+\end{document}

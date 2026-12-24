@@ -1,0 +1,19 @@
+eligibility, archive: nflverse play-by-play, seasons 2009 to 2026
+plays whose record says that a player is or reports as eligible: 12723
+  numbers named in those sentences: ineligible number: 13195, eligible number: 305
+  by season: 2009: 303, 2010: 308, 2011: 437, 2012: 473, 2013: 484, 2014: 546, 2015: 628, 2016: 946, 2017: 610, 2018: 667, 2019: 919, 2020: 622, 2021: 842, 2022: 789, 2023: 678, 2024: 928, 2025: 1688, 2026: 855
+plays whose record says that a player reports as ineligible: 2
+completed passes to a player with an ineligible number, no foul called: 121
+  the model rules the catch legal, the player reported as eligible: 53
+  the model rules the catch legal, the pass was tipped first: 19
+  the model rules a foul, the record shows no report and no tip: 49
+  touchdown catches by a player who reported: 40
+fouls for illegal touching of a forward pass: 140 (on an ineligible number: 30, on an eligible number: 110)
+  fouls on an eligible number where the record says the receiver had been out of bounds: 2
+  declined or offset: 44, no yards given: 1
+  enforced with yards: 95, of which the yards are those the model rules: 91
+    from 2016, eligible number: 0 yards: 41
+    from 2016, ineligible number: 5 yards: 6, 4 yards, model five 5: 1
+    to 2015, eligible number: 5 yards: 42, 6 yards, model down 5: 2, 0 yards, model down 5: 1
+    to 2015, ineligible number: 5 yards: 2
+fouls for an ineligible player downfield on a pass: 926 (ineligible number, no report: 917, eligible number: 9)

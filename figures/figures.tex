@@ -1,0 +1,73 @@
+% All figures and the table with captions, ready to paste into a paper.
+% Compile with pdflatex from this folder.
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\begin{document}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig1_nfl_logic_tree.pdf}
+\caption{We model two pieces of the 2026 NFL rulebook as decision procedures.
+Panel (a) gives the situation after a run or pass that the offense keeps.
+Panel (b) gives the situation after a 5-yard foul before the snap.
+Gray numbers cite the rule, section and article that each branch encodes.}
+\label{fig:nfl-tree}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig2_nfl_scores.pdf}
+\caption{Panel (a) shows every pair of point totals up to 12 and marks the pairs that no sequence of scores can produce.
+Lean proves that a team holds exactly 1 point only when its opponent holds 6, or 8 or more.
+Panel (b) shows the final scores of 1,648 games from 2021 to 2026.
+The model reproduces every one of them from its scoring events.}
+\label{fig:nfl-scores}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig3_nfl_differences_by_season.pdf}
+\caption{The differences between the model and the record keep a steady rate across six seasons.
+Panel (a) counts runs and passes whose recorded next spot sits one yard from the spot the model gives.
+Panel (b) counts 5-yard fouls before the snap.
+Blue marks a spot one yard off with the same down.
+Orange marks a first down in the model where the record shows one yard to go.
+Both classes come from a record kept in whole yards.}
+\label{fig:nfl-differences}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig4_golf_logic_tree.pdf}
+\caption{We model match play and the 36-hole cut as decision procedures.
+Panel (a) follows Rule 3.2 of the Rules of Golf.
+Panel (b) follows the published cut rules of the PGA TOUR and the four major championships.
+Gray numbers cite the rule that each step encodes.}
+\label{fig:golf-tree}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig5_golf_match_results.pdf}
+\caption{An 18-hole match can end in exactly 18 ways.
+Lean proves that the winner's lead is one or two more than the holes left to play and never more than the holes played.
+Each blue cell carries the result as golfers write it.}
+\label{fig:golf-match}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\linewidth]{fig6_golf_cut_lines.pdf}
+\caption{The cut line that the Lean model computes equals the cut line in the record for 211 of 212 tournaments with a 36-hole cut from 2021 to 2026.
+Marker area grows with the number of tournaments at that point.
+The one exception is an event where the archive holds incomplete scorecards for two players who made the cut.}
+\label{fig:golf-cut}
+\end{figure}
+
+\input{tables/agreement}
+
+\end{document}

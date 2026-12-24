@@ -1,0 +1,3 @@
+snooker, reference: independent simulation on 20,000 random breaks (no archive)
+breaks compared: 20000, identical: 20000
+legal breaks 14792, highest 145, illegal 5208

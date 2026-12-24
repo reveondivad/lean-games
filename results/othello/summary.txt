@@ -1,0 +1,3 @@
+othello, archive: WTHOR base, tournament games of 2021 to 2023
+games 4532, moves replayed 271244, passes the model inserted 5955
+all moves legal and final count equal: 4532

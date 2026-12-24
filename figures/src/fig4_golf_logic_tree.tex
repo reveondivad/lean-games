@@ -1,0 +1,44 @@
+\documentclass[border=4pt]{standalone}
+\input{tree_style}
+\begin{document}
+\begin{tikzpicture}[node distance=5.5mm and 9mm]
+% ---------- (a) match play ----------
+\node[head] (ha) at (0,0) {(a) Match play over $N$ holes};
+\node[given, below=4mm of ha.south west, anchor=north west] (a0) {start tied, $k = 0$ holes played, lead $\ell = 0$};
+\node[given, below=of a0] (a1) {play a hole, $k \leftarrow k+1$\\ win $\ell+1$,\quad tie $\ell$,\quad loss $\ell-1$};
+\node[test, below=of a1] (a2) {$|\ell| > N - k$ ?};
+\node[test, below=of a2] (a3) {$k = N$ ?};
+\node[outcome, right=of a2] (o1) {match won,\\ ``$|\ell|$ and $N-k$''};
+\node[outcome, right=of a3] (o2) {match tied,\\ extra holes or a tie};
+\node[rulecite, right=1mm of o1] {3.2a(3)};
+\node[rulecite, right=1mm of o2] {3.2a(4)};
+\node[rulecite, right=1mm of a1] {3.2a(1), (2)};
+\draw[flow] (a0) -- (a1);
+\draw[flow] (a1) -- (a2);
+\draw[flow] (a2) -- node[lab, right] {no} (a3);
+\draw[flow] (a2) -- node[lab, above] {yes} (o1);
+\draw[flow] (a3) -- node[lab, above] {yes} (o2);
+\draw[flow] (a3.west) -- node[lab, above] {no} ++(-9mm,0) |- (a1.west);
+
+% ---------- (b) the cut ----------
+\node[head] (hb) at (11.4,0) {(b) The 36-hole cut, ``low $n$ and ties''};
+\node[given, below=4mm of hb.south west, anchor=north west] (b0) {two-round scores of the field};
+\node[given, below=of b0] (b1) {line $L$ = lowest score with at least\\ $n$ players at or below it};
+\node[test, below=of b1] (b2) {ten-shot clause ?};
+\node[test, below=10mm of b2] (b3) {score $\le L$ ?};
+\node[outcome, below=of b3] (b4) {plays rounds 3 and 4};
+\node[given, right=of b2] (c2) {$L \leftarrow \max(L,\ \mathsf{leader} + 10)$};
+\node[outcome, right=of b3] (o3) {misses the cut};
+\node[rulecite, align=left, anchor=north west] at ($(b4.south west)+(0,-3mm)$)
+  {$n = 65$ at full-field events,\ \ 70 at The Open and the PGA Championship,\\
+   60 at the U.S. Open,\ \ 50 at the Masters,\ \ 50 with the ten-shot clause\\
+   at the three player-hosted Signature Events};
+\draw[flow] (b0) -- (b1);
+\draw[flow] (b1) -- (b2);
+\draw[flow] (b2) -- node[lab, left, pos=0.3] {no} (b3);
+\draw[flow] (b2) -- node[lab, above] {yes} (c2);
+\draw[flow] (c2.south) |- ($(b2.south)!0.62!(b3.north)$);
+\draw[flow] (b3) -- node[lab, right] {yes} (b4);
+\draw[flow] (b3) -- node[lab, above] {no} (o3);
+\end{tikzpicture}
+\end{document}

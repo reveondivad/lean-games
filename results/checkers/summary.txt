@@ -1,0 +1,5 @@
+checkers, archive: Open Checkers Archive 2.0, games from 1841 on
+games 22621, moves replayed 1158096, games from a set position skipped 0
+positions where a capture was compulsory: 304739
+every recorded move is legal: 22621
+games played until a side cannot move, board result against recorded result: 0-1 recorded as 0-1: 2

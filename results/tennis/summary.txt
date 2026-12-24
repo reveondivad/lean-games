@@ -1,0 +1,12 @@
+tennis, archive: Match Charting Project, men's points 2020s
+matches 3671, points 603190, skipped for unreadable fields 2
+every point reproduced: 3655 matches
+record and model part ways: 16 matches
+points before the first difference, all matches: 600984 of 603190
+deciding-set rule that reproduced the match: tie-break to 7 at 6 all 3609, tie-break to 10 at 6 all 45, match tie-break to 10 1
+completed matches 3596, won with fewer points than the loser 200
+point margin of the winner: lowest -17, median 15, highest 46
+winner behind on points by 1 to 2: 65, by 3 to 5: 72, by 6 to 10: 48, by more than 10: 15; level on points: 45
+best of three: 144 of 2709 won with fewer points; best of five: 56 of 887
+largest deficit of a winner: 17 points in match 20250228-M-Lugano_CH-QF-Murphy_Cassone-Luca_Van_Assche (193 points played)
+matches reproduced only with a best-of other than the one the archive lists: 16

@@ -1,0 +1,33 @@
+\documentclass[tikz,border=6pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta,positioning,fit}
+\definecolor{bl}{HTML}{257de0}
+\definecolor{og}{HTML}{f47230}
+\definecolor{wash}{HTML}{cce3fd}
+\definecolor{gy}{HTML}{efefef}
+\begin{document}
+\begin{tikzpicture}[
+  box/.style={draw=black!70, rounded corners=2pt, minimum height=11mm, text width=33mm, align=center, font=\small, fill=gy},
+  lean/.style={box, fill=wash, draw=bl},
+  result/.style={box, fill=white, draw=og, thick},
+  arr/.style={-{Stealth[length=2.2mm]}, thick, draw=black!70},
+  lab/.style={font=\scriptsize, text=black!75}]
+\node[box] (rules) {Rule text\\(articles and tables)};
+\node[lean, right=14mm of rules] (model) {Lean model\\(one file per game)};
+\node[result, right=14mm of model] (thm) {Theorems\\(every case of the model)};
+\node[lean, below=13mm of model] (runner) {Replay runner\\(compiled from the model)};
+\node[box, left=14mm of runner] (record) {Public record\\(plays, moves, scores)};
+\node[box, below=9mm of record] (ref) {Reference program\\(independent code)};
+\node[result, right=14mm of runner] (diff) {Classified differences\\(model, harness, record, rule)};
+\draw[arr] (rules) -- node[lab, above] {write} (model);
+\draw[arr] (model) -- node[lab, above] {prove} (thm);
+\draw[arr] (model) -- node[lab, right] {compile} (runner);
+\draw[arr] (record) -- node[lab, above] {replay} (runner);
+\draw[arr] (ref.east) -| node[lab, pos=0.25, above] {compare} (runner.south);
+\draw[arr] (runner) -- node[lab, above] {compare} (diff);
+\draw[arr, dashed] (diff.north) -- node[lab, right] {restate} (thm.south);
+\draw[arr, dashed] (diff.south) |- ++(-20mm,-9mm) -| node[lab, pos=0.25, below] {repair the model or the harness} ([xshift=6mm]runner.south);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,44 @@
+check	season	class	count
+B	2021	malformed record	7254
+B	2022	malformed record	8082
+B	2023	malformed record	7994
+B	2024	malformed record	7940
+B	2025	exact	7961
+C	2021	exact	37
+C	2021	no 36-hole cut	8
+C	2022	exact	37
+C	2022	no 36-hole cut	8
+C	2023	exact	35
+C	2023	no 36-hole cut	9
+C	2024	exact	34
+C	2024	incomplete cards	1
+C	2024	no 36-hole cut	12
+C	2025	exact	34
+C	2025	no 36-hole cut	12
+C	2026	exact	34
+C	2026	no 36-hole cut	12
+C-players	2021	exact	5208
+C-players	2021	made cut, no round 3	1
+C-players	2022	exact	5169
+C-players	2022	made cut, no round 3	1
+C-players	2023	exact	4949
+C-players	2023	made cut, no round 3	1
+C-players	2024	exact	4566
+C-players	2024	made cut, no round 3	1
+C-players	2025	exact	4613
+C-players	2025	made cut, no round 3	1
+C-players	2026	exact	4351
+C-players	2026	made cut, no round 3	1
+S	2021	exact	317082
+S	2022	exact	329325
+S	2023	exact	325245
+S	2024	exact	322924
+S	2025	exact	322177
+S	2026	exact	311300
+T	2025	exact	5813
+T	2025	incomplete card	2
+T	2025	no card	1
+T	2025	playoff holes in to-par	14
+T	2026	exact	5370
+T	2026	no card	19
+T	2026	playoff holes in to-par	8

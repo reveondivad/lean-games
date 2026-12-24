@@ -1,0 +1,7 @@
+situation	menu	runs_on_menu	snaps	league_run_share	epa_run	n_run	epa_dropback	n_dropback	diff	lo	hi	success_run	success_dropback	success_diff	success_lo	success_hi	menu_leans	record_pays	verdict
+first10	1,2,7	2	250535	0.4853	-0.0666	121574	0.0762	128961	-0.1428	-0.1505	-0.1352	0.3621	0.5003	-0.1382	-0.1422	-0.1342	run	pass	against the card
+secondShort	3,10,12	1	32583	0.6203	0.0097	20210	0.0496	12373	-0.0399	-0.0630	-0.0189	0.5548	0.5519	0.0028	-0.0082	0.0128	pass	pass	with the card
+third12	1,3,4	3	25865	0.5571	-0.0136	14410	-0.0154	11455	0.0018	-0.0318	0.0350	0.6654	0.5669	0.0985	0.0865	0.1109	run	neither	no clear difference
+third36	5,7,8	0	43279	0.1033	-0.0219	4470	0.0427	38809	-0.0646	-0.1066	-0.0211	0.4215	0.4796	-0.0581	-0.0733	-0.0421	pass	pass	with the card
+third7	6,9,11	0	63330	0.0721	-0.1919	4569	0.0059	58761	-0.1977	-0.2278	-0.1668	0.2281	0.3420	-0.1140	-0.1270	-0.1004	pass	pass	with the card
+redZone	3,8,9	1	91875	0.4405	0.0057	40473	0.0655	51402	-0.0598	-0.0774	-0.0418	0.4466	0.4308	0.0158	0.0090	0.0226	pass	pass	with the card

@@ -1,0 +1,22 @@
+id	class	detail
+2021-401267206	plays	model 86-95 in 4 periods (ok), plays 85-95, record 86-95 in 4 periods, season type 2
+2022-401359840	plays	model 107-86 in 4 periods (ok), plays 109-88, record 107-86 in 4 periods, season type 2
+2022-401360093	plays	model 99-106 in 4 periods (ok), plays 99-108, record 99-106 in 4 periods, season type 2
+2022-401360543	score	model 102-109 in 4 periods (ok), plays 102-109, record 102-111 in 4 periods, season type 2
+2023-401468281	plays	model 106-113 in 4 periods (ok), plays 104-113, record 106-113 in 4 periods, season type 2
+2023-401468511	plays	model 132-123 in 6 periods (ok), plays 132-125, record 132-123 in 6 periods, season type 2
+2023-401468786	score	model 89-85 in 3 periods (stopped while live), plays 89-85, record 113-119 in 4 periods, season type 2
+2023-401469149	score	model 124-129 in 4 periods (ok), plays 124-129, record 124-131 in 4 periods, season type 2
+2023-401469200	score	model 123-136 in 4 periods (ok), plays 123-136, record 123-139 in 4 periods, season type 2
+2024-401584717	plays	model 113-106 in 4 periods (ok), plays 120-106, record 113-106 in 4 periods, season type 2
+2024-401585363	score	model 91-118 in 4 periods (ok), plays 91-118, record 95-118 in 4 periods, season type 2
+2024-401585387	plays	model 106-110 in 4 periods (ok), plays 103-110, record 106-110 in 4 periods, season type 2
+2024-401585411	plays	model 121-113 in 4 periods (ok), plays 118-113, record 121-113 in 4 periods, season type 2
+2024-401585412	plays	model 133-126 in 4 periods (ok), plays 131-126, record 133-126 in 4 periods, season type 2
+2024-401585413	plays	model 116-93 in 4 periods (ok), plays 114-90, record 116-93 in 4 periods, season type 2
+2024-401616465	plays	model 111-100 in 4 periods (ok), plays 116-100, record 111-100 in 4 periods, season type 2
+2025-401704638	plays	model 104-140 in 4 periods (ok), plays 104-139, record 104-140 in 4 periods, season type 2
+2025-401704805	plays	model 114-110 in 4 periods (ok), plays 114-112, record 114-110 in 4 periods, season type 2
+2025-401752955	periods	model 41-32 in 1 periods (stopped while live), plays 41-32, record 41-32 in 1 periods, season type 2
+2025-401752956	periods	model 42-35 in 1 periods (stopped while live), plays 42-35, record 42-35 in 1 periods, season type 2
+2025-401752957	periods	model 25-41 in 1 periods (stopped while live), plays 25-41, record 25-41 in 1 periods, season type 2

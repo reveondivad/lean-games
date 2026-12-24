@@ -1,0 +1,9 @@
+number	line	group_a	group_b	seasons	epa_a	n_a	epa_b	n_b	diff	lo	hi	verdict	without_the_cue	cue_effect	cue_lo	cue_hi
+06	RB Slip Screen, 'Invite the rush'	screens to a back against five or more rushers	screens to a back against four or fewer	2018 to 2025	0.0223	1190	-0.0161	4099	0.0384	-0.0436	0.1201	no clear difference				
+06	RB Slip Screen, IF rushers hang back, go to Dagger	the dig against four or fewer rushers	screens to a back against four or fewer	2018 to 2025	0.2303	7792	-0.0161	4099	0.2464	0.2038	0.2902	with the card	0.2322	0.0142	-0.0854	0.1185
+12	Four Verticals, IF defense drops four deep, go to Slant / Flat	slant and flat routes against Cover 4	go routes against Cover 4	2018 to 2025	0.0706	3617	0.2605	1271	-0.1899	-0.2965	-0.0864	against the card	-0.1626	-0.0273	-0.1404	0.0817
+09	Smash, IF both safeties stay deep, go to Inside Zone; 2-Man, IF they run at the light box	inside runs on first and ten against six or fewer in the box	inside runs on first and ten against seven or more	2016 to 2025	-0.0440	12270	-0.0886	17374	0.0446	0.0309	0.0575	with the card				
+menu	2nd & short lists Boot Flood	play action dropbacks on second and short	other dropbacks on second and short	2022 to 2026	0.0877	1085	0.0222	2400	0.0654	-0.0096	0.1398	no clear difference				
+menu	2nd & short lists Four Verticals	go routes on second and short	other dropbacks on second and short	2018 to 2025	0.3027	470	0.0534	5364	0.2492	0.1305	0.3705	with the card				
+menu	3rd & 7+ lists RB Slip Screen	screens to a back on third and seven or more	other dropbacks on third and seven or more	2018 to 2025	-0.1421	857	-0.0068	25062	-0.1352	-0.2205	-0.0427	against the card				
+menu	3rd & 3-6 lists Bubble Screen	screens to a wide receiver on third and three to six	other dropbacks on third and three to six	2018 to 2025	0.0565	218	0.0372	17253	0.0193	-0.1743	0.2162	no clear difference				

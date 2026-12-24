@@ -1,0 +1,30 @@
+check	season	tournament	player	input	lean_model	record
+B	2021	Barracuda Championship		7254 rows, pars [np.int32(-5), np.int32(-2), np.int32(0), np.int32(3), np.int32(7)]	MALFORMED	
+B	2022	Barracuda Championship		8082 rows, pars [np.int32(-5), np.int32(-2), np.int32(0), np.int32(3), np.int32(7)]	MALFORMED	
+B	2023	Barracuda Championship		7994 rows, pars [np.int32(-5), np.int32(-2), np.int32(0), np.int32(3), np.int32(4), np.int32(7)]	MALFORMED	
+B	2024	Barracuda Championship		7940 rows, pars [np.int32(-5), np.int32(-2), np.int32(0), np.int32(3), np.int32(7)]	MALFORMED	
+T	2025	Sony Open in Hawaii	3792	72 holes	264 -16	264 -18
+T	2025	Sony Open in Hawaii	4408316	72 holes	264 -16	264 -17
+T	2025	Mexico Open at VidantaWorld	9525	72 holes	264 -20	264 -21
+T	2025	THE PLAYERS Championship	3470	72 holes	276 -12	276 -11
+T	2025	THE PLAYERS Championship	10166	72 holes	276 -12	276 -9
+T	2025	RBC Heritage	4848	72 holes	267 -17	267 -18
+T	2025	ONEflight Myrtle Beach Classic	4251	72 holes	269 -15	269 -16
+T	2025	RBC Canadian Open	4251	72 holes	262 -18	262 -19
+T	2025	RBC Canadian Open	6001	10 holes	39 0	36 1
+T	2025	Rocket Classic	5080439	72 holes	266 -22	266 -24
+T	2025	Rocket Classic	11101	72 holes	266 -22	266 -23
+T	2025	Rocket Classic	3449	72 holes	266 -22	266 -21
+T	2025	FedEx St. Jude Championship	569	72 holes	264 -16	264 -18
+T	2025	FedEx St. Jude Championship	10166	72 holes	264 -16	264 -17
+T	2025	World Wide Technology Championship	1264	24 holes	107 10	103 11
+T	2025	Hero World Challenge	5860	72 holes	266 -22	266 -23
+T	2026	WM Phoenix Open	4690755	72 holes	268 -16	268 -17
+T	2026	Arnold Palmer Invitational pres. by Mastercard	9025	72 holes	273 -15	273 -14
+T	2026	RBC Heritage	9037	72 holes	266 -18	266 -19
+T	2026	Charles Schwab Challenge	5409	72 holes	268 -12	268 -13
+T	2026	Travelers Championship	4364873	72 holes	259 -21	259 -22
+T	2026	ISCO Championship	9658	72 holes	264 -16	264 -15
+T	2026	World Wide Technology Championship	5211425	72 holes	265 -23	265 -25
+T	2026	World Wide Technology Championship	5077389	72 holes	265 -23	265 -24
+C	2024	THE CJ CUP Byron Nelson		low 65 and ties	137	136

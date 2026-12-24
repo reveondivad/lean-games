@@ -1,0 +1,44 @@
+KICKOFF. 45088 kickoffs from the standard line with no penalty, seasons 2009 to 2026
+left out before the comparison: kick moved by an earlier penalty: 548, onside kick: 1072, penalty on the kick: 2285, safety kick: 485
+kick line and spot agree with the edition in force: 44935 of 45088
+differences by class: kick line off the edition, record or penalty carried over: 134, next series starts off the spot, penalty after the kick or record: 17, no drive start in the record, record: 2
+kickoffs that end dead (touchback or fair catch): 23520; of them fair catches 125, touchbacks after a bounce 197
+share of dead kickoffs that each edition explains, by season (edition order nfl1994, nfl2011, nfl2016, nfl2023, nfl2024, nfl2025)
+  2009  n   412   97.6    2.4    0.0    0.0    0.0    0.0   in force nfl1994
+  2010  n   416   97.6    2.4    0.0    0.0    0.0    0.0   in force nfl1994
+  2011  n  1145    0.3   99.6    0.1    0.1    0.0    0.0   in force nfl2011
+  2012  n  1170    0.3   99.5    0.2    0.0    0.0    0.0   in force nfl2011
+  2013  n  1323    0.0   99.9    0.2    0.1    0.0    0.0   in force nfl2011
+  2014  n  1327    0.2   99.8    0.2    0.2    0.0    0.0   in force nfl2011
+  2015  n  1499    0.0  100.0    0.2    0.0    0.0    0.0   in force nfl2011
+  2016  n  1531    0.0    0.0   99.7   99.7    0.0    0.0   in force nfl2016
+  2017  n  1467    0.0    0.1   99.7   99.7    0.0    0.0   in force nfl2016
+  2018  n  1608    0.0    0.2   99.6   99.6    0.0    0.0   in force nfl2016
+  2019  n  1617    0.0    0.1   99.7   99.6    0.0    0.0   in force nfl2016
+  2020  n  1746    0.0    0.0   99.8   99.8    0.0    0.0   in force nfl2016
+  2021  n  1649    0.0    0.1   99.9   99.9    0.0    0.0   in force nfl2016
+  2022  n  1664    0.0    0.0   99.9   99.9    0.0    0.0   in force nfl2016
+  2023  n  2131    0.0    0.0   95.9  100.0    0.0    0.0   in force nfl2023
+  2024  n  1852    0.0    2.3    0.0    0.0   99.9    2.3   in force nfl2024
+  2025  n   599    0.0   14.2    0.0    0.0   14.2  100.0   in force nfl2025
+  2026  n   364    0.0   19.2    0.0    0.0   19.2  100.0   in force nfl2025
+seasons in which the edition in force explains the most dead kickoffs: 18 of 18
+regular season by year: kickoffs, touchback share, fair catch share, return share, mean start of the next series
+  2009   2424   16.5    0.5   81.8   26.2
+  2010   2469   16.8    0.2   81.6   26.4
+  2011   2466   45.2    0.0   53.8   22.1
+  2012   2538   45.5    0.1   53.9   22.0
+  2013   2590   50.5    0.2   48.4   22.0
+  2014   2501   52.3    0.2   47.1   21.8
+  2015   2523   58.2    0.1   41.2   21.4
+  2016   2519   60.1    0.0   39.2   24.8
+  2017   2460   58.7    0.1   40.7   24.7
+  2018   2558   62.6    0.1   36.9   25.4
+  2019   2518   62.9    0.1   36.3   25.2
+  2020   2660   63.4    0.0   36.1   25.3
+  2021   2704   59.1    0.0   40.0   25.1
+  2022   2624   61.4    0.0   37.8   25.3
+  2023   2630   74.9    3.3   21.4   25.1
+  2024   2739   65.8    0.0   33.0   29.7
+  2025   2724   21.1    0.0   75.9   30.8
+  2026   2269   16.4    0.0   80.9   30.5

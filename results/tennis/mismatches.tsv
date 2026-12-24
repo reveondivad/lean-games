@@ -1,0 +1,33 @@
+id	class	detail
+20251221-M-NextGen_Finals-F-Alexander_Blockx-Learner_Tien	first difference at point	19	after 0,0,1,1,1 record says 0,0,2,1,2 model says 0,0,1,1,1
+20251219-M-NextGen_Finals-RR-Nishesh_Basavareddy-Justin_Engel	first difference at point	8	after 0,0,0,0,1 record says 0,0,1,0,2 model says 0,0,0,0,1
+20251218-M-NextGen_Finals-RR-Rafael_Jodar-Nicolai_Budkov_Kjaer	first difference at point	27	after 0,0,1,3,1 record says 0,1,0,0,2 model says 0,0,1,4,2
+20251217-M-NextGen_Finals-RR-Rafael_Jodar-Learner_Tien	first difference at point	14	after 0,0,0,1,2 record says 0,0,1,1,1 model says 0,0,0,1,2
+20251217-M-NextGen_Finals-RR-Dino_Prizmic-Nishesh_Basavareddy	first difference at point	29	after 0,0,2,2,1 record says 0,0,2,3,2 model says 0,0,2,2,1
+20241220-M-NextGen_Finals-RR-Nishesh_Basavareddy-Luca_Van_Assche	first difference at point	8	after 0,0,0,0,1 record says 0,0,1,0,2 model says 0,0,0,0,1
+20241219-M-NextGen_Finals-RR-Nishesh_Basavareddy-Juncheng_Shang	first difference at point	33	after 0,0,3,3,1 record says 0,0,3,3,2 model says 0,0,3,3,1
+20241219-M-NextGen_Finals-RR-Learner_Tien-Joao_Fonseca	first difference at point	8	after 0,0,0,0,1 record says 0,0,0,1,2 model says 0,0,0,0,1
+20241219-M-NextGen_Finals-RR-Arthur_Fils-Jakub_Mensik	first difference at point	17	after 0,0,1,1,1 record says 0,0,2,1,2 model says 0,0,1,1,1
+20241218-M-NextGen_Finals-RR-Juncheng_Shang-Luca_Van_Assche	first difference at point	33	after 0,0,3,3,1 record says 0,0,3,3,2 model says 0,0,3,3,1
+20241218-M-NextGen_Finals-RR-Arthur_Fils-Joao_Fonseca	first difference at point	33	after 0,0,3,3,1 record says 0,0,3,3,2 model says 0,0,3,3,1
+20241218-M-NextGen_Finals-RR-Alex_Michelsen-Nishesh_Basavareddy	first difference at point	29	after 0,0,1,3,1 record says 0,0,2,3,2 model says 0,0,1,3,1
+20230227-M-Dubai-R32-Alejandro_Davidovich_Fokina-Malek_Jaziri	first difference at point	5	after 0,0,0,0,1 record says 0,0,0,0,1 model says 0,0,1,0,2
+20220812-M-Canada_Masters-QF-Hubert_Hurkacz-Nick_Kyrgios	first difference at point	5	after 0,0,0,0,1 record says 0,0,0,0,1 model says 0,0,1,0,2
+20220703-M-Wimbledon-R16-Jannik_Sinner-Carlos_Alcaraz	first difference at point	206	after 3,0,0,0,1 record says 3,0,1,0,2 model says 3,0,0,0,1
+20211109-M-NextGen_Finals-RR-Hugo_Gaston-Sebastian_Korda	first difference at point	8	after 0,0,0,0,1 record says 0,0,0,1,2 model says 0,0,0,0,1
+20240529-M-Roland_Garros-R64-Andrey_Rublev-Pedro_Martinez	listed best-of is wrong		reproduced with the other length
+20230906-M-US_Open-QF-Andrey_Rublev-Daniil_Medvedev	listed best-of is wrong		reproduced with the other length
+20230903-M-US_Open-R16-Borna_Gojo-Novak_Djokovic	listed best-of is wrong		reproduced with the other length
+20230901-M-US_Open-R32-Novak_Djokovic-Laslo_Djere	listed best-of is wrong		reproduced with the other length
+20230829-M-US_Open-R128-Alexandre_Muller-Novak_Djokovic	listed best-of is wrong		reproduced with the other length
+20230529-M-Roland_Garros-R128-Novak_Djokovic-Aleksandar_Kovacevic	listed best-of is wrong		reproduced with the other length
+20230117-M-Australian_Open-R128-Nicolas_Jarry-Miomir_Kecmanovic	listed best-of is wrong		reproduced with the other length
+20230116-M-Australian_Open-R128-Denis_Shapovalov-Dusan_Lajovic	listed best-of is wrong		reproduced with the other length
+20220830-M-US_Open-R128-Benoit_Paire-Cameron_Norrie	listed best-of is wrong		reproduced with the other length
+20220122-M-Australian_Open-R32-Marin_Cilic-Andrey_Rublev	listed best-of is wrong		reproduced with the other length
+20210905-M-US_Open-R16-Daniil_Medvedev-Daniel_Evans	listed best-of is wrong		reproduced with the other length
+20210219-M-Australian_Open-SF-Stefanos_Tsitsipas-Daniil_Medvedev	listed best-of is wrong		reproduced with the other length
+20210211-M-Australian_Open-R64-Daniil_Medvedev-Roberto_Carballes_Baena	listed best-of is wrong		reproduced with the other length
+20200905-M-US_Open-R32-Casper_Ruud-Matteo_Berrettini	listed best-of is wrong		reproduced with the other length
+20200904-M-US_Open-R32-Taylor_Fritz-Denis_Shapovalov	listed best-of is wrong		reproduced with the other length
+20200903-M-US_Open-R64-Felix_Auger_Aliassime-Andy_Murray	listed best-of is wrong		reproduced with the other length

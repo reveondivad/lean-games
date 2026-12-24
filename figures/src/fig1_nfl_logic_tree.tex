@@ -1,0 +1,46 @@
+\documentclass[border=4pt]{standalone}
+\input{tree_style}
+\begin{document}
+\begin{tikzpicture}[node distance=5.5mm and 9mm]
+% ---------- (a) scrimmage play ----------
+\node[head] (ha) at (0,0) {(a) After a run or pass the offense keeps};
+\node[given, below=4mm of ha.south west, anchor=north west] (a0)
+  {down $d$, $t$ yards to go, $s$ yards to the goal line, gain $g$};
+\node[test, below=of a0] (a1) {$s - g \le 0$ ?};
+\node[test, below=of a1] (a2) {$s - g \ge 100$ ?};
+\node[test, below=of a2] (a3) {$g \ge t$ ?};
+\node[test, below=of a3] (a4) {$d = 4$ ?};
+\node[outcome, below=of a4] (a5) {down $d+1$, $t-g$ to go};
+\node[outcome, right=of a1] (o1) {touchdown};
+\node[outcome, right=of a2] (o2) {safety};
+\node[outcome, right=of a3] (o3) {first down,\\ $\min(10,\, s-g)$ to go};
+\node[outcome, right=of a4] (o4) {opponent's first down,\\ $100-(s-g)$ from its goal};
+\node[rulecite, right=1mm of o3] {7-3-1(a), 3-8-3};
+\node[rulecite, right=1mm of o4] {7-3-2(a)};
+\draw[flow] (a0) -- (a1);
+\foreach \a/\b in {a1/a2, a2/a3, a3/a4, a4/a5} \draw[flow] (\a) -- node[lab, right] {no} (\b);
+\foreach \a/\b in {a1/o1, a2/o2, a3/o3, a4/o4} \draw[flow] (\a) -- node[lab, above] {yes} (\b);
+
+% ---------- (b) foul before the snap ----------
+\node[head] (hb) at (11.4,0) {(b) After a 5-yard foul before the snap};
+\node[given, below=4mm of hb.south west, anchor=north west] (b0)
+  {down $d$, $t$ yards to go, $s$ yards to the goal line};
+\node[test, below=of b0] (b1) {foul by the offense ?};
+\node[given, below=of b1] (b2) {$p = \min\!\big(5,\ \lfloor s/2 \rfloor\big)$};
+\node[test, below=of b2] (b3) {$p \ge t$ ?};
+\node[outcome, below=of b3] (b4) {down $d$, $t-p$ to go,\\ $s-p$ to the goal line};
+\node[given, right=of b1] (c2) {$p = \min\!\big(5,\ \lfloor (100-s)/2 \rfloor\big)$};
+\node[outcome, below=of c2] (c3) {down $d$, $t+p$ to go,\\ $s+p$ to the goal line};
+\node[outcome, right=of b3] (o5) {first down,\\ $\min(10,\, s-p)$ to go};
+\node[rulecite, below=0.5mm of o5] {7-3-1(b)};
+\node[rulecite, left=1mm of b2] {14-2-1};
+\node[rulecite, above=0.5mm of c2] {14-2-1};
+\draw[flow] (b0) -- (b1);
+\draw[flow] (b1) -- node[lab, right] {no} (b2);
+\draw[flow] (b1) -- node[lab, above] {yes} (c2);
+\draw[flow] (b2) -- (b3);
+\draw[flow] (c2) -- (c3);
+\draw[flow] (b3) -- node[lab, right] {no} (b4);
+\draw[flow] (b3) -- node[lab, above] {yes} (o5);
+\end{tikzpicture}
+\end{document}
